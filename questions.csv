@@ -1,0 +1,667 @@
+﻿category,type,question,answer,accepts,options,explanation
+past_verbs,fill,次の動詞の過去形を入力しなさい：[ begin ],began,,,【不規則動詞】begin ➔ began [bɪgǽn]
+past_verbs,fill,次の動詞の過去形を入力しなさい：[ bring ],brought,,,【不規則動詞】bring ➔ brought [brɔːt]
+past_verbs,fill,次の動詞の過去形を入力しなさい：[ buy ],bought,,,【不規則動詞】buy ➔ bought [bɔːt]
+past_verbs,fill,次の動詞の過去形を入力しなさい：[ come ],came,,,【不規則動詞】come ➔ came [keɪm]
+past_verbs,fill,次の動詞の過去形を入力しなさい：[ do ],did,,,【不規則動詞】do ➔ did [dɪd]
+past_verbs,fill,次の動詞の過去形を入力しなさい：[ eat ],ate,,,【不規則動詞】eat ➔ ate [eɪt]
+past_verbs,fill,次の動詞の過去形を入力しなさい：[ forget ],forgot,,,【不規則動詞】forget ➔ forgot [fərgά(ː)t]
+past_verbs,fill,次の動詞の過去形を入力しなさい：[ get ],got,,,【不規則動詞】get ➔ got [gά(ː)t]
+past_verbs,fill,次の動詞の過去形を入力しなさい：[ give ],gave,,,【不規則動詞】give ➔ gave [geɪv]
+past_verbs,fill,次の動詞の過去形を入力しなさい：[ go ],went,,,【不規則動詞】go ➔ went [went]
+past_verbs,fill,次の動詞の過去形を入力しなさい：[ have ],had,,,【不規則動詞】have ➔ had [hæd]
+past_verbs,fill,次の動詞の過去形を入力しなさい：[ hear ],heard,,,【不規則動詞】hear ➔ heard [həːrd]
+past_verbs,fill,次の動詞の過去形を入力しなさい：[ know ],knew,,,【不規則動詞】know ➔ knew [njúː]
+past_verbs,fill,次の動詞の過去形を入力しなさい：[ lose ],lost,,,【不規則動詞】lose ➔ lost [lɔːst]
+past_verbs,fill,次の動詞の過去形を入力しなさい：[ make ],made,,,【不規則動詞】make ➔ made [meɪd]
+past_verbs,fill,次の動詞の過去形を入力しなさい：[ meet ],met,,,【不規則動詞】meet ➔ met [met]
+past_verbs,fill,次の動詞の過去形を入力しなさい：[ put ],put,,,【不規則動詞】put ➔ put [pʊt] （原形と同形）
+past_verbs,fill,次の動詞の過去形を入力しなさい：[ read ],read,,,【不規則動詞】read ➔ read [red]
+past_verbs,fill,次の動詞の過去形を入力しなさい：[ run ],ran,,,【不規則動詞】run ➔ ran [ræn]
+past_verbs,fill,次の動詞の過去形を入力しなさい：[ say ],said,,,【不規則動詞】say ➔ said [sed]
+past_verbs,fill,次の動詞の過去形を入力しなさい：[ see ],saw,,,【不規則動詞】see ➔ saw [sɔː]
+past_verbs,fill,次の動詞の過去形を入力しなさい：[ sell ],sold,,,【不規則動詞】sell ➔ sold [soʊld]
+past_verbs,fill,次の動詞の過去形を入力しなさい：[ send ],sent,,,【不規則動詞】send ➔ sent [sent]
+past_verbs,fill,次の動詞の過去形を入力しなさい：[ sing ],sang,,,【不規則動詞】sing ➔ sang [sæŋ]
+past_verbs,fill,次の動詞の過去形を入力しなさい：[ speak ],spoke,,,【不規則動詞】speak ➔ spoke [spoʊk]
+past_verbs,fill,次の動詞の過去形を入力しなさい：[ swim ],swam,,,【不規則動詞】swim ➔ swam [swæm]
+past_verbs,fill,次の動詞の過去形を入力しなさい：[ take ],took,,,【不規則動詞】take ➔ took [tʊk]
+past_verbs,fill,次の動詞の過去形を入力しなさい：[ teach ],taught,,,【不規則動詞】teach ➔ taught [tɔːt]
+past_verbs,fill,次の動詞の過去形を入力しなさい：[ tell ],told,,,【不規則動詞】tell ➔ told [toʊld]
+past_verbs,fill,次の動詞の過去形を入力しなさい：[ write ],wrote,,,【不規則動詞】write ➔ wrote [roʊt]
+past_verbs,fill,次の動詞の過去形を入力しなさい：[ play ],played,,,【規則動詞】そのまま -ed をつける (played)
+past_verbs,fill,次の動詞の過去形を入力しなさい：[ clean ],cleaned,,,【規則動詞】そのまま -ed をつける (cleaned)
+past_verbs,fill,次の動詞の過去形を入力しなさい：[ help ],helped,,,【規則動詞】そのまま -ed をつける (helped)
+past_verbs,fill,次の動詞の過去形を入力しなさい：[ visit ],visited,,,【規則動詞】そのまま -ed をつける (visited)
+past_verbs,fill,次の動詞の過去形を入力しなさい：[ arrive ],arrived,,,【規則動詞】-e で終わる動詞： -d だけをつける (arrived)
+past_verbs,fill,次の動詞の過去形を入力しなさい：[ like ],liked,,,【規則動詞】-e で終わる動詞： -d だけをつける (liked)
+past_verbs,fill,次の動詞の過去形を入力しなさい：[ live ],lived,,,【規則動詞】-e で終わる動詞： -d だけをつける (lived)
+past_verbs,fill,次の動詞の過去形を入力しなさい：[ use ],used,,,【規則動詞】-e で終わる動詞： -d だけをつける (used)
+past_verbs,fill,次の動詞の過去形を入力しなさい：[ study ],studied,,,【規則動詞】＜子音字 ＋ y＞： y を i に変えて -ed をつける (studied)
+past_verbs,fill,次の動詞の過去形を入力しなさい：[ cry ],cried,,,【規則動詞】＜子音字 ＋ y＞： y を i に変えて -ed をつける (cried)
+past_verbs,fill,次の動詞の過去形を入力しなさい：[ carry ],carried,,,【規則動詞】＜子音字 ＋ y＞： y を i に変えて -ed をつける (carried)
+past_verbs,fill,次の動詞の過去形を入力しなさい：[ try ],tried,,,【規則動詞】＜子音字 ＋ y＞： y を i に変えて -ed をつける (tried)
+past_verbs,fill,次の動詞の過去形を入力しなさい：[ stop ],stopped,,,【規則動詞】＜短母音 ＋ 子音字＞： 子音字を重ねて -ed をつける (stopped)
+past_verbs,fill,次の動詞の過去形を入力しなさい：[ drop ],dropped,,,【規則動詞】＜短母音 ＋ 子音字＞： 子音字を重ねて -ed をつける (dropped)
+past_verbs,fill,次の動詞の過去形を入力しなさい：[ plan ],planned,,,【規則動詞】＜短母音 ＋ 子音字＞： 子音字を重ねて -ed をつける (planned)
+L7_grammar,fill,次の動詞の...ing形を入力しなさい：[ lie ],lying,,,【解説】ie を y に変えて ing (lying)。
+L7_grammar,fill,次の動詞の...ing形を入力しなさい：[ stop ],stopping,,,【解説】p を重ねて ing (stopping)。
+L7_grammar,fill,次の動詞の...ing形を入力しなさい：[ make ],making,,,【解説】e を取って ing (making)。
+L7_grammar,fill,次の動詞の...ing形を入力しなさい：[ run ],running,,,【解説】n を重ねて ing (running)。
+L7_grammar,fill,"「私は今、父の車を洗っています。」 (1語)
+I (  ) washing my father’s car now.",am,,,【解説】現在進行形 I am です。
+L7_grammar,fill,"「カオリは今、自分の部屋で勉強しています。」 (1語)
+Kaori (  ) studying in her room now.",is,,,【解説】三人称単数 is です。
+L7_grammar,fill,"「彼らは公園でサッカーをしています。」 (1語)
+They (  ) playing soccer in the park.",are,,,【解説】複数 They are です。
+L7_grammar,choice,「私たちは今、英語を話していません。」を表す正しい英文を選びなさい。,We are not speaking English now.,,We are not speaking English now.|We don't speaking English now.|We not speaking English now.|We are no speak English now.,【解説】進行形の否定文は < be動詞 + not + ing > です。
+L7_grammar,fill,"カッコ内の語を適当な形にしなさい：
+Sam is ( lie ) on the bed.",lying,,,【解説】is の後ろで進行形 lying にします。
+L7_grammar,fill,"「あなたは今、テレビを見ていますか。」 (1語)
+(  ) you watching TV now?",Are,are,,【解説】進行形の疑問文は Are you ...? です。
+L7_grammar,choice,「私は彼女のお母さんをよく知っています。」を表す正しい文を選びなさい。,I know her mother very well.,,I know her mother very well.|I am knowing her mother very well.|I knows her mother very well.|I is knowing her mother very well.,【解説】know などの状態動詞は進行形にできません。
+L7_grammar,fill,"「メアリーは今、夕食を食べています。」 (2語)
+Mary (  ) (  ) dinner now.",is having,is eating,,【解説】動作を表す is having / is eating です。
+L7_grammar,choice,"英文の誤りを直した正しい文を選びなさい：
+[ I’m eat an apple now. ]",I’m eating an apple now.,,I’m eating an apple now.|I eat an apple now.|I’m eatting an apple now.|I am eat an apple now.,【解説】be動詞＋ing形 (eating) です。
+L7_grammar,choice,"英文の誤りを直した正しい文を選びなさい：
+[ We are wanting two dogs. ]",We want two dogs.,,We want two dogs.|We are want two dogs.|We wanting two dogs.|We wants two dogs.,【解説】want は進行形不可のため現在形 want です。
+L7_grammar,fill,"「ケンは今何をしていますか。」 (1語)
+(  ) is Ken doing now?",What,what,,【解説】「何をしていますか」は What is Ken doing? です。
+L7_grammar,fill,"「誰が音楽室でピアノを弾いていますか。」 (1語)
+(  ) is playing the piano in the music room?",Who,who,,【解説】「誰が」は Who です。
+L7_grammar,fill,"【全文入力】次の文を進行形の否定文に書き換え、全文を入力しなさい：
+Ken is playing tennis now.",Ken is not playing tennis now.,Ken isn't playing tennis now.|Ken is not playing tennis now|Ken isn't playing tennis now,,【解説】進行形の否定文は is の後ろに not を入れます。< Ken is not [isn't] playing tennis now. >
+L7_grammar,fill,"【全文入力】次の文を進行形の疑問文に書き換え、全文を入力しなさい：
+They are watching TV now.",Are they watching TV now?,Are they watching TV now,,【解説】進行形の疑問文は be動詞（Are）を主語の前に出します。< Are they watching TV now? >
+L7_grammar,fill,【全文入力】「トムは今、本を読んでいません。」を英語にし、全文を入力しなさい：,Tom is not reading a book now.,Tom isn't reading a book now.|Tom is not reading a book now|Tom isn't reading a book now|Tom is not reading books now.|Tom isn't reading books now.,,【解説】< Tom is not [isn't] reading a book now. > と表現します。
+L7_grammar,fill,【全文入力】「あなたはお母さんを手伝っていますか。」を英語にし、全文を入力しなさい：,Are you helping your mother?,Are you helping your mother|Are you helping your mom?|Are you helping your mom,,【解説】進行形の疑問文は < Are you helping your mother? > です。
+L7_grammar,fill,【全文入力】「彼女たちは今公園で走っていません。」を英語にし、全文を入力しなさい：,They are not running in the park now.,They aren't running in the park now.|They are not running in the park now|They aren't running in the park now,,【解説】run は n を重ねて running となる点にも注意。< They are not [aren't] running in the park now. >
+L7_grammar,fill,"「エミは今、ピアノを弾いていません。」 (2語で空所補充)
+Emi (  )(  ) playing the piano now.",is not,isn't,,【解説】is not または isn't を入れます。
+L7_grammar,fill,"「彼らは今、朝食を食べていますか。」 (1語で空所補充)
+(  ) they having breakfast now?",Are,are,,【解説】主語が they なので文頭は Are となります。
+L7_grammar,choice,「私の弟は今、宿題をしていません。」を表す正しい英文を選びなさい。,My brother isn't doing his homework now.,,My brother isn't doing his homework now.|My brother doesn't doing his homework now.|My brother is not do his homework now.|My brother not doing his homework now.,【解説】進行形の否定文は < is not [isn't] + doing > です。
+L7_grammar,choice,「ルーシーは今、公園で犬と走っていますか。」を表す正しい英文を選びなさい。,Is Lucy running with her dog in the park now?,,Is Lucy running with her dog in the park now?|Does Lucy running with her dog in the park now?|Is Lucy run with her dog in the park now?|Are Lucy running with her dog in the park now?,【解説】主語 Lucy に合わせて Is Lucy running ...? となります。
+L7_grammar,fill,"「男の子たちは今どこでサッカーをしていますか。」 (1語で空所補充)
+(  ) are the boys playing soccer now?",Where,where,,【解説】「どこで」を尋ねる疑問詞 Where を文頭に置きます。
+L7_read,fill,"空所(ア)に入る適当な1語を入力しなさい：
+Do you have any ideas ( ア ) the report?",for,about,,【解説】原文：ideas for the report（レポートのためのアイデア・考え）。forが正解です。
+L7_read,fill,"空所(イ)に入る適当な1語を入力しなさい：
+What is the difference ( イ ) hospital clowns and circus clowns?",between,,,【解説】difference between A and B で「AとBの違い」です。
+L7_read,fill,"空所(ウ)に入る適当な1語を入力しなさい：
+The children are away ( ウ ) their families, so they are sometimes lonely.",from,,,【解説】away from ... で「〜から離れて」となります。
+L7_read,fill,"空所(エ)に入る適当な1語を入力しなさい：
+Now, many hospital clowns visit hospitals ( エ ) the world.",around,,,【解説】around the world で「世界中で」です。
+L7_read,choice,「ホスピタルクラウンは子どもたちを笑顔にします。」を表す正しい英文を選びなさい。,Hospital clowns make children smile.,,Hospital clowns make children smile.|Hospital clowns making children smile.|Hospital clowns makes children smile.|Hospital clowns are smile children.,【解説】make + 目的語 + 原形動詞（〜を…にする/させる）の文構造です。
+L7_read,choice,「彼女はテレビを見ているところですか。」を表す正しい英文を選びなさい。,Is she watching TV?,,Is she watching TV?|Does she watch TV?|Is she watch TV?|Are she watching TV?,【解説】進行形の疑問文は < Is she + ing ...? > です。
+L7_read,fill,"「病気の子どもたち」を表す正しい1語を入力しなさい：
+(  ) children",sick,Sick,,【解説】sick は「病気の」という意味の形容詞です。
+L7_read,choice,Why are children in hospitals sometimes lonely? に対する正しい回答を選びなさい。,Because they are away from their families.,,Because they are away from their families.|Because they don't like clowns.|Because they have no toys.|Because they are not at school.,【解説】本文に「家族から離れているため寂しい」と記載されています。
+L7_read,fill,"「パフォーマンスを行う」を表す英語の動詞を入力しなさい：
+They (  ) in hospitals.",perform,,,【解説】perform は「公演する、演じる」という意味の動詞です。
+L7_read,fill,"「笑いは最良の薬です。」を表す英語の慣用表現：
+Laughter is the (  ) medicine.",best,Best,,【解説】「Laughter is the best medicine.（笑いは最高の薬）」という有名なことわざです。
+L7_read,choice,「クラウンは赤い鼻をつけています。」を表す正しい英文を選びなさい。,Clowns wear red noses.,,Clowns wear red noses.|Clowns puts red noses.|Clowns take red noses.|Clowns with red noses.,【解説】「（身につけて）いる」状態は wear を使います。
+L7_read,choice,ホスピタルクラウンの主な目的として本文に該当するものを選びなさい。,To bring smiles and energy to sick children.,,To bring smiles and energy to sick children.|To show danger tricks to doctor.|To teach English in hospitals.|To sell toys to children.,【解説】入院中の子どもたちに笑顔と元気を届けることが目的です。
+L8_grammar,fill,次の動詞の過去形を入力しなさい：[ stop ],stopped,,,【解説】p を重ねて ed をつけます (stopped)。
+L8_grammar,fill,次の動詞の過去形を入力しなさい：[ write ],wrote,,,【解説】write の過去形は wrote です。
+L8_grammar,fill,次の動詞の過去形を入力しなさい：[ play ],played,,,【解説】そのまま ed をつけます (played)。
+L8_grammar,fill,次の動詞の過去形を入力しなさい：[ study ],studied,,,【解説】y を i に変えて ed (studied)。
+L8_grammar,fill,次の動詞の過去形を入力しなさい：[ go ],went,,,【解説】go の過去形は went です。
+L8_grammar,fill,次の動詞の過去形を入力しなさい：[ see ],saw,,,【解説】see の過去形は saw です。
+L8_grammar,fill,次の動詞の過去形を入力しなさい：[ make ],made,,,【解説】make の過去形は made です。
+L8_grammar,fill,次の動詞の過去形を入力しなさい：[ have ],had,,,【解説】have の過去形は had です。
+L8_grammar,fill,"「私は昨晩、数学を勉強しました。」 (1語)
+I (  ) math last night.",studied,,,【解説】過去形 studied です。
+L8_grammar,fill,"「ボブは２日前に自分の車を洗いました。」 (1語)
+Bob washed his car two days (  ).",ago,,,【解説】< 期間 + ago > で「〜前に」です。
+L8_grammar,fill,"「私は昨夜、スマートフォンを使いませんでした。」 (1語)
+I (  ) use my smartphone last night.",didn't,did not,,【解説】過去の否定文は didn't + 原形です。
+L8_grammar,fill,"「誰が居間を掃除しましたか。」—「マイクがしました。」 (1語)
+(  ) cleaned the living room? — Mike did.",Who,who,,【解説】主語を尋ねる Who cleaned ...? です。
+L8_grammar,choice,「トムは昨日図書館へ行きました。」を否定文にした正しい文を選びなさい。,Tom didn't go to the library yesterday.,,Tom didn't go to the library yesterday.|Tom didn't went to the library yesterday.|Tom doesn't go to the library yesterday.|Tom wasn't go to the library yesterday.,【解説】didn't の後は動詞の原形 (go) です。
+L8_grammar,choice,「あなたは今朝朝食を食べましたか。」を表す正しい英文を選びなさい。,Did you eat breakfast this morning?,,Did you eat breakfast this morning?|Do you ate breakfast this morning?|Were you eat breakfast this morning?|Did you ate breakfast this morning?,【解説】過去の疑問文 < Did + 主語 + 原形 ...? > です。
+L8_grammar,fill,"「あなたは先週末どこへ行きましたか。」 (1語)
+(  ) did you go last weekend?",Where,where,,【解説】場所を聞く疑問詞 Where です。
+L8_grammar,fill,"「彼女はいつその本を買いましたか。」 (1語)
+(  ) did she buy the book?",When,when,,【解説】時を聞く疑問詞 When です。
+L8_grammar,choice,「彼らは昨日何を取りましたか。」を表す正しい英文を選びなさい。,What did they take yesterday?,,What did they take yesterday?|What do they took yesterday?|Where did they take yesterday?|What were they take yesterday?,【解説】< What + did + 主語 + 原形 ...? > です。
+L8_grammar,fill,"次の英文のカッコに入る適切な語を入力しなさい：
+What (  ) you do yesterday?",did,,,【解説】過去の助動詞 did です。
+L8_grammar,fill,"【全文入力】次の文を過去形の否定文に書き換え、全文を入力しなさい：
+Ken played tennis yesterday.",Ken did not play tennis yesterday.,Ken didn't play tennis yesterday.|Ken did not play tennis yesterday|Ken didn't play tennis yesterday,,【解説】過去形の否定文は didn't [did not] を使い、動詞を原形 (play) に戻します。
+L8_grammar,fill,"【全文入力】次の文を過去形の疑問文に書き換え、全文を入力しなさい：
+They watched TV last night.",Did they watch TV last night?,Did they watch TV last night,,【解説】過去形の疑問文は Did を前に出し、動詞を原形 (watch) に戻します。
+L8_grammar,fill,【全文入力】「私は昨日公園へ行きませんでした。」を英語にし、全文を入力しなさい：,I did not go to the park yesterday.,I didn't go to the park yesterday.|I did not go to the park yesterday|I didn't go to the park yesterday,,【解説】< I didn't [did not] go to the park yesterday. > です。
+L8_grammar,fill,【全文入力】「あなたは昨夜英語を勉強しましたか。」を英語にし、全文を入力しなさい：,Did you study English last night?,Did you study English last night,,【解説】< Did you study English last night? > となります。
+L8_grammar,fill,【全文入力】「彼は昨夜自分の車を使いませんでした。」を英語にし、全文を入力しなさい：,He did not use his car last night.,He didn't use his car last night.|He did not use his car last night|He didn't use his car last night,,【解説】< He didn't [did not] use his car last night. > です。
+L8_grammar,fill,"「マイクは昨日、写真を撮りませんでした。」 (2語で空所補充)
+Mike (  )(  ) take pictures yesterday.",did not,didn't,,【解説】did not または didn't を入れます。
+L8_grammar,fill,"「彼女は今朝早く起きましたか。」 (1語で空所補充)
+(  ) she get up early this morning?",Did,did,,【解説】過去の疑問文なので文頭は Did です。
+L8_grammar,choice,「私たちは先週、その手紙を送りませんでした。」を表す正しい英文を選びなさい。,We didn't send the letter last week.,,We didn't send the letter last week.|We didn't sent the letter last week.|We don't send the letter last week.|We wasn't send the letter last week.,【解説】didn't の後ろは必ず動詞の原形 (send) です。
+L8_grammar,choice,「あなたのお父さんは今朝、コーヒーを飲みましたか。」を表す正しい英文を選びなさい。,Did your father drink coffee this morning?,,Did your father drink coffee this morning?|Did your father drank coffee this morning?|Does your father drink coffee this morning?|Was your father drink coffee this morning?,【解説】Did + 主語 + 原形 (drink) の語順です。
+L8_grammar,fill,"「あなたは昨日の放課後、誰に会いましたか。」 (1語で空所補充)
+(  ) did you meet after school yesterday?",Who,who|Whom|whom,,【解説】「誰に」を尋ねる疑問詞 Who です。
+L8_read,fill,"空所に入る2語を入力しなさい（小文字で）：
+Denali National Park is (  )(  ) the 11 national parks in Alaska.",one of,,,【解説】one of + 複数名詞 で「〜の中の1つ」という意味です。
+L8_read,fill,"「彼らはバスに近づいて来ました。」 カッコ内の動詞の過去形を入力しなさい：
+They ( come ) close to our bus.",came,,,【解説】come の過去形は came です。
+L8_read,fill,"「僕は彼らの写真をたくさん撮りました。」 カッコ内の動詞の過去形を入力しなさい：
+I ( take ) many pictures of them.",took,,,【解説】take の過去形は took です。
+L8_read,choice,「家族と僕は３日前にツアーバスでここに来ました。」を表す正しい英文を選びなさい。,My family and I came here on the tour bus three days ago.,,My family and I came here on the tour bus three days ago.|My family and I come here on the tour bus three days ago.|My family and I came here three days ago on the tour bus.|My family and I was came here on the tour bus three days ago.,【解説】前置詞句 (on the tour bus) の後に時を表す副詞句 (three days ago) を置くのが自然です。
+L8_read,fill,"「アラスカのデナリ国立公園」の「国立公園」を英語で入力しなさい：
+National (  )",Park,park|Parks|parks,,【解説】National Park で「国立公園」です。
+L8_read,choice,筆者たちがバスに乗っているときに出会った動物として本文に登場するものを選びなさい。,Bears and moose,,Bears and moose|Lions and tigers|Penguins and seals|Elephants and giraffes,【解説】アラスカの公園内でクマやムース（ヘラジカ）に遭遇した様子が書かれています。
+L8_read,fill,"「〜の写真を撮る」を表す熟語 (1語)：
+take pictures (  ) ...",of,,,【解説】take pictures of ... で「〜の写真を撮る」です。
+L8_read,fill,"「バスの近くに」を表す英語 (1語)：
+close (  ) our bus",to,,,【解説】close to ... で「〜の近くに/近接して」となります。
+L8_read,choice,How many national parks are there in Alaska according to the text?,11,,11|5|20|3,【解説】本文に 11 national parks in Alaska と記載されています。
+L8_read,fill,"「アラスカからの挨拶/便り」を表すタイトルの英語 (1語)：
+(  ) from Alaska",Greetings,greetings|Greeting|greeting,,【解説】Lesson 8 READ のタイトル「Greetings from Alaska」です。
+L8_read,choice,When did they come to Denali National Park?,Three days ago.,,Three days ago.|Yesterday.|Last year.|Two weeks ago.,【解説】three days ago (3日前) と本文にあります。
+L8_read,choice,筆者がデナリ国立公園で撮ったものを選びなさい。,Many pictures of wild animals.,,Many pictures of wild animals.|Videos of airplanes.|Postcards from friends.|Pictures of ships.,【解説】野生動物（クマやムースなど）の写真をたくさん撮影しました。
+L9_grammar,fill,"「私は昨日とても忙しかったです。」 (1語)
+I (  ) very busy yesterday.",was,,,【解説】主語が I のとき、be動詞の過去形は was です。(am / is → was)
+L9_grammar,fill,"「私たちはその時、のどが渇いていました。」 (1語)
+We (  ) thirsty at that time.",were,,,【解説】主語が We（複数）のとき、be動詞の過去形は were です。(are → were)
+L9_grammar,fill,"「ジェーンとクミはその時、公園にいませんでした。」 (1語)
+Jane and Kumi (  ) in the park then.",weren't,,,【解説】複数主語の過去の否定文は were not [weren't] です。
+L9_grammar,fill,"「彼女は昨夜、家にいませんでした。」 (2語)
+She (  ) (  ) at home last night.",was not,,,【解説】was の否定は was not [wasn't] です。
+L9_grammar,fill,"「あなたは今朝、怒っていましたか。」 (1語)
+(  ) you angry this morning?",Were,,,【解説】過去の疑問文は be動詞を主語の前に出します。主語が you なので Were you ...? です。
+L9_grammar,fill,"「マイクは3年前、東京にいましたか。」 (1語)
+(  ) Mike in Tokyo three years ago?",Was,,,【解説】主語が Mike（三人称単数）なので Was Mike ...? です。
+L9_grammar,fill,"「彼女は昨日忙しかったですか。」「いいえ、忙しくありませんでした。」 (2語)
+A: Was she busy yesterday?
+B: No, (  ) (  ).",she wasn't,,,"【解説】Was ...? には was を使って答えます。No, she wasn't [she was not]. です。"
+L9_grammar,fill,"「メアリーはその時どこにいましたか。」 (1語)
+(  ) was Mary at that time?",Where,,,【解説】「どこに」は Where で尋ねます。
+L9_grammar,fill,"「その時、誰があなたに怒っていましたか。」 (1語)
+(  ) was angry at you at that time?",Who,,,【解説】「誰が」は Who。Who が主語になるので Who was ...? の語順です。
+L9_grammar,fill,"「私はその時、新聞を読んでいました。」 (2語)
+I (  ) (  ) the newspaper at that time.",was reading,,,【解説】過去進行形は < was / were + ing形 > で「〜していました」を表します。
+L9_grammar,fill,"「私の兄弟たちはその時、テレビでサッカーの試合を見ていました。」 (2語)
+My brothers (  ) (  ) a soccer game on TV then.",were watching,,,【解説】主語が複数なので were + watching です。
+L9_grammar,fill,"「ナオトは体育館で何をしていましたか。」「彼はバスケットボールの練習をしていました。」 (2語)
+A: What was Naoto doing in the gym?
+B: He (  ) (  ) basketball.",was practicing,was playing,,【解説】What was Naoto doing ...? には He was ~ing で答えます。
+L9_grammar,fill,"「その時、誰がギターを弾いていましたか。」「私の父です。」 (1語)
+A: Who was playing the guitar?
+B: My father (  ).",was,,,【解説】Who was ~ing ...? には、主語＋ was で答えます。< My father was. >
+L9_grammar,choice,「ジャネットはその時、音楽を聞いていませんでした。」を表す正しい英文を選びなさい。,Janet wasn't listening to music then.,,Janet wasn't listening to music then.|Janet didn't listening to music then.|Janet wasn't listen to music then.|Janet weren't listening to music then.,【解説】過去進行形の否定文は < was [were] + not + ing形 > です。didn't の後ろは原形なので ing は不可です。
+L9_grammar,choice,「アキは自分の部屋で手紙を書いていましたか。」を表す正しい英文を選びなさい。,Was Aki writing a letter in her room?,,Was Aki writing a letter in her room?|Did Aki writing a letter in her room?|Is Aki writing a letter in her room?|Were Aki writing a letter in her room?,【解説】過去進行形の疑問文は Was / Were を主語の前に出します。主語が Aki なので Was です。
+L9_grammar,fill,"「今日は月曜日です。」 (1語)
+(  ) is Monday today.",It,,,【解説】曜日・時刻・天気・距離などを表す文の主語には、「それ」とは訳さない It を使います。
+L9_grammar,fill,"「今、何時ですか。」 (1語)
+What (  ) is it now?",time,,,【解説】時刻は What time is it (now)? で尋ねます。
+L9_grammar,fill,"「今日は何曜日ですか。」 (1語)
+What (  ) is it today?",day,,,【解説】曜日は What day (of the week) is it today? で尋ねます。
+L9_grammar,fill,"「今日の天気はどうですか。」 (1語)
+(  ) is the weather today?",How,,,【解説】天気は How is the weather? で尋ねます。
+L9_grammar,fill,"「あなたの家から駅までどのくらいの距離ですか。」 (1語)
+How (  ) is it from your house to the station?",far,,,【解説】距離は How far is it from A to B? で尋ねます。
+L9_grammar,fill,"「昨日の朝は寒かったです。」 (1語)
+It (  ) cold yesterday morning.",was,,,【解説】過去のことなので It was ~. です。
+L9_grammar,choice,「今日は何日ですか。」（日付をたずねる文）を表す正しい英文を選びなさい。,What is the date today?,,What is the date today?|How is the date today?|What time is the date today?|Which is the date today?,【解説】日付は What is the date today? または What day of the month is it today? です。
+L9_grammar,choice,「ここからあなたの家までどのくらいの距離ですか。」を表す正しい英文を選びなさい。,How far is it from here to your house?,,How far is it from here to your house?|How long is it from here to your house?|How much is it from here to your house?|How many is it from here to your house?,【解説】距離をたずねるときは How far を使います。
+L9_grammar,choice,「私は昨日の午後、疲れていました。」を表す正しい英文を選びなさい。,I was tired yesterday afternoon.,,I was tired yesterday afternoon.|I were tired yesterday afternoon.|I am tired yesterday afternoon.|I did tired yesterday afternoon.,【解説】I の過去形は was、過去を表す yesterday があるので am は不可です。
+L9_grammar,choice,"意味が通るように（　）に入る語を選びなさい。
+It was hot yesterday. I was (  ), so I bought a cold drink at the shop.",thirsty,,thirsty|hungry|sick|angry,【解説】暑い日に冷たい飲み物を買った理由なので「のどが渇いていた (thirsty)」です。
+L9_grammar,choice,"意味が通るように（　）に入る語を選びなさい。
+I didn't have breakfast this morning. I'm (  ) now.",hungry,,hungry|thirsty|angry|sick,【解説】朝食を食べなかったので「お腹がすいている (hungry)」です。
+L9_grammar,choice,"意味が通るように（　）に入る語を選びなさい。
+My dog was (  ), so I took her to the vet.",sick,,sick|thirsty|happy|tired,【解説】獣医（vet）に連れていった理由なので「病気だった (sick)」です。
+L9_grammar,fill,"【全文入力】次の文を否定文に書き換え、全文を入力しなさい：
+Bob was in the gym at four.",Bob was not in the gym at four.,Bob wasn't in the gym at four o'clock.,,【解説】be動詞の過去の否定文は was の後ろに not を入れます。< Bob was not [wasn't] in the gym at four. >
+L9_grammar,fill,"【全文入力】次の文を疑問文に書き換え、全文を入力しなさい：
+Emi was in London last month.",Was Emi in London last month?,,,【解説】be動詞の過去の疑問文は Was を主語の前に出します。< Was Emi in London last month? >
+L9_grammar,fill,"【全文入力】次の文を過去進行形の否定文に書き換え、全文を入力しなさい：
+Mary was playing tennis with Lisa then.",Mary was not playing tennis with Lisa then.,Mary wasn't playing tennis with Lisa at that time.,,【解説】過去進行形の否定文は < was [were] not + ing形 > です。
+L9_grammar,fill,"【全文入力】次の文を過去進行形の疑問文に書き換え、全文を入力しなさい：
+Aki was writing a letter in her room.",Was Aki writing a letter in her room?,,,【解説】Was を主語の前に出します。< Was Aki writing a letter in her room? >
+L9_grammar,fill,【全文入力】「私たちは昨日の朝、図書館にいました。」を英語にし、全文を入力しなさい：,We were in the library yesterday morning.,,,【解説】主語が We なので were。< We were in the library yesterday morning. >
+L9_grammar,fill,【全文入力】「トムはその時、宿題をしていませんでした。」を英語にし、全文を入力しなさい：,Tom was not doing his homework then.,Tom was not doing his homework at that time.|Tom was not doing homework then.|Tom was not doing homework at that time.,,【解説】過去進行形の否定文です。< Tom was not [wasn't] doing his homework then. >
+L9_grammar,fill,【全文入力】「あなたは昨日の朝、どこにいましたか。」を英語にし、全文を入力しなさい：,Where were you yesterday morning?,,,【解説】主語が you なので were。< Where were you yesterday morning? >
+L9_grammar,fill,【全文入力】「その時、誰が台所で料理をしていましたか。」を英語にし、全文を入力しなさい：,Who was cooking in the kitchen then?,Who was cooking in the kitchen at that time?,,【解説】Who が主語の過去進行形は Who was ~ing ...? です。
+L9_grammar,fill,【全文入力】「今日は何曜日ですか。」を英語にし、全文を入力しなさい：,What day is it today?,What day of the week is it today?,,【解説】< What day (of the week) is it today? > です。
+L9_grammar,fill,【全文入力】「あなたの学校から駅までどのくらいの距離ですか。」を英語にし、全文を入力しなさい：,How far is it from your school to the station?,,,【解説】< How far is it from A to B? > の形です。
+L9_grammar,fill,【全文入力】「今日の天気はどうですか。」を英語にし、全文を入力しなさい：,How is the weather today?,how's the weather today?|What is the weather like today?,,【解説】< How is the weather today? > または < What is the weather like today? > です。
+L9_grammar,fill,【全文入力】「あなたの姉妹たちはその時、ドラマを見ていましたか。」に「いいえ、見ていませんでした。」と答える英文を入力しなさい：,"No, they weren't.",,,"【解説】Were ...? には were を使って答えます。< No, they weren't [were not]. >"
+L9_read,fill,"「アレックスは変化を起こしました。」 カッコ内の動詞を過去形にして入力しなさい：
+Alex ( make ) a difference.",made,,,【解説】make a difference は「変化を起こす」。make の過去形は made です。
+L9_read,fill,"「アレックスの小さな店はテレビで放送されました。」 (1語)
+Alex's little shop was (  ) TV.",on,,,【解説】「テレビに出る」は be on TV です。
+L9_read,fill,"「まもなく、世界中で子どもたちがレモネードのお店を開きました。」 (2語)
+Soon, children had lemonade shops (  ) (  ) the world.",all over,all around,,【解説】all over the world で「世界中で」です。
+L9_read,choice,How old was Alex when she died?,She was eight years old.,,She was eight years old.|She was four years old.|She was six years old.|She was ten years old.,【解説】本文冒頭に She was eight years old. とあります。
+L9_read,choice,Why did Alex sell lemonade?,To make money for cancer research.,,To make money for cancer research.|To buy a new house.|To go to a good school.|To get a new toy.,【解説】がんの研究にはお金が必要なので、レモネードを売ってお金を作りました。
+L9_read,fill,【全文入力】「彼女は病院で多くの時間を過ごしましたが、決して悲しんでいませんでした。」を英語にし、全文を入力しなさい：（She spent で始める）,"She spent a lot of time in the hospital, but she was never sad.","She spent a lot of time in the hospital, but she never was sad.",,"【解説】never は be動詞の後ろに置きます。< ..., but she was never sad. > spend の過去形は spent です。"
+L9_read,fill,"「アレックスは2,000ドルを稼ぎ、そのお金を病院に渡しました。」 カッコ内の動詞を過去形にして入力しなさい：
+Alex made $2,000! She ( give ) the money to the hospital.",gave,,,【解説】give の過去形は gave です。
+L9_read,fill,"「4歳のとき、アレックスはがんにかかった他の多くの子どもたちとともに入院していました。」 (1語)
+At the (  ) of four, Alex was in the hospital with many other children with cancer.",age,,,【解説】at the age of four で「4歳のときに」です。
+L9_read,choice,本文の内容に合う英文を選びなさい。,"Alex helped other people, even in the hospital.",,"Alex helped other people, even in the hospital.|Alex died at the age of six.|Alex and her brother sold orange juice.|Alex didn't have cancer.","【解説】She always helped other people, even in the hospital. と本文にあります。"
+L9_read,fill,"「彼女の短い人生で、アレックスはがんの研究のために100万ドル以上を集めました。」 (1語)
+In her short life, Alex made (  ) $1,000,000 for cancer research.",over,,,【解説】over は「〜以上」の意味です。(= more than)
+L9_read,choice,"Alex made a big difference, and you can, too! で省略されている語句を選びなさい。",make a big difference,,make a big difference|sell lemonade|be eight years old|go to the hospital,"【解説】you can (make a big difference), too! の（　）が省略されています。"
+L9_read,choice,Where did Alex and her brother make a little shop?,In front of their house.,,In front of their house.|In the hospital.|At school.|In the park.,【解説】本文に She and her brother made a little shop in front of their house. とあります。
+L9_read,fill,"「アレックスはお金を持っていませんでした。」 (1語)
+Alex didn't have (  ) money.",any,,,【解説】否定文では some ではなく any を使います。
+L9_vocab,fill,「（病気の）熱」を表す英単語を入力しなさい：,fever,,,【解説】fever：（病気の）熱。have a fever で「熱がある」。
+L9_vocab,fill,「疲れた」を表す英単語を入力しなさい：,tired,,,【解説】tired：疲れた。be tired で「疲れている」。
+L9_vocab,fill,「のどの渇いた」を表す英単語を入力しなさい：,thirsty,,,【解説】thirsty：のどの渇いた。be thirsty で「のどが渇いている」。
+L9_vocab,fill,「怖がった，おびえた」を表す英単語を入力しなさい：,scared,,,【解説】scared：怖がった，おびえた。be scared で「怖がっている」。
+L9_vocab,fill,「体育館」を表す英単語を入力しなさい：,gym,,,【解説】gym：体育館。gymnasium の略です。
+L9_vocab,fill,「停電」を表す英単語を入力しなさい：,blackout,,,【解説】blackout：停電。have a blackout で「停電する」。
+L9_vocab,fill,「曇った」を表す英単語を入力しなさい：,cloudy,,,【解説】cloudy：曇った。cloud（雲）に y をつけた形容詞です。
+L9_vocab,fill,「風の吹く，風の強い」を表す英単語を入力しなさい：,windy,,,【解説】windy：風の吹く，風の強い。wind（風）に y をつけた形容詞です。
+L9_vocab,fill,「雪の降る」を表す英単語を入力しなさい：,snowy,,,【解説】snowy：雪の降る。snow（雪）に y をつけた形容詞です。
+L9_vocab,fill,「涼しい」を表す英単語を入力しなさい：,cool,,,【解説】cool：涼しい。暑い hot ＞ 暖かい warm ＞ 涼しい cool ＞ 寒い cold の順です。
+L9_vocab,fill,「勇敢な」を表す英単語を入力しなさい：,brave,,,"【解説】brave：勇敢な。Alex was a very sick child, but a very brave child."
+L9_vocab,fill,「近所の人，隣人」を表す英単語を入力しなさい：,neighbor,,,"【解説】neighbor：近所の人，隣人。本文：The neighbors thought, ..."
+L9_vocab,fill,「重要な，大切な」を表す英単語を入力しなさい：,important,,,"【解説】important：重要な，大切な。Her life was short, but it was an important one."
+L9_vocab,fill,"「欠席して」を表す語を入力しなさい：
+Tom was (  ) from school yesterday.",absent,,,【解説】be absent from ~ で「〜を欠席している」です。
+L9_vocab,fill,spend の過去形を入力しなさい：,spent,,,【解説】spend ➔ spent（不規則動詞）。
+L9_vocab,fill,think の過去形を入力しなさい：,thought,,,【解説】think ➔ thought（不規則動詞）。
+L9_vocab,choice,次の英単語の意味として正しいものを選びなさい：[ quite ],非常に，とても,,非常に，とても|ほとんど〜ない|ときどき|まったく〜ない,【解説】quite は「非常に，とても」。例：It's quite cool today.
+L9_vocab,choice,次の英単語の意味として正しいものを選びなさい：[ even ],〜でさえ,,〜でさえ|〜だけ|〜の後で|〜のかわりに,"【解説】even は「〜でさえ」。例：She always helped other people, even in the hospital."
+L10_grammar,fill,"「私は明日、友だちを訪ねるつもりです。」 (3語)
+I (  ) (  ) (  ) visit my friend tomorrow.",am going to,,,【解説】予定・計画は < be動詞 + going to + 動詞の原形 > で表します。主語が I なので am going to です。
+L10_grammar,fill,"「今日の午後は雨が降るでしょう。」 (3語)
+It (  ) (  ) (  ) be rainy this afternoon.",is going to,,,【解説】天気の予想も be going to で表せます。主語が It なので is going to です。
+L10_grammar,fill,"「あなたは今夜、家にいるつもりですか。」 (1語)
+(  ) you going to stay home tonight?",Are,,,【解説】be going to の疑問文は be動詞を主語の前に出します。
+L10_grammar,fill,"「私は明日、高尾山に登る予定ではありません。」 (1語)
+I am (  ) going to climb Mt. Takao tomorrow.",not,,,【解説】be going to の否定文は be動詞の後ろに not を入れます。
+L10_grammar,fill,"「誰がバンドで歌う予定ですか。」 (1語)
+(  ) is going to sing in the band?",Who,,,【解説】「誰が」は Who。Who is going to ~? の語順です。答え方：Mike is.
+L10_grammar,fill,"「ケンは今日の午後、何を勉強する予定ですか。」 (1語)
+(  ) is Ken going to study this afternoon?",What,,,【解説】「何を」は What で尋ねます。
+L10_grammar,fill,"「あなたの兄〔弟〕はいつ日本に帰ってくる予定ですか。」 (1語)
+(  ) is your brother going to come back to Japan?",When,,,【解説】「いつ」は When で尋ねます。
+L10_grammar,choice,「私は今夜、英語を勉強するつもりです。」を表す正しい英文を選びなさい。,I am going to study English tonight.,,I am going to study English tonight.|I am going study English tonight.|I going to study English tonight.|I am going to studying English tonight.,【解説】< be動詞 + going to + 動詞の原形 > です。to の後ろは原形 (study) です。
+L10_grammar,choice,「彼は明日、このバイクを使う予定ですか。」を表す正しい英文を選びなさい。,Is he going to use this bike tomorrow?,,Is he going to use this bike tomorrow?|Does he going to use this bike tomorrow?|Is he going to uses this bike tomorrow?|Are he going to use this bike tomorrow?,【解説】主語が he なので Is he going to + 原形 ...? です。
+L10_grammar,fill,"「あなたはどうやって学校に行きますか。」「バスで行きます。」 (1語)
+(  ) do you go to school? ―― I go to school by bus.",How,,,【解説】方法・手段は How で尋ねます。
+L10_grammar,fill,"「あなたは毎日どのくらい（の時間）テレビを見ますか。」 (1語)
+How (  ) do you watch TV every day?",long,,,【解説】期間・時間の長さは How long で尋ねます。「約2時間です」＝ for about two hours。
+L10_grammar,fill,"「あなたはどのくらいの頻度で図書館へ行きますか。」 (1語)
+How (  ) do you go to the library?",often,,,【解説】頻度は How often で尋ねます。「週に2回です」＝ twice a week。
+L10_grammar,fill,"「なぜあなたはそんなに忙しいのですか。」「宿題がたくさんあるからです。」 (1語)
+Why are you so busy? ―― (  ) I have a lot of homework.",Because,,,【解説】Why（なぜ）には Because ...（なぜなら…）で答えます。
+L10_grammar,choice,How often do you go to the library? に対する正しい答えを選びなさい。,I go there twice a week.,,I go there twice a week.|I go there by bike.|I go there for two hours.|Because I like books.,【解説】How often は「頻度」をたずねます。twice a week（週に2回）が頻度の答えです。
+L10_grammar,choice,How long did you study last night? に対する正しい答えを選びなさい。,I studied for three hours.,,I studied for three hours.|I studied twice a week.|I studied by bus.|Because I had a test.,【解説】How long は「時間の長さ」をたずねます。for three hours（3時間）が答えです。
+L10_grammar,choice,Why was Mike at home last Sunday? に対する正しい答えを選びなさい。,Because he was sick.,,Because he was sick.|By bus.|For three hours.|Twice a month.,【解説】Why には Because ... で理由を答えます。
+L10_grammar,fill,"「私は今夜、ジョンに電話します。」 (1語)
+I (  ) call John tonight.",will,,,【解説】その場で決めたことや未来の予想は will + 動詞の原形 で表します。
+L10_grammar,fill,"「私は明日、彼に会いません。」 (1語)
+I (  ) not see him tomorrow.",will,,,【解説】will の否定文は will not [won't] です。
+L10_grammar,fill,"「私は今日の午後、おばを訪ねません。」 (1語)
+I (  ) visit my aunt this afternoon.",won't,,,【解説】won't は will not の短縮形です。
+L10_grammar,fill,"「あなたは明日、海へ泳ぎに行きますか。」 (1語)
+(  ) you go swimming in the sea tomorrow?",Will,,,"【解説】will の疑問文は Will を主語の前に出します。答え方：Yes, I will. / No, I won't."
+L10_grammar,fill,"「あなたは明日何をしますか。」 (1語)
+What (  ) you do tomorrow?",will,,,【解説】疑問詞 + will + 主語 + 動詞の原形 の語順です。
+L10_grammar,fill,"「このコンピュータを使ってもいいですか。」 (1語)
+(  ) I use your computer?",Can,May,,【解説】許可を求めるときは Can I ...? / May I ...? を使います。May のほうがていねいです。
+L10_grammar,fill,"「この部屋で音楽を聞いてもいいですか。」 (1語)
+(  ) I listen to music in this room?",May,Can,,"【解説】許可を求める May I ...? です。答え方：Sure. / I'm sorry, but you can't."
+L10_grammar,fill,"「手伝ってくれませんか。」 (1語)
+(  ) you help me?",Can,Will,,【解説】Can you ...? は「〜してくれませんか」と依頼する表現です。
+L10_grammar,fill,"「あなたはここで靴を脱がなければなりません。」 (1語)
+You (  ) take off your shoes here.",must,,,【解説】must + 動詞の原形 で「〜しなければならない」です。
+L10_grammar,fill,"「私たちはこの部屋で大声で話してはいけません。」 (2語)
+We (  ) (  ) speak loudly in this room.",must not,mustn't,,【解説】must not [mustn't] は「〜してはいけない」（禁止）です。
+L10_grammar,fill,"「彼らは疲れているに違いありません。」 (1語)
+They (  ) be tired.",must,,,【解説】must には「〜に違いない」の意味もあります。
+L10_grammar,fill,"「明日の朝は雪が降るかもしれません。」 (1語)
+It (  ) snow tomorrow morning.",may,,,【解説】may + 動詞の原形 で「〜かもしれない」です。
+L10_grammar,fill,"「私の辞書を使ってもいいですよ。」 (1語)
+You (  ) use my dictionary.",may,can,,【解説】may には「〜してもよい」（許可）の意味もあります。
+L10_grammar,choice,「彼女は有名な歌手に違いありません。」を表す正しい英文を選びなさい。,She must be a famous singer.,,She must be a famous singer.|She must is a famous singer.|She musts be a famous singer.|She must a famous singer.,【解説】must の後ろは動詞の原形。「〜である」は be を使います。
+L10_grammar,choice,「あなたはこの川で泳いではいけません。」を表す正しい英文を選びなさい。,You mustn't swim in this river.,,You mustn't swim in this river.|You don't must swim in this river.|You mustn't swimming in this river.|You not must swim in this river.,【解説】禁止は must not [mustn't] + 原形 です。
+L10_grammar,choice,「あなたは明日、早く起きなければなりません。」を表す正しい英文を選びなさい。,You must get up early tomorrow.,,You must get up early tomorrow.|You must gets up early tomorrow.|You must to get up early tomorrow.|You musts get up early tomorrow.,【解説】must の後ろには to をつけず、動詞の原形を置きます。
+L10_grammar,fill,"【全文入力】次の文を否定文に書き換え、全文を入力しなさい：
+I am going to visit Hokkaido next week.",I am not going to visit Hokkaido next week.,,,【解説】be going to の否定文は be動詞の後ろに not。< I am not [I'm not] going to visit Hokkaido next week. >
+L10_grammar,fill,"【全文入力】次の文を疑問文に書き換え、全文を入力しなさい：
+Mike is going to get up early tomorrow.",Is Mike going to get up early tomorrow?,,,【解説】Is を主語の前に出します。< Is Mike going to get up early tomorrow? >
+L10_grammar,fill,"【全文入力】次の文を be going to の疑問文に書き換え、全文を入力しなさい：
+Your father is going to climb Mt. Fuji during the summer vacation.",Is your father going to climb Mt. Fuji during the summer vacation?,,,【解説】Is を主語の前に出します。< Is your father going to climb Mt. Fuji during the summer vacation? >
+L10_grammar,fill,【全文入力】「あなたは明日何をする予定ですか。」を英語にし、全文を入力しなさい：,What are you going to do tomorrow?,,,【解説】< What are you going to do tomorrow? > です。
+L10_grammar,fill,【全文入力】「あなたはいつ数学を勉強するつもりですか。」を英語にし、全文を入力しなさい：,When are you going to study math?,,,【解説】< When are you going to study math? > です。
+L10_grammar,fill,【全文入力】「あなたの妹さんはどこで歌う予定ですか。」を英語にし、全文を入力しなさい：,Where is your sister going to sing?,where's your sister going to sing?,,【解説】主語が your sister なので is を使います。
+L10_grammar,fill,【全文入力】「彼らはどうやってフランスを訪れる予定ですか。」を英語にし、全文を入力しなさい：,How are they going to visit France?,,,【解説】方法は How でたずねます。
+L10_grammar,fill,【全文入力】「あの鳥たちはどれくらいの間ここにとどまる予定ですか。」を英語にし、全文を入力しなさい：,How long are those birds going to stay here?,,,【解説】期間は How long でたずねます。
+L10_grammar,fill,【全文入力】「あなたは昨日、なぜ学校を欠席したのですか。」を英語にし、全文を入力しなさい：,Why were you absent from school yesterday?,,,【解説】過去のことなので were。be absent from ~ で「〜を欠席している」です。
+L10_grammar,fill,【全文入力】「あなたはどのくらいの頻度でボウリングに行きますか。」を英語にし、全文を入力しなさい：,How often do you go bowling?,,,【解説】頻度は How often。go bowling で「ボウリングに行く」です。
+L10_grammar,fill,【全文入力】「私は傘を持っていくつもりです。」を will を使って英語にし、全文を入力しなさい：,I will take an umbrella with me.,I'll take an umbrella with me.,,【解説】< I will [I'll] take an umbrella with me. > です。
+L10_grammar,fill,【全文入力】「雨が降っています。私たちは今日はサイクリングに行かないでしょう。」の2文目を will を使って英語にし、全文を入力しなさい：,We will not go cycling today.,We'll not go cycling today.,,【解説】will not [won't] + 原形 です。< We won't go cycling today. >
+L10_grammar,fill,【全文入力】「あなたはここで写真を撮ってはいけません。」を英語にし、全文を入力しなさい：,You must not take pictures here.,You mustn't take pictures here.,,【解説】禁止は must not [mustn't]。< You must not take pictures here. >
+L10_grammar,fill,【全文入力】「私の犬をあなたの部屋に連れてきてもいいですか。」を英語にし、全文を入力しなさい：（bring を使う）,May I bring my dog to your room?,Can I bring my dog to your room?,,【解説】許可を求める May I ...? です。
+L10_grammar,fill,【全文入力】「この絵を見てもいいですが、さわってはいけません。」を英語にし、全文を入力しなさい：（look at と touch を使う）,"You may look at this picture, but you must not touch it.","You may look at this picture, but you mustn't touch it.|You can look at this picture, but you must not touch it.|You can look at this picture, but you mustn't touch it.",,【解説】「〜してもよい」は may、「〜してはいけない」は must not です。
+L10_read,fill,"「私たちはプラスチックごみを減らさなければなりません。」 (1語)
+We (  ) reduce our plastic waste.",must,,,【解説】must + 動詞の原形 で「〜しなければならない」です。reduce は「〜を減らす」。
+L10_read,fill,"「彼らはその容器にプラスチックのかわりに海藻を使いました。」 (1語)
+They used seaweed (  ) of plastic for the container.",instead,,,【解説】instead of ~ で「〜のかわりに」です。
+L10_read,fill,"「ロンドンの大学の3人の学生が、2014年に水の泡『Ooho』を作りました。」 (数字)
+Three students at a college in London made water bubbles, ""Ooho,"" in (  ).",2014,,,【解説】本文に in 2014 とあります。
+L10_read,choice,"What is ""Ooho""?",Water bubbles.,,Water bubbles.|Plastic bottles.|A kind of fish.|A London marathon.,"【解説】Three students ... made water bubbles, ""Ooho,"" in 2014. とあります。"
+L10_read,fill,【全文入力】「私たちはその水を飲み、それからその容器を食べることができます。」を英語にし、全文を入力しなさい：,We can drink the water and then eat the container.,,,【解説】can + 動詞の原形 で「〜することができる」。and then で「それから」です。
+L10_read,fill,"「昨日、私はインターネットでおもしろい記事を見つけました。」 カッコ内の動詞を過去形にして入力しなさい：
+Yesterday, I ( find ) an interesting article on the Internet.",found,,,【解説】find の過去形は found です。
+L10_read,choice,Where did Emma find the article about Oohos?,On the Internet.,,On the Internet.|In a newspaper.|At school.|In a book.,【解説】I found an interesting article on the Internet. とあります。
+L10_read,fill,【全文入力】「私は今晩、泡を作るつもりです。」を will を使って英語にし、全文を入力しなさい：（I で始める）,I will make some bubbles this evening.,I'll make some bubbles this evening.,,【解説】< I will [I'll] make some bubbles this evening. > です。
+L10_read,fill,"「人々は2019年のロンドンマラソンで、ペットボトルのかわりにそれらを使いました。」 (1語)
+People used them instead of plastic bottles in the 2019 London (  )!",Marathon,,,【解説】London Marathon（ロンドンマラソン）です。
+L10_read,fill,"「それはすばらしいプレゼンテーションになるでしょう。」 (3語)
+It (  ) (  ) (  ) be a great presentation.",is going to,,,【解説】未来の予想は be going to で表します。It is going to be ...
+L10_read,choice,How can we make water bubbles?,We can make them easily at home.,,We can make them easily at home.|We can buy them only at a shop.|We can make them only in London.|We can make them only at a college.,【解説】Emma は We can make them easily at home. と言っています。
+L10_read,choice,Is Mayumi going to make water bubbles with Emma?,"Yes, she is.",,"Yes, she is.|No, she isn't.|Yes, she does.|No, she doesn't.",【解説】Mayumi が Can I join you? と言い、Emma と一緒に作ることになりました。be going to の疑問文には be動詞で答えます。
+L10_read,choice,本文の内容に合う英文を選びなさい。,Some people throw plastic bottles away.,,Some people throw plastic bottles away.|All people recycle plastic bottles.|Oohos are made of plastic.|Emma made water bubbles in 2014.,【解説】Some people don't recycle plastic bottles. They just throw them away. とあります。
+L10_vocab,fill,「人気のある」を表す英単語を入力しなさい：,popular,,,【解説】popular：人気のある。popular among ~（〜に人気がある）。
+L10_vocab,fill,「食事」を表す英単語を入力しなさい：,meal,,,【解説】meal：食事。a quick meal（すばやくできる食事）。
+L10_vocab,fill,「タマネギ」を表す英単語を入力しなさい：,onion,,,【解説】onion：タマネギ。beef bowl の材料の1つです。
+L10_vocab,fill,「調味料」を表す英単語を入力しなさい：,seasoning,,,"【解説】seasoning：調味料。dashi, sake, soy sauce などが seasoning です。"
+L10_vocab,fill,「砂糖」を表す英単語を入力しなさい：,sugar,,,【解説】sugar：砂糖。add some sugar（砂糖を加える）。
+L10_vocab,fill,「〜を沸かす」を表す英単語を入力しなさい：,boil,,,【解説】boil：〜を沸かす。boil the dashi（だしを沸かす）。
+L10_vocab,fill,「薄い」を表す英単語を入力しなさい：,thin,,,【解説】thin：薄い。thin slices of beef（薄切りの牛肉）。反対は thick。
+L10_vocab,fill,「〜を借りる」を表す英単語を入力しなさい：,borrow,,,【解説】borrow：〜を借りる。Can I borrow your pen?（ペンを借りてもいいですか）。
+L10_vocab,fill,「〜に登る」を表す英単語を入力しなさい：,climb,,,【解説】climb：〜に登る。climb Mt. Takao（高尾山に登る）。
+L10_vocab,fill,「今夜」を表す英単語を入力しなさい：,tonight,,,【解説】tonight：今夜。I am going to study English tonight.
+L10_vocab,fill,「2度，2回」を表す英単語を入力しなさい：,twice,,,【解説】twice：2度，2回。twice a week（週に2回）。1度は once。
+L10_vocab,fill,「〜を減らす」を表す英単語を入力しなさい：,reduce,,,【解説】reduce：〜を減らす。reduce plastic waste（プラスチックごみを減らす）。
+L10_vocab,fill,「記事」を表す英単語を入力しなさい：,article,,,【解説】article：記事。an article on the Internet（インターネット上の記事）。
+L10_vocab,fill,「環境」を表す英単語を入力しなさい：,environment,,,【解説】environment：環境。good for the environment（環境によい）。
+L10_vocab,fill,「容易に，やすやすと」を表す英単語を入力しなさい：,easily,,,【解説】easily：容易に，やすやすと。easy（簡単な）に -ly をつけた副詞です。
+L10_vocab,fill,"「〜を脱ぐ」を表す2語の表現を入力しなさい：
+You must (  ) your shoes here.",take off,,,【解説】take off ~ で「〜を脱ぐ」。反対は put on ~（〜を着る）です。
+L10_vocab,fill,"「〜を消す」を表す2語の表現を入力しなさい：
+Can you (  ) the TV?",turn off,,,【解説】turn off ~ で「〜を消す」。反対は turn on ~（〜をつける）です。
+L10_vocab,fill,"「〜を楽しみにする」を表す表現を入力しなさい（3語）：
+I'm (  ) (  ) (  ) it.",looking forward to,,,【解説】look forward to ~ で「〜を楽しみにする」です。
+L10_vocab,fill,「明後日」を表す表現を入力しなさい（4語）：,the day after tomorrow,,,【解説】the day after tomorrow：明後日。「昨日」は yesterday、「おととい」は the day before yesterday です。
+L10_vocab,choice,次の英単語の意味として正しいものを選びなさい：[ recycle ],〜をリサイクルする,,〜をリサイクルする|〜を投げる|〜を借りる|〜を加える,【解説】recycle は「〜をリサイクルする，再生利用する」です。
+L10_vocab,choice,次の英単語の意味として正しいものを選びなさい：[ tough ],かたい,,かたい|薄い|すばやい|暇な,【解説】tough は「かたい」。The beef will be tough.（牛肉がかたくなってしまう）。
+L11_grammar,fill,"「私の町には動物園があります。」 (1語)
+(  ) is a zoo in my town.",There,,,【解説】「〜があります」は < There is [are] + 主語 + 場所 > で表します。
+L11_grammar,fill,"「動物園には2頭の白いトラがいます。」 (1語)
+There (  ) two white tigers in the zoo.",are,,,【解説】後ろの名詞 (tigers) が複数なので There are です。
+L11_grammar,fill,"「3年前、動物園の近くにショッピングモールがありました。」 (1語)
+There (  ) a shopping mall near the zoo three years ago.",was,,,【解説】過去のことで、名詞が単数なので There was です。
+L11_grammar,fill,"「町にはたくさんの観光客がいました。」 (1語)
+There (  ) a lot of tourists in the town.",were,,,【解説】過去のことで、名詞が複数なので There were です。
+L11_grammar,choice,「私の町には公園が2つあります。」を表す正しい英文を選びなさい。,There are two parks in my town.,,There are two parks in my town.|There is two parks in my town.|There are two park in my town.|There have two parks in my town.,【解説】two parks は複数なので There are + 複数名詞 です。
+L11_grammar,choice,「私のかばんはいすの上にあります。」を表す正しい英文を選びなさい。,My bag is on the chair.,,My bag is on the chair.|There is my bag on the chair.|There are my bag on the chair.|There is a my bag on the chair.,【解説】「私の〜」「その〜」のように特定のものには There is は使わず、<主語 + be動詞 + 場所> で表します。
+L11_grammar,fill,"「机の上に本が1冊あります。」 (1語)
+There is a book (  ) the desk.",on,,,【解説】on：〜の上に（接している）。under：〜の下に、near：〜の近くに、behind：〜の後ろに。
+L11_grammar,fill,"「その川の上に長い橋があります。」 (1語)
+There is a long bridge (  ) the river.",over,across,,【解説】over：〜の上方に。bridge（橋）が川の上にかかっている様子です。
+L11_grammar,fill,"「病院と郵便局の間に銀行があります。」 (1語)
+There is a bank (  ) the hospital and the post office.",between,,,【解説】between A and B で「AとBの間に」です。
+L11_grammar,fill,"「この部屋には男の子が一人もいません。」 (1語)
+There aren't (  ) boys in this room.",any,,,【解説】否定文では some ではなく any を使います。(= There are no boys in this room.)
+L11_grammar,fill,"「机の上に鉛筆が何本かありますか。」 (1語)
+Are there (  ) pencils on the desk?",any,,,【解説】疑問文では ふつう some ではなく any を使います。
+L11_grammar,fill,"「あなたの家の近くに郵便局はありますか。」 (1語)
+(  ) there a post office near your house?",Is,,,【解説】There is の疑問文は Is there ...? です。名詞が a post office（単数）なので Is です。
+L11_grammar,fill,"「あなたの学校の隣に図書館はありますか。」「はい、あります。」 (2語)
+A: Is there a library next to your school?
+B: Yes, (  ) (  ).",there is,,,"【解説】Is there ...? には Yes, there is. / No, there isn't. で答えます。（Yes の答えでは there's と短縮しません）"
+L11_grammar,fill,"「テーブルの上にバナナはありますか。」「いいえ、ありません。」 (2語)
+A: Are there any bananas on the table?
+B: No, (  ) (  ).",there aren't,,,"【解説】Are there ...? には Yes, there are. / No, there aren't [are not]. で答えます。"
+L11_grammar,fill,"「プールには水がまったくありません。」 (1語)
+There is (  ) water in the pool.",no,,,【解説】There is no ~ は「〜がまったくない」。(= There isn't any water in the pool.)
+L11_grammar,fill,"「その時、公園には人がほとんどいませんでした。」 (1語)
+There were (  ) people in the park then.",few,,,【解説】few + 数えられる名詞（複数形）で「ほとんどない」。
+L11_grammar,fill,"「沖縄では雪はほとんど降りません。」 (1語)
+There is (  ) snow in Okinawa.",little,,,【解説】little + 数えられない名詞で「ほとんどない」。snow は数えられない名詞です。
+L11_grammar,fill,"「今朝、庭に雪が少しありました。」 (2語)
+There was (  ) (  ) snow in the garden this morning.",a little,,,【解説】a little + 数えられない名詞で「少しある」。（a few + 複数名詞も「少しある」）
+L11_grammar,fill,"「公園には子どもが少しいました。」 (2語)
+There were (  ) (  ) children in the park.",a few,,,【解説】a few + 数えられる名詞（複数形）で「少しある」です。
+L11_grammar,choice,「この道路には信号機が1つもありません。」を表す正しい英文を選びなさい。,There aren't any traffic lights on this road.,,There aren't any traffic lights on this road.|There isn't any traffic lights on this road.|There aren't some traffic lights on this road.|There not are any traffic lights on this road.,【解説】traffic lights は複数なので aren't、否定文では any を使います。
+L11_grammar,choice,「びんには牛乳がほとんどありません。」を表す正しい英文を選びなさい。,There is little milk in the bottle.,,There is little milk in the bottle.|There are little milk in the bottle.|There is few milk in the bottle.|There is a few milk in the bottle.,【解説】milk は数えられない名詞なので little を使い、動詞は is です。
+L11_grammar,fill,"「箱の中にオレンジは何個ありますか。」 (1語)
+How (  ) oranges are there in the box?",many,,,【解説】数をたずねるときは How many + 複数名詞 です。
+L11_grammar,fill,"「その袋には砂糖がどのくらいありますか。」 (1語)
+How (  ) sugar is there in the bag?",much,,,【解説】量をたずねるときは How much + 数えられない名詞 です。
+L11_grammar,fill,"「私はパンを2枚食べました。」 (1語)
+I ate two (  ) of bread.",slices,pieces,,【解説】パンは a slice [piece] of bread と数えます。2枚なので slices [pieces] です。
+L11_grammar,fill,"「私は紙が10枚必要です。」 (1語)
+I need ten (  ) of paper.",sheets,,,【解説】紙は a sheet of paper と数えます。
+L11_grammar,fill,"「私は水を5本買いました。」 (1語)
+I bought five (  ) of water.",bottles,,,【解説】びん入りの水は a bottle of water と数えます。
+L11_grammar,fill,"「テーブルの上に紅茶が2杯あります。」 (1語)
+There are two (  ) of tea on the table.",cups,,,【解説】紅茶は a cup of tea と数えます。2杯なので cups。（水や牛乳は a glass of ~）
+L11_grammar,fill,"「私は毎朝、牛乳を1杯飲みます。」 (1語)
+I drink a (  ) of milk every morning.",glass,cup,,【解説】牛乳は a glass of milk と数えます。
+L11_grammar,choice,「あなたの学校には生徒が何人いますか。」を表す正しい英文を選びなさい。,How many students are there in your school?,,How many students are there in your school?|How much students are there in your school?|How many students is there in your school?|How much students is there in your school?,【解説】students は数えられる複数名詞なので How many ... are there ...? です。
+L11_grammar,choice,「鍋にはお米がどのくらいありますか。」を表す正しい英文を選びなさい。,How much rice is there in the pot?,,How much rice is there in the pot?|How many rice is there in the pot?|How much rice are there in the pot?|How many rice are there in the pot?,【解説】rice は数えられない名詞なので How much ... is there ...? です。
+L11_grammar,choice,How many cats are there in the room? に対する正しい答えを選びなさい。,There are seven.,,"There are seven.|There is only a little.|There is a cat.|Yes, there are.",【解説】How many には数で答えます。
+L11_grammar,fill,"【全文入力】次の文を否定文に書き換え、全文を入力しなさい：
+There is a restaurant in this hotel.",There isn't a restaurant in this hotel.,There is no restaurant in this hotel.|there's no restaurant in this hotel.,,【解説】There is の否定文は < There isn't [is not] ... > です。< There is no ... > でも同じ意味になります。
+L11_grammar,fill,"【全文入力】次の文を否定文に書き換え、全文を入力しなさい：
+There was a tall tree here five years ago.",There wasn't a tall tree here five years ago.,There was no tall tree here five years ago.,,【解説】There was の否定文は < There wasn't [was not] ... > です。
+L11_grammar,fill,"【全文入力】次の文を疑問文に書き換え、全文を入力しなさい：
+There are some books on the desk.",Are there any books on the desk?,,,【解説】There are の疑問文は Are there ...? にし、some は any に変えます。
+L11_grammar,fill,"【全文入力】次の文を疑問文に書き換え、全文を入力しなさい：
+There was a festival here yesterday.",Was there a festival here yesterday?,,,【解説】There was の疑問文は Was there ...? です。
+L11_grammar,fill,【全文入力】「この道路には信号機が1つもありません。」を英語にし、全文を入力しなさい：,There aren't any traffic lights on this road.,There are no traffic lights on this road.,,【解説】< There aren't any traffic lights on this road. > または < There are no traffic lights on this road. > です。
+L11_grammar,fill,【全文入力】「あなたの町には図書館がありますか。」を英語にし、全文を入力しなさい：,Is there a library in your town?,,,【解説】< Is there a library in your town? > です。
+L11_grammar,fill,【全文入力】「このホテルには部屋がいくつありますか。」を英語にし、全文を入力しなさい：,How many rooms are there in this hotel?,,,【解説】数をたずねる How many + 複数名詞 + are there ...? の形です。
+L11_grammar,fill,【全文入力】「冷蔵庫には牛乳がどのくらいありますか。」を英語にし、全文を入力しなさい：,How much milk is there in the fridge?,,,【解説】量をたずねる How much + 数えられない名詞 + is there ...? の形です。
+L11_grammar,fill,【全文入力】「あなたの家族は何人ですか。」を There を使って英語にし、全文を入力しなさい：（How で始める）,How many people are there in your family?,,,【解説】< How many people are there in your family? > です。
+L11_grammar,fill,【全文入力】「ホテルと銀行の間に背の高い木が何本かあります。」を英語にし、全文を入力しなさい：,There are some tall trees between the hotel and the bank.,,,【解説】複数なので There are。between A and B で「AとBの間に」です。
+L11_grammar,fill,【全文入力】「テーブルの上にパンが3切れあります。」を英語にし、全文を入力しなさい：,There are three slices of bread on the table.,There are three pieces of bread on the table.,,【解説】パンは a slice [piece] of bread。3切れなので slices [pieces] です。
+L11_grammar,fill,【全文入力】「あの銀行の裏手にドラッグストアが1軒あります。」を英語にし、全文を入力しなさい：,There is a drugstore behind that bank.,there's a drugstore behind that bank.|There is a drugstore behind the bank.|there's a drugstore behind the bank.,,【解説】behind は「〜の後ろに」。< There is a drugstore behind that bank. > です。
+L11_grammar,fill,【全文入力】「昨日、ここでお祭りがありました。」を英語にし、全文を入力しなさい：,There was a festival here yesterday.,,,【解説】過去・単数なので There was です。
+L11_grammar,fill,【全文入力】「このあたりにコーヒーショップはありますか。」を英語にし、全文を入力しなさい：（around here を使う）,Are there any coffee shops around here?,Is there a coffee shop around here?,,【解説】複数なら Are there any coffee shops ...?、単数なら Is there a coffee shop ...? です。
+L11_grammar,fill,【全文入力】「沖縄では雨がたくさん降りますか。」を There を使って英語にし、全文を入力しなさい：,Is there a lot of rain in Okinawa?,,,【解説】rain は数えられない名詞なので Is there a lot of rain ...? です。
+L11_read,fill,"「彼女は学校に通っていません。家族を助けなければならないのです。」 (1語)
+She doesn't go to school. She (  ) help her family.",must,,,【解説】must + 動詞の原形 で「〜しなければならない」です。
+L11_read,fill,"「彼女は『将来は看護師として働きたい』と言っています。」 (1語)
+She says, ""I want to work as a (  ) in the future.""",nurse,,,【解説】本文に I want to work as a nurse in the future とあります。
+L11_read,fill,【全文入力】「彼女には時間もお金もありません。」を英語にし、全文を入力しなさい：（There で始める）,There is no time or money for her.,there's no time or money for her.,,【解説】< There is no time or money for her. > no ~ or ... で「〜も…もない」です。
+L11_read,fill,【全文入力】「農場にはたくさんのカカオの木がありますが、彼は決してチョコレートを食べません。」を英語にし、全文を入力しなさい：,"There are many cacao trees on the farm, but he never eats chocolate.",,,【解説】never は一般動詞の前に置きます。三人称単数なので eats です。
+L11_read,fill,"「彼は毎日6時間以上働くので、学校に行くことができません。」 (1語)
+He works over six hours every day, so he (  ) go to school.",cannot,,,【解説】cannot [can't] + 動詞の原形 で「〜できない」です。
+L11_read,fill,"「世界銀行によれば、とても貧しい人々は1日わずか1.9ドルで生活しています。」 (1語)
+(  ) the World Bank, very poor people in the world live on only 1.9 dollars a day.",According,,,【解説】according to ~ で「〜によれば」です。
+L11_read,fill,"「さあ、行動を起こしてこれらの問題を解決しましょう！」 (1語)
+Let's take (  ) and resolve these problems!",action,,,【解説】take action で「行動を起こす」です。
+L11_read,fill,【全文入力】「小さな行動でさえ、少しずつ世界を変えることができます。」を英語にし、全文を入力しなさい：（Even で始める）,Even small actions can change the world little by little.,,,【解説】even は「〜でさえ」、little by little は「少しずつ」です。
+L11_read,choice,How does the girl from Cambodia make money?,She collects reusable garbage and sells it.,,She collects reusable garbage and sells it.|She works on a cacao farm.|She works as a nurse.|She sells chocolate.,【解説】She collects reusable garbage. She sells the garbage and gets about five dollars a day. とあります。
+L11_read,choice,How long does the boy in Ghana work every day?,He works over six hours every day.,,He works over six hours every day.|He works about two hours every day.|He works only one hour every day.|He works all night.,"【解説】He works over six hours every day, so he cannot go to school. とあります。"
+L11_read,choice,How many children in the world don't go to school?,Over 303 million children.,,Over 303 million children.|Over 3 million children.|About 80 children.|About 1.9 billion children.,"【解説】Globally, over 303 million children don't go to school. とあります。"
+L11_read,choice,本文で世界の問題として挙げられているものを選びなさい。,Poverty.,,Poverty.|Too much homework.|Too many holidays.|Too much chocolate.,"【解説】There are many problems such as poverty, lack of education and the destruction of the environment. とあります。"
+L11_read,choice,ガーナの少年が毎年稼ぐ金額として正しいものを選びなさい。,80 dollars a year.,,80 dollars a year.|5 dollars a year.|1.9 dollars a year.|303 dollars a year.,【解説】He makes only 80 dollars a year. とあります。（5ドルはカンボジアの少女の1日分、1.9ドルは貧しい人々の1日の生活費です）
+L11_vocab,fill,「自然の，天然の」を表す英単語〔表現〕を入力しなさい：,natural,,,【解説】natural：自然の，天然の。a natural history museum（自然史博物館）。
+L11_vocab,fill,「歴史」を表す英単語〔表現〕を入力しなさい：,history,,,【解説】history：歴史。natural history：自然史。
+L11_vocab,fill,「旅行者，観光客」を表す英単語〔表現〕を入力しなさい：,tourist,,,【解説】tourist：旅行者，観光客。There were a lot of tourists in the town.
+L11_vocab,fill,「橋」を表す英単語〔表現〕を入力しなさい：,bridge,,,【解説】bridge：橋。There is a long bridge over the river.
+L11_vocab,fill,「教会」を表す英単語〔表現〕を入力しなさい：,church,,,【解説】church：教会。There was a church by the river ten years ago.
+L11_vocab,fill,「交通信号（2語）」を表す英単語〔表現〕を入力しなさい：,traffic light,traffic lights,,【解説】traffic light：交通信号（2語）。複数形は traffic lights。
+L11_vocab,fill,「道路」を表す英単語〔表現〕を入力しなさい：,road,,,【解説】road：道路。There aren't any traffic lights on this road.
+L11_vocab,fill,「ペンギン」を表す英単語〔表現〕を入力しなさい：,penguin,,,【解説】penguin：ペンギン。African penguins（アフリカのペンギン）。
+L11_vocab,fill,「夢」を表す英単語〔表現〕を入力しなさい：,dream,,,【解説】dream：夢。She has a dream.（彼女には夢があります）
+L11_vocab,fill,「農場」を表す英単語〔表現〕を入力しなさい：,farm,,,【解説】farm：農場。He works on a cacao farm.
+L11_vocab,fill,「〜を集める」を表す英単語〔表現〕を入力しなさい：,collect,,,【解説】collect：〜を集める。She collects reusable garbage.
+L11_vocab,fill,「貧しい」を表す英単語〔表現〕を入力しなさい：,poor,,,【解説】poor：貧しい。名詞形は poverty（貧困）。
+L11_vocab,fill,「教育」を表す英単語〔表現〕を入力しなさい：,education,,,【解説】education：教育。lack of education（教育の不足）。
+L11_vocab,fill,「〜を解決する」を表す英単語〔表現〕を入力しなさい：,resolve,,,【解説】resolve：〜を解決する。Let's take action and resolve these problems!
+L11_vocab,fill,「パン屋」を表す英単語〔表現〕を入力しなさい：,bakery,,,【解説】bakery：パン屋。建物や店に関する語です。
+L11_vocab,fill,「ドラッグストア，薬局」を表す英単語〔表現〕を入力しなさい：,drugstore,,,【解説】drugstore：ドラッグストア，薬局。There is a drugstore behind that bank.
+L11_vocab,fill,「ガソリンスタンド（2語）」を表す英単語〔表現〕を入力しなさい：,gas station,,,【解説】gas station：ガソリンスタンド（2語）。建物や店に関する語です。
+L11_vocab,fill,「冷蔵庫」を表す英単語〔表現〕を入力しなさい：,fridge,,,【解説】fridge：冷蔵庫。How much milk is there in the fridge?
+L11_vocab,fill,「フライドポテト（2語）」を表す英単語〔表現〕を入力しなさい：,French fries,,,【解説】French fries：フライドポテト（2語）。食べ物に関する語です。
+L11_vocab,fill,「ホットドッグ（2語）」を表す英単語〔表現〕を入力しなさい：,hot dog,,,【解説】hot dog：ホットドッグ（2語）。食べ物に関する語です。
+L11_vocab,fill,"「たとえば」を表す表現を入力しなさい（2語）：
+There are many problems in the world. (  ) (  ), poverty is a big problem.",for example,,,【解説】for example で「たとえば」です。
+L11_vocab,choice,次の英単語の意味として正しいものを選びなさい：[ actually ],実際は,,実際は|たとえば|とくに|もうすぐ,"【解説】actually は「実際は」。Actually, penguins don't drink water.（実際は、ペンギンは水を飲みません）"
+L11_vocab,choice,次の英単語の意味として正しいものを選びなさい：[ destruction ],破壊,,破壊|教育|貧困|行動,【解説】destruction は「破壊」。the destruction of the environment（環境破壊）。
+L12_grammar,fill,"「私は母と同じくらいの背の高さです。」 (1語)
+I am as (  ) as my mother.",tall,,,【解説】< A is as + 原級 + as B > で「AはBと同じくらい〜だ」です。as と as の間は原級（変化させない形）です。
+L12_grammar,fill,"「ユミは私の姉と同じくらい速く走ります。」 (1語)
+Yumi runs as (  ) as my sister.",fast,,,【解説】as ~ as の間には原級を入れます。fast（速く）は副詞です。
+L12_grammar,fill,"「ヨシキはロバートと同じくらいサッカーが上手です。」 (1語)
+Yoshiki plays soccer as (  ) as Robert.",well,,,【解説】「上手に」は副詞 well。as well as ~ で「〜と同じくらい上手に」です。
+L12_grammar,fill,"「この箱はあの箱ほど重くありません。」 (1語)
+This box is not as (  ) as that one.",heavy,,,【解説】< A is not as + 原級 + as B > で「AはBほど〜ではない」です。
+L12_grammar,fill,"「英語は私にとって数学ほど難しくありません。」 (1語)
+English is not as (  ) as math for me.",difficult,,,【解説】< not as + 原級 + as ~ > の形です。difficult は比較級にしません。
+L12_grammar,choice,「この橋はあの橋ほど長くありません。」を表す正しい英文を選びなさい。,This bridge is not as long as that one.,,This bridge is not as long as that one.|This bridge is not as longer as that one.|This bridge not as long as that one.|This bridge is not as long than that one.,【解説】< not as + 原級 + as ~ > です。as の間は longer ではなく long、後ろは than ではなく as です。
+L12_grammar,fill,"「ケンはボブより年上です。」 (1語)
+Ken is (  ) than Bob.",older,,,【解説】「〜より…」は < 比較級 + than ~ > で表します。old の比較級は older です。
+L12_grammar,fill,"「この本はあの本より面白いです。」 (1語)
+This book is (  ) interesting than that one.",more,,,【解説】interesting のように長い語は more + 原級 で比較級を作ります。
+L12_grammar,fill,"「ジョンはビルより速く泳げます。」 (1語)
+John can swim (  ) than Bill.",faster,,,【解説】fast の比較級は faster です。
+L12_grammar,fill,"「私の母は父より忙しかったです。」 (1語)
+My mother was (  ) than my father.",busier,,,【解説】busy は y を i に変えて -er をつけます。(busy ➔ busier)
+L12_grammar,fill,"「もっとゆっくり話してください。」 (2語)
+Please speak (  ) (  ).",more slowly,,,【解説】slowly は more + 原級 の形で比較級にします。
+L12_grammar,fill,"「私の犬はあなたの犬より大きいです。」 (1語)
+My dog is (  ) than yours.",bigger,larger,,【解説】big は g を重ねて -er をつけます。(big ➔ bigger)
+L12_grammar,fill,"「この質問は私にとってあの質問より難しかったです。」 (2語)
+This question was (  ) (  ) for me than that one.",more difficult,,,【解説】difficult は more difficult が比較級です。
+L12_grammar,choice,「ユカは姉より上手に英語を話します。」を表す正しい英文を選びなさい。,Yuka speaks English better than her sister.,,Yuka speaks English better than her sister.|Yuka speaks English more good than her sister.|Yuka speaks English gooder than her sister.|Yuka speaks English best than her sister.,【解説】well（上手に）の比較級は better です。
+L12_grammar,choice,「サッカーは日本で野球より人気がありますか。」を表す正しい英文を選びなさい。,Is soccer more popular than baseball in Japan?,,Is soccer more popular than baseball in Japan?|Is soccer popularer than baseball in Japan?|Is soccer more popularer than baseball in Japan?|Is soccer most popular than baseball in Japan?,【解説】popular は more popular が比較級です。-er と more を重ねて使うことはできません。
+L12_grammar,fill,"「ジョンは彼のクラスでいちばん背が高い男の子です。」 (1語)
+John is the (  ) boy in his class.",tallest,,,【解説】「いちばん〜」は < the + 最上級 > で表します。tall の最上級は tallest です。
+L12_grammar,fill,"「この辞書は3冊の中でいちばん役に立ちます。」 (1語)
+This dictionary is the (  ) useful of the three.",most,,,【解説】useful は the most useful が最上級です。
+L12_grammar,fill,"「チハルは家族の中でいちばん早く起きます。」 (1語)
+Chiharu gets up the (  ) in her family.",earliest,,,【解説】early は y を i に変えて -est。(early ➔ earliest)
+L12_grammar,fill,"「ケンは3人の中でいちばん背が高いです。」 (1語)
+Ken is the tallest (  ) the three.",of,,,【解説】「〜の中で」は、範囲が複数のもの（the three / all）なら of、場所・集団（in his class / in Japan）なら in を使います。
+L12_grammar,fill,"「富士山は日本でいちばん高い山です。」 (1語)
+Mt. Fuji is the highest mountain (  ) Japan.",in,,,【解説】Japan のような場所・範囲には in を使います。
+L12_grammar,fill,"「私の母は家族の中でいちばん忙しいです。」 (1語)
+My mother is the busiest (  ) my family.",in,,,【解説】my family のようなまとまりには in を使います。
+L12_grammar,fill,"「私のネコは3匹の中でいちばんかわいいです。」 (1語)
+My cat is the cutest (  ) the three.",of,,,【解説】the three のように数を表す語には of を使います。
+L12_grammar,fill,"「リサはクラスでいちばん上手に歌えます。」 (1語)
+Lisa can sing the (  ) in our class.",best,,,【解説】well（上手に）の最上級は best です。(well ➔ better ➔ best)
+L12_grammar,fill,"「その試合の点数は歴史上最悪でした。」 (1語)
+The score in the game was the (  ) in history.",worst,,,【解説】bad の最上級は worst です。(bad ➔ worse ➔ worst)
+L12_grammar,choice,「これは私の町でいちばん長い橋です。」を表す正しい英文を選びなさい。,This is the longest bridge in my town.,,This is the longest bridge in my town.|This is the most long bridge in my town.|This is longest bridge in my town.|This is the longer bridge in my town.,【解説】long は longest。最上級には the をつけます。
+L12_grammar,choice,「この質問は全部の中でいちばん難しいです。」を表す正しい英文を選びなさい。,This question is the most difficult of all.,,This question is the most difficult of all.|This question is the difficultest of all.|This question is more difficult of all.|This question is the more difficult of all.,【解説】difficult は the most difficult が最上級です。
+L12_grammar,fill,"「図書館と体育館では、どちらが古いですか。」 (1語)
+(  ) is older, the library or the gym?",Which,,,"【解説】2つのものを比べて「どちらが〜？」は Which is 比較級, A or B? です。"
+L12_grammar,fill,"「あなたのクラスで、いちばん背が高い生徒は誰ですか。」 (1語)
+(  ) is the tallest student in your class?",Who,,,【解説】人を比べるときは Who を使います。
+L12_grammar,fill,"「あなたは犬と猫では、どちらのほうが好きですか。」 (1語)
+Which do you like (  ), dogs or cats?",better,,,"【解説】2つを比べて「どちらのほうが好き」は Which do you like better, A or B? です。"
+L12_grammar,fill,"「あなたは何色がいちばん好きですか。」 (1語)
+What color do you like the (  )?",best,,,【解説】「いちばん好き」は like ~ the best です。
+L12_grammar,fill,"「あなたの家族の中で、いちばん早く起きるのは誰ですか。」「私の父です。」 (1語)
+A: Who gets up the earliest in your family?
+B: My father (  ).",does,,,【解説】一般動詞の疑問文に答えるので does を使います。< My father does. >
+L12_grammar,choice,「東京と京都では、どちらが小さいですか。」を表す正しい英文を選びなさい。,"Which is smaller, Tokyo or Kyoto?",,"Which is smaller, Tokyo or Kyoto?|Which is smallest, Tokyo or Kyoto?|Who is smaller, Tokyo or Kyoto?|Which is more small, Tokyo or Kyoto?",【解説】2つの比較なので比較級 smaller。物・場所なので Which を使います。
+L12_grammar,choice,「あなたのクラスでいちばん速く走るのは誰ですか。」を表す正しい英文を選びなさい。,Who runs the fastest in your class?,,Who runs the fastest in your class?|Who runs faster in your class?|Which runs the fastest in your class?|Who run the fastest in your class?,【解説】Who が主語なので動詞は三人称単数の runs。最上級 the fastest を使います。
+L12_grammar,fill,【全文入力】「ボブはトムより年上です。」を英語にし、全文を入力しなさい：,Bob is older than Tom.,,,【解説】< Bob is older than Tom. > です。
+L12_grammar,fill,"【全文入力】次の文を、Bob を主語にして as ~ as の否定文に書き換え、全文を入力しなさい：
+Tom is taller than Bob.",Bob is not as tall as Tom.,,,【解説】「TomはBobより背が高い」＝「BobはTomほど背が高くない」。< Bob is not [isn't] as tall as Tom. >
+L12_grammar,fill,"【全文入力】次の文とほぼ同じ内容になるように、Mika を主語にして比較級を使った文に書き換え、全文を入力しなさい：
+Kayo is taller than Mika.",Mika is shorter than Kayo.,,,【解説】「KayoはMikaより背が高い」＝「MikaはKayoより背が低い」。tall の反対は short です。
+L12_grammar,fill,【全文入力】「私の犬はあなたの犬より大きいです。」を英語にし、全文を入力しなさい：（yours を使う）,My dog is bigger than yours.,My dog is larger than yours.,,【解説】< My dog is bigger than yours. > yours は your dog のことです。
+L12_grammar,fill,【全文入力】「この歌はあの歌ほど有名ではありません。」を英語にし、全文を入力しなさい：,This song isn't as famous as that one.,This song isn't as famous as that song.|This song isn't as famous as that.,,【解説】< This song isn't [is not] as famous as that one. > です。famous は変化させません。
+L12_grammar,fill,【全文入力】「このカメラはあのカメラより安いです。」を英語にし、全文を入力しなさい：,This camera is cheaper than that one.,This camera is cheaper than that camera.,,【解説】cheap の比較級は cheaper です。
+L12_grammar,fill,【全文入力】「富士山は日本でいちばん高い山です。」を英語にし、全文を入力しなさい：,Mt. Fuji is the highest mountain in Japan.,Mount Fuji is the highest mountain in Japan.,,【解説】< Mt. Fuji is the highest mountain in Japan. > です。
+L12_grammar,fill,【全文入力】「この質問はすべての中でいちばん簡単です。」を英語にし、全文を入力しなさい：,This question is the easiest of all.,,,【解説】easy は y を i に変えて -est。< the easiest of all > です。
+L12_grammar,fill,【全文入力】「ミホは3人の中でいちばん若いです。」を英語にし、全文を入力しなさい：,Miho is the youngest of the three.,,,【解説】「3人の中で」は of the three です。
+L12_grammar,fill,【全文入力】「ケンは彼のクラスでいちばん熱心に英語を勉強します。」を英語にし、全文を入力しなさい：,Ken studies English the hardest in his class.,Ken studies English hardest in his class.,,【解説】hard（熱心に）の最上級 hardest。副詞の最上級の the は省略できます。
+L12_grammar,fill,【全文入力】「あなたはブドウとイチゴでは、どちらのほうが好きですか。」を英語にし、全文を入力しなさい：,"Which do you like better, grapes or strawberries?","Which do you like better, strawberries or grapes?",,"【解説】< Which do you like better, grapes or strawberries? > です。"
+L12_grammar,fill,【全文入力】「あなたはどの教科がいちばん好きですか。」を英語にし、全文を入力しなさい：,Which subject do you like the best?,What subject do you like the best?,,【解説】< Which [What] subject do you like the best? > です。
+L12_grammar,fill,【全文入力】「サッカーとバスケットボールでは、どちらが人気がありますか。」を英語にし、全文を入力しなさい：,"Which is more popular, soccer or basketball?","Which is more popular, basketball or soccer?",,"【解説】popular は more popular。< Which is more popular, soccer or basketball? > です。"
+L12_grammar,fill,【全文入力】「このスマートフォンはあれより重いです。」を英語にし、全文を入力しなさい：,This smartphone is heavier than that one.,This smartphone is heavier than that.,,【解説】heavy は y を i に変えて -er。(heavy ➔ heavier)
+L12_grammar,fill,【全文入力】「その寺院はこの市でいちばん古いです。」を英語にし、全文を入力しなさい：（That temple で始める）,That temple is the oldest in this city.,,,【解説】old の最上級 oldest。場所を表す in this city を使います。
+L12_read,fill,"「あなたの家は、通りのすべての家の中でいちばん大きいです！」 カッコ内の語を適当な形にして入力しなさい：
+Your house is the ( big ) of all the houses on your street!",biggest,,,【解説】big の最上級は g を重ねて biggest です。
+L12_read,fill,"「私は英語よりヒンディー語のほうが上手に話せます。」 カッコ内の語を適当な形にして入力しなさい：
+I speak Hindi ( well ) than English.",better,,,【解説】well の比較級は better です。
+L12_read,choice,Which are the two main languages in India?,English and Hindi.,,English and Hindi.|Japanese and Hindi.|English and Chinese.|Hindi and Spanish.,【解説】English and Hindi are the two main languages. とあります。
+L12_read,fill,【全文入力】「インドにはいくつの言語がありますか。」を英語にし、全文を入力しなさい：（How で始める）,How many languages are there in India?,,,【解説】数をたずねる < How many + 複数名詞 + are there ...? > です。
+L12_read,fill,【全文入力】「ヒンディー語はいちばん広く話されている言語です。」を英語にし、全文を入力しなさい：（Hindi で始める）,Hindi is the most widely-spoken language.,Hindi is the most widely spoken language.,,【解説】widely-spoken は「広く話されている」。the most + 原級 で最上級です。
+L12_read,fill,"「インドには約13億人が住んでいます。」 (1語)
+About 1.3 (  ) people live in our country!",billion,,,【解説】billion は「10億」。million は「100万」です。
+L12_read,fill,"「インドには100以上の言語があります！」 (1語)
+There are (  ) than 100 languages in India!",more,,,【解説】more than ~ で「〜より多い，〜以上」です。
+L12_read,choice,How many languages are there on Indian bank notes?,15 languages.,,15 languages.|5 languages.|50 languages.|100 languages.,【解説】there are 15 languages on Indian bank notes. とあります。
+L12_read,choice,What is Anika going to do in the future?,She is going to work in America.,,She is going to work in America.|She is going to study in Japan.|She is going to teach Hindi in Japan.|She is going to live in Delhi.,【解説】I am going to work in America in the future と書かれています。
+L12_read,fill,"「私は英語をもっと熱心に勉強しなければなりません。」 (1語)
+I (  ) study English harder.",must,,,【解説】must + 動詞の原形 で「〜しなければならない」です。
+L12_read,fill,"「インドでは、それぞれの州が独自の言語を持っています。」 (1語)
+In India, each state has its (  ) language.",own,,,【解説】one's own ~ で「〜自身の，独自の」です。
+L12_read,choice,Which language does Anika sometimes use with her friends at school?,English.,,English.|Japanese.|Spanish.|French.,【解説】I sometimes talk with my friends at school in English. とあります。
+L12_read,choice,本文の内容に合う英文を選びなさい。,Each state in India has its own language.,,Each state in India has its own language.|There are a few ethnic groups in India.|Anika watches TV in English.|About 400 million people speak English in India.,【解説】each state has its own language と本文にあります。400 million 人が話すのはヒンディー語、ethnic groups は many、TV は Hindi で見ます。
+L12_read,choice,Anika は Yuta への返事で、日本語について何を求めていますか。,Tell me about the Japanese language.,,Tell me about the Japanese language.|Tell me about your school.|Send me pictures of Tokyo.|Teach me English.,【解説】最後に Tell me about the Japanese language. とあります。
+L12_vocab,fill,「毒」を表す英単語を入力しなさい：,poison,,,【解説】poison：毒。some colorful frogs have strong poison。
+L12_vocab,fill,「危険な」を表す英単語を入力しなさい：,dangerous,,,【解説】dangerous：危険な。Snakes are more dangerous than frogs.
+L12_vocab,fill,「チョウ」を表す英単語を入力しなさい：,butterfly,,,【解説】butterfly：チョウ。colorful butterflies（色とりどりのチョウ）。
+L12_vocab,fill,「カエル」を表す英単語を入力しなさい：,frog,,,【解説】frog：カエル。yellow frogs（黄色いカエル）。
+L12_vocab,fill,「ヘビ」を表す英単語を入力しなさい：,snake,,,【解説】snake：ヘビ。This orange snake is longer than the blue one.
+L12_vocab,fill,「強い」を表す英単語を入力しなさい：,strong,,,【解説】strong：強い。strong poison（強い毒）。
+L12_vocab,fill,「熱帯雨林」を表す英単語を入力しなさい：,rainforest,,,【解説】rainforest：熱帯雨林。the rainforest area（熱帯雨林エリア）。
+L12_vocab,fill,「水族館」を表す英単語を入力しなさい：,aquarium,,,【解説】aquarium：水族館。the aquarium and the planetarium（水族館とプラネタリウム）。
+L12_vocab,fill,「言語，言葉」を表す英単語を入力しなさい：,language,,,【解説】language：言語，言葉。How many languages are there in India?
+L12_vocab,fill,「地元の，その地方の」を表す英単語を入力しなさい：,local,,,【解説】local：地元の，その地方の。I read the local newspaper.
+L12_vocab,fill,「返事，答え」を表す英単語を入力しなさい：,reply,,,【解説】reply：返事，答え。Thank you for your reply.
+L12_vocab,fill,「同じ」を表す英単語を入力しなさい：,same,,,【解説】same：同じ。They are the same color.
+L12_vocab,fill,「10億（の）」を表す英単語を入力しなさい：,billion,,,【解説】billion：10億（の）。About 1.3 billion people live in India.
+L12_vocab,fill,「バナナ」を表す英単語を入力しなさい：,banana,bananas,,【解説】banana：バナナ。果物に関する語です。
+L12_vocab,fill,「イチゴ」を表す英単語を入力しなさい：,strawberry,strawberrys,,【解説】strawberry：イチゴ。果物に関する語です。
+L12_vocab,fill,「ブドウ」を表す英単語を入力しなさい：,grape,grapes,,【解説】grape：ブドウ。果物に関する語です。複数形 grapes で使うことが多い。
+L12_vocab,fill,「モモ」を表す英単語を入力しなさい：,peach,peachs,,【解説】peach：モモ。果物に関する語です。
+L12_vocab,fill,「パイナップル」を表す英単語を入力しなさい：,pineapple,,,【解説】pineapple：パイナップル。果物に関する語です。
+L12_vocab,fill,次の語と反対の意味の語を入力しなさい：[ cheap ],expensive,,,【解説】cheap（安い）⇔ expensive（高価な）。
+L12_vocab,fill,次の語と反対の意味の語を入力しなさい：[ light ],heavy,,,【解説】light（軽い）⇔ heavy（重い）。
+L12_vocab,fill,次の語と反対の意味の語を入力しなさい：[ easy ],difficult,,,【解説】easy（簡単な）⇔ difficult（難しい）。
+L12_vocab,fill,次の語と反対の意味の語を入力しなさい：[ wet ],dry,,,【解説】wet（ぬれた）⇔ dry（乾いた）。
+L12_vocab,fill,次の語と反対の意味の語を入力しなさい：[ thick ],thin,,,【解説】thick（厚い）⇔ thin（薄い）。
+L12_vocab,fill,"「私はヘビがこわいです。」 (2語)
+I'm (  ) (  ) snakes.",afraid of,,,【解説】be afraid of ~ で「〜を恐れる，〜がこわい」です。
+L12_vocab,choice,次の英単語の意味として正しいものを選びなさい：[ each ],それぞれの,,それぞれの|いくつかの|ほとんどの|すべての,【解説】each は「それぞれの」。Each area of the park was big.
+L12_vocab,choice,次の英単語の意味として正しいものを選びなさい：[ especially ],特に，とりわけ,,特に，とりわけ|たいてい|すぐに|同時に,【解説】especially は「特に，とりわけ」。I am especially interested in the signs at the train station.
+L12_vocab,fill,"「同時に」を表す表現を入力しなさい（4語）：
+We use many languages (  ) (  ) (  ) (  ).",at the same time,,,【解説】at the same time で「同時に」です。
+L12_forms,fill,次の語の比較級を入力しなさい：[ short ],shorter,,,【規則変化】そのまま -er / -est をつける（short ➔ shorter ➔ shortest）
+L12_forms,fill,次の語の最上級を入力しなさい：[ cheap ],cheapest,the cheapest,,【規則変化】そのまま -er / -est をつける（cheap ➔ cheaper ➔ cheapest）
+L12_forms,fill,次の語の比較級を入力しなさい：[ old ],older,,,【規則変化】そのまま -er / -est をつける（old ➔ older ➔ oldest）
+L12_forms,fill,次の語の最上級を入力しなさい：[ fast ],fastest,the fastest,,【規則変化】そのまま -er / -est をつける（fast ➔ faster ➔ fastest）
+L12_forms,fill,次の語の比較級を入力しなさい：[ large ],larger,,,【規則変化】-e で終わる語は -r / -st だけをつける（large ➔ larger ➔ largest）
+L12_forms,fill,次の語の最上級を入力しなさい：[ nice ],nicest,the nicest,,【規則変化】-e で終わる語は -r / -st だけをつける（nice ➔ nicer ➔ nicest）
+L12_forms,fill,次の語の比較級を入力しなさい：[ happy ],happier,,,【規則変化】＜子音字 ＋ y＞ は y を i に変えて -er / -est（happy ➔ happier ➔ happiest）
+L12_forms,fill,次の語の最上級を入力しなさい：[ busy ],busiest,the busiest,,【規則変化】＜子音字 ＋ y＞ は y を i に変えて -er / -est（busy ➔ busier ➔ busiest）
+L12_forms,fill,次の語の比較級を入力しなさい：[ easy ],easier,,,【規則変化】＜子音字 ＋ y＞ は y を i に変えて -er / -est（easy ➔ easier ➔ easiest）
+L12_forms,fill,次の語の最上級を入力しなさい：[ early ],earliest,the earliest,,【規則変化】＜子音字 ＋ y＞ は y を i に変えて -er / -est（early ➔ earlier ➔ earliest）
+L12_forms,fill,次の語の比較級を入力しなさい：[ heavy ],heavier,,,【規則変化】＜子音字 ＋ y＞ は y を i に変えて -er / -est（heavy ➔ heavier ➔ heaviest）
+L12_forms,fill,次の語の最上級を入力しなさい：[ hot ],hottest,the hottest,,【規則変化】＜短母音 ＋ 子音字＞ は子音字を重ねて -er / -est（hot ➔ hotter ➔ hottest）
+L12_forms,fill,次の語の比較級を入力しなさい：[ big ],bigger,,,【規則変化】＜短母音 ＋ 子音字＞ は子音字を重ねて -er / -est（big ➔ bigger ➔ biggest）
+L12_forms,fill,次の語の最上級を入力しなさい：[ thin ],thinnest,the thinnest,,【規則変化】＜短母音 ＋ 子音字＞ は子音字を重ねて -er / -est（thin ➔ thinner ➔ thinnest）
+L12_forms,fill,次の語の比較級を入力しなさい：[ famous ],more famous,,,【規則変化】長い語は前に more / most をつける（famous ➔ more famous ➔ most famous）
+L12_forms,fill,次の語の最上級を入力しなさい：[ beautiful ],most beautiful,the most beautiful,,【規則変化】長い語は前に more / most をつける（beautiful ➔ more beautiful ➔ most beautiful）
+L12_forms,fill,次の語の比較級を入力しなさい：[ important ],more important,,,【規則変化】長い語は前に more / most をつける（important ➔ more important ➔ most important）
+L12_forms,fill,次の語の最上級を入力しなさい：[ popular ],most popular,the most popular,,【規則変化】長い語は前に more / most をつける（popular ➔ more popular ➔ most popular）
+L12_forms,fill,次の語の比較級を入力しなさい：[ difficult ],more difficult,,,【規則変化】長い語は前に more / most をつける（difficult ➔ more difficult ➔ most difficult）
+L12_forms,fill,次の語の最上級を入力しなさい：[ interesting ],most interesting,the most interesting,,【規則変化】長い語は前に more / most をつける（interesting ➔ more interesting ➔ most interesting）
+L12_forms,fill,次の語の比較級を入力しなさい：[ useful ],more useful,,,【規則変化】長い語は前に more / most をつける（useful ➔ more useful ➔ most useful）
+L12_forms,fill,次の語の最上級を入力しなさい：[ expensive ],most expensive,the most expensive,,【規則変化】長い語は前に more / most をつける（expensive ➔ more expensive ➔ most expensive）
+L12_forms,fill,次の語の比較級を入力しなさい：[ easily ],more easily,,,【規則変化】長い語は前に more / most をつける（easily ➔ more easily ➔ most easily）
+L12_forms,fill,次の語の最上級を入力しなさい：[ carefully ],most carefully,the most carefully,,【規則変化】長い語は前に more / most をつける（carefully ➔ more carefully ➔ most carefully）
+L12_forms,fill,次の語の比較級を入力しなさい：[ slowly ],more slowly,,,【規則変化】長い語は前に more / most をつける（slowly ➔ more slowly ➔ most slowly）
+L12_forms,fill,次の語の比較級を入力しなさい：[ good ],better,,,【不規則変化】good ➔ better ➔ best
+L12_forms,fill,次の語の最上級を入力しなさい：[ good ],best,the best,,【不規則変化】good ➔ better ➔ best
+L12_forms,fill,次の語の最上級を入力しなさい：[ well ],best,the best,,【不規則変化】well ➔ better ➔ best
+L12_forms,fill,次の語の比較級を入力しなさい：[ bad ],worse,,,【不規則変化】bad ➔ worse ➔ worst
+L12_forms,fill,次の語の最上級を入力しなさい：[ bad ],worst,the worst,,【不規則変化】bad ➔ worse ➔ worst
+L12_forms,fill,次の語の比較級を入力しなさい：[ many ],more,,,【不規則変化】many ➔ more ➔ most
+L12_forms,fill,次の語の最上級を入力しなさい：[ much ],most,the most,,【不規則変化】much ➔ more ➔ most
+L12_forms,fill,次の語の比較級を入力しなさい：[ little ],less,,,【不規則変化】little ➔ less ➔ least
+L12_forms,fill,次の語の最上級を入力しなさい：[ little ],least,the least,,【不規則変化】little ➔ less ➔ least
