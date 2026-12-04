@@ -1386,3 +1386,483 @@ L8_vocab,fill,「書く」の過去形を入力しなさい：[ write ],wrote,,,
 L8_vocab,choice,次の英語の意味として正しいものを選びなさい：[ forget ],〜を忘れる,,〜を忘れる|〜を失う|〜を売る|〜を落とす,【解説】forget：〜を忘れる。過去形は forgot。
 L8_vocab,choice,次の英語の意味として正しいものを選びなさい：[ during ],〜の間中（ずっと）,,〜の間中（ずっと）|〜の前に|〜のあとで|〜の下に,【解説】during the trip：旅行の間中。
 L8_vocab,choice,次の英語の意味として正しいものを選びなさい：[ ~ ago ],〜前に,,〜前に|〜のあとで|〜の間|〜まで,【解説】three days ago：3日前に。
+L1_applied,sort,"「あなたはメアリーの友だちですか。」
+カードを正しい順にならべて、英文を完成させなさい。",are you Mary's friend,,are|you|Mary's|friend,【解説】完成した文：Are you Mary's friend?
+L1_applied,sort,"「私の名前はミカです。」
+カードを正しい順にならべて、英文を完成させなさい。",my name is Mika,,my|name|is|Mika,【解説】完成した文：My name is Mika.
+L1_applied,sort,"「こちらは私の友だちのケンです。」
+カードを正しい順にならべて、英文を完成させなさい。",this is my friend Ken,,this|is|my|friend|Ken,【解説】完成した文：This is my friend Ken.
+L1_applied,sort,"「私はカナダ出身ではありません。」
+カードを正しい順にならべて、英文を完成させなさい。",I am not from Canada,,I|am|not|from|Canada,【解説】完成した文：I am not from Canada.
+L1_applied,sort,"「私はタケシではありません。」
+カードを正しい順にならべて、英文を完成させなさい。",I am not Takeshi,,I|am|not|Takeshi,【解説】完成した文：I am not Takeshi.
+L1_applied,sort,"「あれは私の学校ではありません。」
+カードを正しい順にならべて、英文を完成させなさい。",that is not my school,,that|is|not|my|school,【解説】完成した文：That is not my school.
+L1_applied,sort,"「これはあなたのかばんですか。」
+カードを正しい順にならべて、英文を完成させなさい。",is this your bag,,is|this|your|bag,【解説】完成した文：Is this your bag?
+L1_applied,sort,"「あれは私の自転車です。」
+カードを正しい順にならべて、英文を完成させなさい。",that is my bike,,that|is|my|bike,【解説】完成した文：That is my bike.
+L1_applied,sort,"「あなたの犬の名前はハチですか。」
+カードを正しい順にならべて、英文を完成させなさい。",is your dog's name Hachi,,is|your|dog's|name|Hachi,【解説】完成した文：Is your dog's name Hachi?
+L1_applied,sort,"「あれはあなたの新しい自転車ですか。」
+カードを正しい順にならべて、英文を完成させなさい。",is that your new bike,,is|that|your|new|bike,【解説】完成した文：Is that your new bike?
+L1_applied,sort,"「私をユミと呼んでください。」
+カードを正しい順にならべて、英文を完成させなさい。",please call me Yumi,,please|call|me|Yumi,【解説】完成した文：Please call me Yumi.
+L1_applied,sort,"「私は東京出身の生徒です。」
+カードを正しい順にならべて、英文を完成させなさい。",I am a student from Tokyo,,I|am|a|student|from|Tokyo,【解説】完成した文：I am a student from Tokyo.
+L1_applied,sort,"「こちらは私の姉のミキです。」
+カードを正しい順にならべて、英文を完成させなさい。",this is my sister Miki,,this|is|my|sister|Miki,【解説】完成した文：This is my sister Miki.
+L1_applied,sort,"「あれは私の姉です。」
+カードを正しい順にならべて、英文を完成させなさい。",that is my sister,,that|is|my|sister,【解説】完成した文：That is my sister.
+L1_applied,sort,"「私をタクと呼んでください。」
+カードを正しい順にならべて、英文を完成させなさい。",please call me Taku,Call me Taku please,please|call|me|Taku,【解説】完成した文：Please call me Taku.
+L1_applied,sort,"「あなたは今日、とても忙しいですか。」
+カードを正しい順にならべて、英文を完成させなさい。",are you very busy today,,are|you|very|busy|today,【解説】完成した文：Are you very busy today?
+L1_applied,sort,"「私の名前はシュンです。」
+カードを正しい順にならべて、英文を完成させなさい。",my name is Shun,,my|name|is|Shun,【解説】完成した文：My name is Shun.
+L1_applied,sort,"「これはあなたのお母さんのカップではありません。」
+カードを正しい順にならべて、英文を完成させなさい。",this is not your mother's cup,,this|is|not|your|mother's|cup,【解説】完成した文：This is not your mother's cup.
+L1_applied,sort,"「これはメアリーのノートではありません。」
+カードを正しい順にならべて、英文を完成させなさい。",this is not Mary's notebook,,this|is|not|Mary's|notebook,【解説】完成した文：This is not Mary's notebook.
+L1_applied,sort,"「私は韓国出身です。」
+カードを正しい順にならべて、英文を完成させなさい。",I'm from South Korea,,I'm|from|South|Korea,【解説】完成した文：I'm from South Korea.
+L2_applied,sort,"「彼は私たちの新しい英語の先生です。」
+カードを正しい順にならべて、英文を完成させなさい。",he is our new English teacher,,he|is|our|new|English|teacher,【解説】完成した文：He is our new English teacher.
+L2_applied,sort,"「彼女は私の英語の先生ではありません。」
+カードを正しい順にならべて、英文を完成させなさい。",she is not my English teacher,,she|is|not|my|English|teacher,【解説】完成した文：She is not my English teacher.
+L2_applied,sort,"「彼女は親切な看護師です。」
+カードを正しい順にならべて、英文を完成させなさい。",she is a kind nurse,,she|is|a|kind|nurse,【解説】完成した文：She is a kind nurse.
+L2_applied,sort,"「あの本はおもしろいですか、それとも難しいですか。」
+カードを正しい順にならべて、英文を完成させなさい。",is that book interesting or difficult,,is|that|book|interesting|or|difficult,【解説】完成した文：Is that book interesting or difficult?
+L2_applied,sort,"「それはハツカダイコンです。」
+カードを正しい順にならべて、英文を完成させなさい。",it is a radish,,it|is|a|radish,【解説】完成した文：It is a radish.
+L2_applied,sort,"「あの男の人は誰ですか。」
+カードを正しい順にならべて、英文を完成させなさい。",who is that man,,who|is|that|man,【解説】完成した文：Who is that man?
+L2_applied,sort,"「あの建物は何ですか。」
+カードを正しい順にならべて、英文を完成させなさい。",what is that building,,what|is|that|building,【解説】完成した文：What is that building?
+L2_applied,sort,"「あなたの家は新しいですか、それとも古いですか。」
+カードを正しい順にならべて、英文を完成させなさい。",is your house new or old,,is|your|house|new|or|old,【解説】完成した文：Is your house new or old?
+L2_applied,sort,"「この箱は大きくありません。」
+カードを正しい順にならべて、英文を完成させなさい。",this box is not big,,this|box|is|not|big,【解説】完成した文：This box is not big.
+L2_applied,sort,"「彼は会社員ではありません。」
+カードを正しい順にならべて、英文を完成させなさい。",he is not an office worker,,he|is|not|an|office|worker,【解説】完成した文：He is not an office worker.
+L2_applied,sort,"「この学校は大きいです。」
+カードを正しい順にならべて、英文を完成させなさい。",this school is big,,this|school|is|big,【解説】完成した文：This school is big.
+L2_applied,sort,"「彼女はジョンのお姉さんですか。」
+カードを正しい順にならべて、英文を完成させなさい。",is she John's sister,,is|she|John's|sister,【解説】完成した文：Is she John's sister?
+L2_applied,sort,"「マイクは賢い男の子です。」
+カードを正しい順にならべて、英文を完成させなさい。",Mike is a smart boy,,Mike|is|a|smart|boy,【解説】完成した文：Mike is a smart boy.
+L2_applied,sort,"「彼は私の英語の先生ではありません。」
+カードを正しい順にならべて、英文を完成させなさい。",he isn't my English teacher,,he|isn't|my|English|teacher,【解説】完成した文：He isn't my English teacher.
+L2_applied,sort,"「あなたのお父さんはパイロットですか、それとも消防士ですか。」
+カードを正しい順にならべて、英文を完成させなさい。",is your father a pilot or a firefighter,,is|your|father|a|pilot|or|a|firefighter,【解説】完成した文：Is your father a pilot or a firefighter?
+L2_applied,sort,"「彼女の家は大きくて新しいです。」
+カードを正しい順にならべて、英文を完成させなさい。",her house is big and new,,her|house|is|big|and|new,【解説】完成した文：Her house is big and new.
+L2_applied,sort,"「あの女の人は誰ですか。」
+カードを正しい順にならべて、英文を完成させなさい。",who is that lady,,who|is|that|lady,【解説】完成した文：Who is that lady?
+L2_applied,sort,"「あの背の高い女の人は私の先生です。」
+カードを正しい順にならべて、英文を完成させなさい。",that tall woman is my teacher,,that|tall|woman|is|my|teacher,【解説】完成した文：That tall woman is my teacher.
+L2_applied,sort,"「彼女はトムのお母さんです。」
+カードを正しい順にならべて、英文を完成させなさい。",she is Tom's mother,,she|is|Tom's|mother,【解説】完成した文：She is Tom's mother.
+L2_applied,sort,"「それはおもちゃですか、それとも道具ですか。」
+カードを正しい順にならべて、英文を完成させなさい。",is it a toy or a tool,,is|it|a|toy|or|a|tool,【解説】完成した文：Is it a toy or a tool?
+L3_applied,sort,"「私は毎日、友だちとサッカーをします。」
+カードを正しい順にならべて、英文を完成させなさい。",I play soccer with my friends every day,every day I play soccer with my friends|I play soccer every day with my friends,I|play|soccer|with|my|friends|every|day,【解説】完成した文：I play soccer with my friends every day.
+L3_applied,sort,"「私は放課後にテニスの練習をします。」
+カードを正しい順にならべて、英文を完成させなさい。",I practice tennis after school,after school I practice tennis,I|practice|tennis|after|school,【解説】完成した文：I practice tennis after school.
+L3_applied,sort,"「あなたは放課後にテニスをしますか。」
+カードを正しい順にならべて、英文を完成させなさい。",do you play tennis after school,,do|you|play|tennis|after|school,【解説】完成した文：Do you play tennis after school?
+L3_applied,sort,"「私は朝食にパンを食べません。」
+カードを正しい順にならべて、英文を完成させなさい。",I don't eat bread for breakfast,,I|don't|eat|bread|for|breakfast,【解説】完成した文：I don't eat bread for breakfast.
+L3_applied,sort,"「私は学校で日本語を話しません。」
+カードを正しい順にならべて、英文を完成させなさい。",I don't speak Japanese at school,,I|don't|speak|Japanese|at|school,【解説】完成した文：I don't speak Japanese at school.
+L3_applied,sort,"「あなたは何のスポーツが好きですか。」
+カードを正しい順にならべて、英文を完成させなさい。",what sport do you like,,what|sport|do|you|like,【解説】完成した文：What sport do you like?
+L3_applied,sort,"「私は犬を2匹飼っています。」
+カードを正しい順にならべて、英文を完成させなさい。",I have two dogs,,I|have|two|dogs,【解説】完成した文：I have two dogs.
+L3_applied,sort,"「あなたは手に何を持っていますか。」
+カードを正しい順にならべて、英文を完成させなさい。",what do you have in your hand,,what|do|you|have|in|your|hand,【解説】完成した文：What do you have in your hand?
+L3_applied,sort,"「あなたたちはよい友だちです。」
+カードを正しい順にならべて、英文を完成させなさい。",you are good friends,,you|are|good|friends,【解説】完成した文：You are good friends.
+L3_applied,sort,"「あれらは私の姉のコートです。」
+カードを正しい順にならべて、英文を完成させなさい。",those are my sister's coats,,those|are|my|sister's|coats,【解説】完成した文：Those are my sister's coats.
+L3_applied,sort,"「私は1本もペンを持っていません。」
+カードを正しい順にならべて、英文を完成させなさい。",I don't have any pens,,I|don't|have|any|pens,【解説】完成した文：I don't have any pens.
+L3_applied,sort,"「私は彼らと一緒に勉強します。」
+カードを正しい順にならべて、英文を完成させなさい。",I study with them,,I|study|with|them,【解説】完成した文：I study with them.
+L3_applied,sort,"「あなたは鉛筆を何本持っていますか。」
+カードを正しい順にならべて、英文を完成させなさい。",how many pencils do you have,,how|many|pencils|do|you|have,【解説】完成した文：How many pencils do you have?
+L3_applied,sort,"「あなたたちはよい野球選手です。」
+カードを正しい順にならべて、英文を完成させなさい。",you are good baseball players,,you|are|good|baseball|players,【解説】完成した文：You are good baseball players .
+L3_applied,sort,"「私はかばんの中に本を何冊か持っています。」
+カードを正しい順にならべて、英文を完成させなさい。",I have some books in my bag,,I|have|some|books|in|my|bag,【解説】完成した文：I have some books in my bag.
+L3_applied,sort,"「私たちは学校で英語を話しません。」
+カードを正しい順にならべて、英文を完成させなさい。",we don't speak English at school,,we|don't|speak|English|at|school,【解説】完成した文：We don't speak English at school.
+L3_applied,sort,"「あれらのコートは古いです。」
+カードを正しい順にならべて、英文を完成させなさい。",those coats are old,,those|coats|are|old,【解説】完成した文：Those coats are old.
+L3_applied,sort,"「ケンとボブは放課後にサッカーを練習します。」
+カードを正しい順にならべて、英文を完成させなさい。",Ken and Bob practice soccer after school,After school Ken and Bob practice soccer,Ken|and|Bob|practice|soccer|after|school,【解説】完成した文：Ken and Bob practice soccer after school.
+L3_applied,sort,"「あなたは彼を知っていますか。」
+カードを正しい順にならべて、英文を完成させなさい。",do you know him,,do|you|know|him,【解説】完成した文：Do you know him?
+L3_applied,sort,"「あなたは日本出身ですか。」
+カードを正しい順にならべて、英文を完成させなさい。",are you from Japan,,are|you|from|Japan,【解説】完成した文：Are you from Japan?
+L4_applied,sort,"「彼女は毎朝6時に起きます。」
+カードを正しい順にならべて、英文を完成させなさい。",she gets up at six every morning,Every morning she gets up at six,she|gets|up|at|six|every|morning,【解説】完成した文：She gets up at six every morning.
+L4_applied,sort,"「彼は放課後に図書館へ行きます。」
+カードを正しい順にならべて、英文を完成させなさい。",he goes to the library after school,after school he goes to the library,he|goes|to|the|library|after|school,【解説】完成した文：He goes to the library after school.
+L4_applied,sort,"「私の父は夕食後にテレビを見ます。」
+カードを正しい順にならべて、英文を完成させなさい。",my father watches TV after dinner,After dinner my father watches TV,my|father|watches|TV|after|dinner,【解説】完成した文：My father watches TV after dinner.
+L4_applied,sort,"「ケンは放課後に図書館へ行きません。」
+カードを正しい順にならべて、英文を完成させなさい。",Ken doesn't go to the library after school,after school Ken doesn't go to the library,Ken|doesn't|go|to|the|library|after|school,【解説】完成した文：Ken doesn't go to the library after school.
+L4_applied,sort,"「私の兄は音楽を聞きません。」
+カードを正しい順にならべて、英文を完成させなさい。",my brother doesn't listen to music,,my|brother|doesn't|listen|to|music,【解説】完成した文：My brother doesn't listen to music.
+L4_applied,sort,"「あなたのお姉さんは英語を教えますか。」
+カードを正しい順にならべて、英文を完成させなさい。",does your sister teach English,,does|your|sister|teach|English,【解説】完成した文：Does your sister teach English?
+L4_applied,sort,"「彼女はたいてい7時に朝食を食べます。」
+カードを正しい順にならべて、英文を完成させなさい。",she usually eats breakfast at seven,Usually she eats breakfast at seven,she|usually|eats|breakfast|at|seven,【解説】完成した文：She usually eats breakfast at seven.
+L4_applied,sort,"「私はいつも朝食に牛乳を飲みます。」
+カードを正しい順にならべて、英文を完成させなさい。",I always drink milk for breakfast,,I|always|drink|milk|for|breakfast,【解説】完成した文：I always drink milk for breakfast.
+L4_applied,sort,"「私の母はいつも夕食を作ります。」
+カードを正しい順にならべて、英文を完成させなさい。",my mother always cooks dinner,,my|mother|always|cooks|dinner,【解説】完成した文：My mother always cooks dinner.
+L4_applied,sort,"「あなたの学校は何時に終わりますか。」
+カードを正しい順にならべて、英文を完成させなさい。",what time does your school end,,what|time|does|your|school|end,【解説】完成した文：What time does your school end?
+L4_applied,sort,"「私は横浜に住んでいます。」
+カードを正しい順にならべて、英文を完成させなさい。",I live in Yokohama,,I|live|in|Yokohama,【解説】完成した文：I live in Yokohama.
+L4_applied,sort,"「彼はどこに住んでいますか。」
+カードを正しい順にならべて、英文を完成させなさい。",where does he live,,where|does|he|live,【解説】完成した文：Where does he live?
+L4_applied,sort,"「文化祭はいつ始まりますか。」
+カードを正しい順にならべて、英文を完成させなさい。",when does the school festival start,,when|does|the|school|festival|start,【解説】完成した文：When does the school festival start?
+L4_applied,sort,"「あなたの学校は何時に始まりますか。」
+カードを正しい順にならべて、英文を完成させなさい。",what time does your school start,,what|time|does|your|school|start,【解説】完成した文：What time does your school start?
+L4_applied,sort,"「トムは日曜日に学校へ行きません。」
+カードを正しい順にならべて、英文を完成させなさい。",Tom doesn't go to school on Sunday,,Tom|doesn't|go|to|school|on|Sunday,【解説】完成した文：Tom doesn't go to school on Sunday.
+L4_applied,sort,"「この電車は京都に行きますか。」
+カードを正しい順にならべて、英文を完成させなさい。",does this train go to Kyoto,,does|this|train|go|to|Kyoto,【解説】完成した文：Does this train go to Kyoto?
+L4_applied,sort,"「夏休みは8月31日に終わります。」
+カードを正しい順にならべて、英文を完成させなさい。",the summer vacation ends on August 31,,the|summer|vacation|ends|on|August|31,【解説】完成した文：The summer vacation ends on August 31.
+L4_applied,sort,"「ジェーンは毎日英語を勉強します。」
+カードを正しい順にならべて、英文を完成させなさい。",Jane studies English every day,Every day Jane studies English,Jane|studies|English|every|day,【解説】完成した文：Jane studies English every day.
+L4_applied,sort,"「それらはたいていどこにすんでいますか。」
+カードを正しい順にならべて、英文を完成させなさい。",where do they usually live,,where|do|they|usually|live,【解説】完成した文：Where do they usually live?
+L4_applied,sort,"「彼女はバスで学校へ行きます。」
+カードを正しい順にならべて、英文を完成させなさい。",she goes to school by bus,,she|goes|to|school|by|bus,【解説】完成した文：She goes to school by bus.
+L5_applied,sort,"「この赤い傘は私の姉のものです。」
+カードを正しい順にならべて、英文を完成させなさい。",this red umbrella is my sister's,,this|red|umbrella|is|my|sister's,【解説】完成した文：This red umbrella is my sister's.
+L5_applied,sort,"「このペンケースは私のものです。」
+カードを正しい順にならべて、英文を完成させなさい。",this pencil case is mine,,this|pencil|case|is|mine,【解説】完成した文：This pencil case is mine .
+L5_applied,sort,"「あのかばんは誰のものですか。」
+カードを正しい順にならべて、英文を完成させなさい。",whose bag is that,,whose|bag|is|that,【解説】完成した文：Whose bag is that?
+L5_applied,sort,"「あなたの学校はどのくらい古いですか。」
+カードを正しい順にならべて、英文を完成させなさい。",how old is your school,,how|old|is|your|school,【解説】完成した文：How old is your school?
+L5_applied,sort,"「その本は彼女のものです。」
+カードを正しい順にならべて、英文を完成させなさい。",the book is hers,,the|book|is|hers,【解説】完成した文：The book is hers .
+L5_applied,sort,"「あの木はどれくらいの高さですか。」
+カードを正しい順にならべて、英文を完成させなさい。",how tall is that tree,,how|tall|is|that|tree,【解説】完成した文：How tall is that tree?
+L5_applied,sort,"「あなたは何色が好きですか。」
+カードを正しい順にならべて、英文を完成させなさい。",what color do you like,,what|color|do|you|like,【解説】完成した文：What color do you like?
+L5_applied,sort,"「あなたは兄弟が何人いますか。」
+カードを正しい順にならべて、英文を完成させなさい。",how many brothers do you have,,how|many|brothers|do|you|have,【解説】完成した文：How many brothers do you have?
+L5_applied,sort,"「誰がこの教室を掃除しますか。」
+カードを正しい順にならべて、英文を完成させなさい。",who cleans this classroom,,who|cleans|this|classroom,【解説】完成した文：Who cleans this classroom?
+L5_applied,sort,"「あなたのお父さんには兄弟が何人いますか。」
+カードを正しい順にならべて、英文を完成させなさい。",how many brothers does your father have,,how|many|brothers|does|your|father|have,【解説】完成した文：How many brothers does your father have?
+L5_applied,sort,"「この湖はどれくらいの深さですか。」
+カードを正しい順にならべて、英文を完成させなさい。",how deep is this lake,,how|deep|is|this|lake,【解説】完成した文：How deep is this lake?
+L5_applied,sort,"「その鉛筆は私のものではありません。」
+カードを正しい順にならべて、英文を完成させなさい。",that pencil is not mine,,that|pencil|is|not|mine,【解説】完成した文：That pencil is not mine.
+L5_applied,sort,"「このペンはあなたのものですか。」
+カードを正しい順にならべて、英文を完成させなさい。",is this pen yours,,is|this|pen|yours,【解説】完成した文：Is this pen yours?
+L5_applied,sort,"「あなたのカップはどちらですか、これですかそれともあれですか。」
+カードを正しい順にならべて、英文を完成させなさい。",which is your cup this one or that one,,which|is|your|cup|this|one|or|that|one,"【解説】完成した文：Which is your cup, this one or that one?"
+L5_applied,sort,"「あなたは犬と猫のどちらが好きですか。」
+カードを正しい順にならべて、英文を完成させなさい。",which do you like dogs or cats,,which|do|you|like|dogs|or|cats,"【解説】完成した文：Which do you like, dogs or cats?"
+L5_applied,sort,"「この川はどのくらいの長さですか。」
+カードを正しい順にならべて、英文を完成させなさい。",how long is this river,,how|long|is|this|river,【解説】完成した文：How long is this river?
+L5_applied,sort,"「これは誰のラケットですか。」
+カードを正しい順にならべて、英文を完成させなさい。",whose racket is this,,whose|racket|is|this,【解説】完成した文：Whose racket is this?
+L5_applied,sort,"「あの家は彼らのものです。」
+カードを正しい順にならべて、英文を完成させなさい。",that house is theirs,,that|house|is|theirs,【解説】完成した文：That house is theirs.
+L5_applied,sort,"「ビッグ・ベンはどれくらい古いですか。」
+カードを正しい順にならべて、英文を完成させなさい。",how old is Big Ben,,how|old|is|Big|Ben,【解説】完成した文：How old is Big Ben?
+L5_applied,sort,"「それはどのくらいの高さですか。」
+カードを正しい順にならべて、英文を完成させなさい。",how high is it,,how|high|is|it,【解説】完成した文：How high is it?
+L6_applied,sort,"「放課後に一緒にテニスをしましょう。」
+カードを正しい順にならべて、英文を完成させなさい。",let's play tennis together after school,after school let's play tennis together,let's|play|tennis|together|after|school,【解説】完成した文：Let's play tennis together after school.
+L6_applied,sort,"「テーブルの上に皿を置いてください。」
+カードを正しい順にならべて、英文を完成させなさい。",please put the plates on the table,,please|put|the|plates|on|the|table,【解説】完成した文：Please put the plates on the table.
+L6_applied,sort,"「ここで写真をとらないでください。」
+カードを正しい順にならべて、英文を完成させなさい。",please don't take pictures here,Don't take pictures here please,please|don't|take|pictures|here,【解説】完成した文：Please don't take pictures here.
+L6_applied,sort,"「ドアを開けてください。」
+カードを正しい順にならべて、英文を完成させなさい。",please open the door,Open the door please,please|open|the|door,【解説】完成した文：Please open the door.
+L6_applied,sort,"「美術館では走らないでください。」
+カードを正しい順にならべて、英文を完成させなさい。",please don't run in the museum,,please|don't|run|in|the|museum,【解説】完成した文：Please don't run in the museum.
+L6_applied,sort,"「私の弟は上手に泳ぐことができます。」
+カードを正しい順にならべて、英文を完成させなさい。",my brother can swim well,,my|brother|can|swim|well,【解説】完成した文：My brother can swim well.
+L6_applied,sort,"「あなたは日本語を話すことができますか。」
+カードを正しい順にならべて、英文を完成させなさい。",can you speak Japanese,,can|you|speak|Japanese,【解説】完成した文：Can you speak Japanese?
+L6_applied,sort,"「私はピアノを弾くことができます。」
+カードを正しい順にならべて、英文を完成させなさい。",I can play the piano,,I|can|play|the|piano,【解説】完成した文：I can play the piano.
+L6_applied,sort,"「私はギターを弾くことができません。」
+カードを正しい順にならべて、英文を完成させなさい。",I can't play the guitar,,I|can't|play|the|guitar,【解説】完成した文：I can't play the guitar.
+L6_applied,sort,"「あなたの辞書を使ってもいいですか。」
+カードを正しい順にならべて、英文を完成させなさい。",can I use your dictionary,,can|I|use|your|dictionary,【解説】完成した文：Can I use your dictionary?
+L6_applied,sort,"「私は速く走ることができません。」
+カードを正しい順にならべて、英文を完成させなさい。",I can't run fast,,I|can't|run|fast,【解説】完成した文：I can't run fast.
+L6_applied,sort,"「道路では気をつけなさい。」
+カードを正しい順にならべて、英文を完成させなさい。",be careful on the road,,be|careful|on|the|road,【解説】完成した文：Be careful on the road.
+L6_applied,sort,"「学校に遅れてはいけません。」
+カードを正しい順にならべて、英文を完成させなさい。",don't be late for school,,don't|be|late|for|school,【解説】完成した文：Don't be late for school.
+L6_applied,sort,"「あなたは何の楽器を演奏できますか。」
+カードを正しい順にならべて、英文を完成させなさい。",what musical instruments can you play,,what|musical|instruments|can|you|play,【解説】完成した文：What musical instruments can you play?
+L6_applied,sort,"「メアリーは歌を作ることができます。」
+カードを正しい順にならべて、英文を完成させなさい。",Mary can write songs,,Mary|can|write|songs,【解説】完成した文：Mary can write songs.
+L6_applied,sort,"「あなたはここから何が見えますか。」
+カードを正しい順にならべて、英文を完成させなさい。",what can you see here,,what|can|you|see|here,【解説】完成した文：What can you see here?
+L6_applied,sort,"「ご注文はお決まりですか。」
+カードを正しい順にならべて、英文を完成させなさい。",are you ready to order,,are|you|ready|to|order,【解説】完成した文：Are you ready to order?
+L6_applied,sort,"「どうぞこのいすに座ってください。」
+カードを正しい順にならべて、英文を完成させなさい。",please sit on this chair,Sit on this chair please,please|sit|on|this|chair,【解説】完成した文：Please sit on this chair.
+L6_applied,sort,"「公園へ行きましょう。」
+カードを正しい順にならべて、英文を完成させなさい。",let's go to the park,,let's|go|to|the|park,【解説】完成した文：Let's go to the park.
+L6_applied,sort,"「あなたは子供たちに日本語を教えることができますか。」
+カードを正しい順にならべて、英文を完成させなさい。",can you teach Japanese to children,,can|you|teach|Japanese|to|children,【解説】完成した文：Can you teach Japanese to children?
+L7_applied,sort,"「私は今、自分の部屋を掃除しています。」
+カードを正しい順にならべて、英文を完成させなさい。",I am cleaning my room now,Now I am cleaning my room,I|am|cleaning|my|room|now,【解説】完成した文：I am cleaning my room now.
+L7_applied,sort,"「私は今、父の車を洗っています。」
+カードを正しい順にならべて、英文を完成させなさい。",I am washing my father's car now,now I am washing my father's car,I|am|washing|my|father's|car|now,【解説】完成した文：I am washing my father’s car now.
+L7_applied,sort,"「ケンは今、英語を勉強しています。」
+カードを正しい順にならべて、英文を完成させなさい。",Ken is studying English now,Now Ken is studying English,Ken|is|studying|English|now,【解説】完成した文：Ken is studying English now.
+L7_applied,sort,"「彼らは今、体育館でバスケットボールをしています。」
+カードを正しい順にならべて、英文を完成させなさい。",they are playing basketball in the gym now,Now they are playing basketball in the gym,they|are|playing|basketball|in|the|gym|now,【解説】完成した文：They are playing basketball in the gym now.
+L7_applied,sort,"「彼らは公園でサッカーをしています。」
+カードを正しい順にならべて、英文を完成させなさい。",they are playing soccer in the park,,they|are|playing|soccer|in|the|park,【解説】完成した文：They are playing soccer in the park.
+L7_applied,sort,"「あなたは今、何を食べていますか。」
+カードを正しい順にならべて、英文を完成させなさい。",what are you eating now,,what|are|you|eating|now,【解説】完成した文：What are you eating now?
+L7_applied,sort,"「私の母は今、台所で料理をしています。」
+カードを正しい順にならべて、英文を完成させなさい。",my mother is cooking in the kitchen now,Now my mother is cooking in the kitchen,my|mother|is|cooking|in|the|kitchen|now,【解説】完成した文：My mother is cooking in the kitchen now.
+L7_applied,sort,"「あなたは今、テレビを見ていますか。」
+カードを正しい順にならべて、英文を完成させなさい。",are you watching TV now,,are|you|watching|TV|now,【解説】完成した文：Are you watching TV now?
+L7_applied,sort,"「あの男の子たちは公園で走っています。」
+カードを正しい順にならべて、英文を完成させなさい。",those boys are running in the park,,those|boys|are|running|in|the|park,【解説】完成した文：Those boys are running in the park.
+L7_applied,sort,"「ジェーンは今、手紙を書いていません。」
+カードを正しい順にならべて、英文を完成させなさい。",Jane is not writing a letter now,Now Jane is not writing a letter,Jane|is|not|writing|a|letter|now,【解説】完成した文：Jane is not writing a letter now.
+L7_applied,sort,"「ケンは今何をしていますか。」
+カードを正しい順にならべて、英文を完成させなさい。",what is Ken doing now,,what|is|Ken|doing|now,【解説】完成した文：What is Ken doing now?
+L7_applied,sort,"「あなたの妹は今、眠っていますか。」
+カードを正しい順にならべて、英文を完成させなさい。",is your sister sleeping now,,is|your|sister|sleeping|now,【解説】完成した文：Is your sister sleeping now?
+L7_applied,sort,"「誰が居間でピアノを弾いていますか。」
+カードを正しい順にならべて、英文を完成させなさい。",who is playing the piano in the living room,,who|is|playing|the|piano|in|the|living|room,【解説】完成した文：Who is playing the piano in the living room?
+L7_applied,sort,"「トムは今、本を読んでいません。」
+カードを正しい順にならべて、英文を完成させなさい。",Tom is not reading a book now,now Tom is not reading a book,Tom|is|not|reading|a|book|now,【解説】完成した文：Tom is not reading a book now.
+L7_applied,sort,"「私たちは今、テレビを見ていません。」
+カードを正しい順にならべて、英文を完成させなさい。",we are not watching TV now,Now we are not watching TV,we|are|not|watching|TV|now,【解説】完成した文：We are not watching TV now.
+L7_applied,sort,"「彼女は今、友だちと話しています。」
+カードを正しい順にならべて、英文を完成させなさい。",she is talking with her friends now,Now she is talking with her friends,she|is|talking|with|her|friends|now,【解説】完成した文：She is talking with her friends now.
+L7_applied,sort,"「彼女たちは今公園で走っていません。」
+カードを正しい順にならべて、英文を完成させなさい。",they are not running in the park now,now they are not running in the park,they|are|not|running|in|the|park|now,【解説】完成した文：They are not running in the park now.
+L7_applied,sort,"「トムは今、どこで泳いでいますか。」
+カードを正しい順にならべて、英文を完成させなさい。",where is Tom swimming now,,where|is|Tom|swimming|now,【解説】完成した文：Where is Tom swimming now?
+L7_applied,sort,"「ルーシーは今、公園で犬と走っていますか。」
+カードを正しい順にならべて、英文を完成させなさい。",is Lucy running with her dog in the park now,,is|Lucy|running|with|her|dog|in|the|park|now,【解説】完成した文：Is Lucy running with her dog in the park now?
+L7_applied,sort,"「彼女はテレビを見ているところですか。」
+カードを正しい順にならべて、英文を完成させなさい。",is she watching TV,,is|she|watching|TV,【解説】完成した文：Is she watching TV?
+L8_applied,sort,"「私は昨日、友だちと公園へ行きました。」
+カードを正しい順にならべて、英文を完成させなさい。",I went to the park with my friend yesterday,Yesterday I went to the park with my friend,I|went|to|the|park|with|my|friend|yesterday,【解説】完成した文：I went to the park with my friend yesterday.
+L8_applied,sort,"「私は昨晩、数学を勉強しました。」
+カードを正しい順にならべて、英文を完成させなさい。",I studied math last night,last night I studied math,I|studied|math|last|night,【解説】完成した文：I studied math last night.
+L8_applied,sort,"「ケンは昨夜、数学を勉強しました。」
+カードを正しい順にならべて、英文を完成させなさい。",Ken studied math last night,Last night Ken studied math,Ken|studied|math|last|night,【解説】完成した文：Ken studied math last night.
+L8_applied,sort,"「あなたは昨日の朝、何を食べましたか。」
+カードを正しい順にならべて、英文を完成させなさい。",what did you eat yesterday morning,,what|did|you|eat|yesterday|morning,【解説】完成した文：What did you eat yesterday morning?
+L8_applied,sort,"「ボブは２日前に自分の車を洗いました。」
+カードを正しい順にならべて、英文を完成させなさい。",Bob washed his car two days ago,two days ago Bob washed his car,Bob|washed|his|car|two|days|ago,【解説】完成した文：Bob washed his car two days ago .
+L8_applied,sort,"「私たちは先週、京都を訪れました。」
+カードを正しい順にならべて、英文を完成させなさい。",we visited Kyoto last week,Last week we visited Kyoto,we|visited|Kyoto|last|week,【解説】完成した文：We visited Kyoto last week.
+L8_applied,sort,"「彼女は昨日、宿題をしませんでした。」
+カードを正しい順にならべて、英文を完成させなさい。",she didn't do her homework yesterday,Yesterday she didn't do her homework,she|didn't|do|her|homework|yesterday,【解説】完成した文：She didn't do her homework yesterday.
+L8_applied,sort,"「あなたは今朝朝食を食べましたか。」
+カードを正しい順にならべて、英文を完成させなさい。",did you eat breakfast this morning,,did|you|eat|breakfast|this|morning,【解説】完成した文：Did you eat breakfast this morning?
+L8_applied,sort,"「彼はいつその手紙を書きましたか。」
+カードを正しい順にならべて、英文を完成させなさい。",when did he write the letter,,when|did|he|write|the|letter,【解説】完成した文：When did he write the letter?
+L8_applied,sort,"「私は3日前に新しい自転車を買いました。」
+カードを正しい順にならべて、英文を完成させなさい。",I bought a new bike three days ago,Three days ago I bought a new bike,I|bought|a|new|bike|three|days|ago,【解説】完成した文：I bought a new bike three days ago.
+L8_applied,sort,"「あなたは先週末どこへ行きましたか。」
+カードを正しい順にならべて、英文を完成させなさい。",where did you go last weekend,,where|did|you|go|last|weekend,【解説】完成した文：Where did you go last weekend?
+L8_applied,sort,"「マイクは昨日、私に電話をしませんでした。」
+カードを正しい順にならべて、英文を完成させなさい。",Mike didn't call me yesterday,Yesterday Mike didn't call me,Mike|didn't|call|me|yesterday,【解説】完成した文：Mike didn't call me yesterday.
+L8_applied,sort,"「あなたは昨日、図書館で本を読みましたか。」
+カードを正しい順にならべて、英文を完成させなさい。",did you read a book in the library yesterday,,did|you|read|a|book|in|the|library|yesterday,【解説】完成した文：Did you read a book in the library yesterday?
+L8_applied,sort,"「彼らは昨日何を取りましたか。」
+カードを正しい順にならべて、英文を完成させなさい。",what did they take yesterday,,what|did|they|take|yesterday,【解説】完成した文：What did they take yesterday?
+L8_applied,sort,"「私の姉は昨夜、おいしい夕食を作りました。」
+カードを正しい順にならべて、英文を完成させなさい。",my sister made a delicious dinner last night,Last night my sister made a delicious dinner,my|sister|made|a|delicious|dinner|last|night,【解説】完成した文：My sister made a delicious dinner last night.
+L8_applied,sort,"「あなたは昨日、誰に会いましたか。」
+カードを正しい順にならべて、英文を完成させなさい。",who did you meet yesterday,,who|did|you|meet|yesterday,【解説】完成した文：Who did you meet yesterday?
+L8_applied,sort,"「私は昨日公園へ行きませんでした。」
+カードを正しい順にならべて、英文を完成させなさい。",I did not go to the park yesterday,yesterday I did not go to the park,I|did|not|go|to|the|park|yesterday,【解説】完成した文：I did not go to the park yesterday.
+L8_applied,sort,"「彼らは2日前に東京に着きました。」
+カードを正しい順にならべて、英文を完成させなさい。",they arrived in Tokyo two days ago,Two days ago they arrived in Tokyo,they|arrived|in|Tokyo|two|days|ago,【解説】完成した文：They arrived in Tokyo two days ago.
+L8_applied,sort,"「彼は昨夜自分の車を使いませんでした。」
+カードを正しい順にならべて、英文を完成させなさい。",he did not use his car last night,last night he did not use his car,he|did|not|use|his|car|last|night,【解説】完成した文：He did not use his car last night.
+L8_applied,sort,"「私たちは先週、その手紙を送りませんでした。」
+カードを正しい順にならべて、英文を完成させなさい。",we didn't send the letter last week,last week we didn't send the letter,we|didn't|send|the|letter|last|week,【解説】完成した文：We didn't send the letter last week.
+L9_applied,sort,"「私たちは先週の日曜日、遊園地にいました。」
+カードを正しい順にならべて、英文を完成させなさい。",we were at the amusement park last Sunday,Last Sunday we were at the amusement park,we|were|at|the|amusement|park|last|Sunday,【解説】完成した文：We were at the amusement park last Sunday.
+L9_applied,sort,"「私は昨日とても忙しかったです。」
+カードを正しい順にならべて、英文を完成させなさい。",I was very busy yesterday,yesterday I was very busy,I|was|very|busy|yesterday,【解説】完成した文：I was very busy yesterday.
+L9_applied,sort,"「彼はその時、台所にいませんでした。」
+カードを正しい順にならべて、英文を完成させなさい。",he wasn't in the kitchen then,,he|wasn't|in|the|kitchen|then,【解説】完成した文：He wasn't in the kitchen then.
+L9_applied,sort,"「あなたはその時、何をしていましたか。」
+カードを正しい順にならべて、英文を完成させなさい。",what were you doing then,,what|were|you|doing|then,【解説】完成した文：What were you doing then?
+L9_applied,sort,"「彼女は昨夜、家にいませんでした。」
+カードを正しい順にならべて、英文を完成させなさい。",she was not at home last night,last night she was not at home,she|was|not|at|home|last|night,【解説】完成した文：She was not at home last night.
+L9_applied,sort,"「私の姉は3時に勉強していました。」
+カードを正しい順にならべて、英文を完成させなさい。",my sister was studying at three o'clock,At three o'clock my sister was studying,my|sister|was|studying|at|three|o'clock,【解説】完成した文：My sister was studying at three o'clock.
+L9_applied,sort,"「その時、誰が体育館で走っていましたか。」
+カードを正しい順にならべて、英文を完成させなさい。",who was running in the gym then,,who|was|running|in|the|gym|then,【解説】完成した文：Who was running in the gym then?
+L9_applied,sort,"「その時、誰があなたに怒っていましたか。」
+カードを正しい順にならべて、英文を完成させなさい。",who was angry at you at that time,,who|was|angry|at|you|at|that|time,【解説】完成した文：Who was angry at you at that time?
+L9_applied,sort,"「昨日は雨でした。」
+カードを正しい順にならべて、英文を完成させなさい。",it was rainy yesterday,Yesterday it was rainy,it|was|rainy|yesterday,【解説】完成した文：It was rainy yesterday.
+L9_applied,sort,"「あなたの家から公園までどのくらいの距離ですか。」
+カードを正しい順にならべて、英文を完成させなさい。",how far is it from your house to the park,,how|far|is|it|from|your|house|to|the|park,【解説】完成した文：How far is it from your house to the park?
+L9_applied,sort,"「ジャネットはその時、音楽を聞いていませんでした。」
+カードを正しい順にならべて、英文を完成させなさい。",Janet wasn't listening to music then,,Janet|wasn't|listening|to|music|then,【解説】完成した文：Janet wasn't listening to music then.
+L9_applied,sort,"「昨日は何曜日でしたか。」
+カードを正しい順にならべて、英文を完成させなさい。",what day was it yesterday,,what|day|was|it|yesterday,【解説】完成した文：What day was it yesterday?
+L9_applied,sort,"「ボブとトムはその時、テニスをしていました。」
+カードを正しい順にならべて、英文を完成させなさい。",Bob and Tom were playing tennis then,,Bob|and|Tom|were|playing|tennis|then,【解説】完成した文：Bob and Tom were playing tennis then.
+L9_applied,sort,"「今日は何曜日ですか。」
+カードを正しい順にならべて、英文を完成させなさい。",what day is it today,,what|day|is|it|today,【解説】完成した文：What day is it today?
+L9_applied,sort,"「私の父はその時、新聞を読んでいませんでした。」
+カードを正しい順にならべて、英文を完成させなさい。",my father wasn't reading the newspaper then,,my|father|wasn't|reading|the|newspaper|then,【解説】完成した文：My father wasn't reading the newspaper then.
+L9_applied,sort,"「トムは昨日、学校を欠席していましたか。」
+カードを正しい順にならべて、英文を完成させなさい。",was Tom absent from school yesterday,,was|Tom|absent|from|school|yesterday,【解説】完成した文：Was Tom absent from school yesterday?
+L9_applied,sort,"「ここからあなたの家までどのくらいの距離ですか。」
+カードを正しい順にならべて、英文を完成させなさい。",how far is it from here to your house,,how|far|is|it|from|here|to|your|house,【解説】完成した文：How far is it from here to your house?
+L9_applied,sort,"「私は今朝、とてものどが渇いていました。」
+カードを正しい順にならべて、英文を完成させなさい。",I was very thirsty this morning,This morning I was very thirsty,I|was|very|thirsty|this|morning,【解説】完成した文：I was very thirsty this morning.
+L9_applied,sort,"「トムはその時、宿題をしていませんでした。」
+カードを正しい順にならべて、英文を完成させなさい。",Tom was not doing his homework then,,Tom|was|not|doing|his|homework|then,【解説】完成した文：Tom was not doing his homework then.
+L9_applied,sort,"「アレックスの小さな店はテレビで放送されました。」
+カードを正しい順にならべて、英文を完成させなさい。",Alex's little shop was on TV,,Alex's|little|shop|was|on|TV,【解説】完成した文：Alex's little shop was on TV.
+L10_applied,sort,"「私は来週、祖父を訪ねるつもりです。」
+カードを正しい順にならべて、英文を完成させなさい。",I am going to visit my grandfather next week,Next week I am going to visit my grandfather,I|am|going|to|visit|my|grandfather|next|week,【解説】完成した文：I am going to visit my grandfather next week.
+L10_applied,sort,"「私は明日、友だちを訪ねるつもりです。」
+カードを正しい順にならべて、英文を完成させなさい。",I am going to visit my friend tomorrow,tomorrow I am going to visit my friend,I|am|going|to|visit|my|friend|tomorrow,【解説】完成した文：I am going to visit my friend tomorrow.
+L10_applied,sort,"「あなたは今夜、何をするつもりですか。」
+カードを正しい順にならべて、英文を完成させなさい。",what are you going to do tonight,,what|are|you|going|to|do|tonight,【解説】完成した文：What are you going to do tonight?
+L10_applied,sort,"「明日は晴れるでしょう。」
+カードを正しい順にならべて、英文を完成させなさい。",it will be sunny tomorrow,Tomorrow it will be sunny,it|will|be|sunny|tomorrow,【解説】完成した文：It will be sunny tomorrow.
+L10_applied,sort,"「あなたの兄〔弟〕はいつ日本に帰ってくる予定ですか。」
+カードを正しい順にならべて、英文を完成させなさい。",when is your brother going to come back to Japan,,when|is|your|brother|going|to|come|back|to|Japan,【解説】完成した文：When is your brother going to come back to Japan?
+L10_applied,sort,"「私は明日、早く起きるつもりです。」
+カードを正しい順にならべて、英文を完成させなさい。",I will get up early tomorrow,Tomorrow I will get up early,I|will|get|up|early|tomorrow,【解説】完成した文：I will get up early tomorrow.
+L10_applied,sort,"「あなたはどのくらい日本に滞在する予定ですか。」
+カードを正しい順にならべて、英文を完成させなさい。",how long are you going to stay in Japan,,how|long|are|you|going|to|stay|in|Japan,【解説】完成した文：How long are you going to stay in Japan?
+L10_applied,sort,"「私は今夜、ジョンに電話します。」
+カードを正しい順にならべて、英文を完成させなさい。",I will call John tonight,tonight I will call John,I|will|call|John|tonight,【解説】完成した文：I will call John tonight.
+L10_applied,sort,"「あなたはどうやって学校に来ますか。」
+カードを正しい順にならべて、英文を完成させなさい。",how do you come to school,,how|do|you|come|to|school,【解説】完成した文：How do you come to school?
+L10_applied,sort,"「なぜあなたは昨日そんなに疲れていたのですか。」
+カードを正しい順にならべて、英文を完成させなさい。",why were you so tired yesterday,,why|were|you|so|tired|yesterday,【解説】完成した文：Why were you so tired yesterday?
+L10_applied,sort,"「このコンピュータを使ってもいいですか。」
+カードを正しい順にならべて、英文を完成させなさい。",can I use your computer,,can|I|use|your|computer,【解説】完成した文：Can I use your computer?
+L10_applied,sort,"「ここで写真を撮ってもいいですか。」
+カードを正しい順にならべて、英文を完成させなさい。",may I take pictures here,,may|I|take|pictures|here,【解説】完成した文：May I take pictures here?
+L10_applied,sort,"「あなたは自分の部屋を掃除しなければなりません。」
+カードを正しい順にならべて、英文を完成させなさい。",you must clean your room,,you|must|clean|your|room,【解説】完成した文：You must clean your room.
+L10_applied,sort,"「明日の朝は雪が降るかもしれません。」
+カードを正しい順にならべて、英文を完成させなさい。",it may snow tomorrow morning,,it|may|snow|tomorrow|morning,【解説】完成した文：It may snow tomorrow morning.
+L10_applied,sort,"「彼女は先生に違いありません。」
+カードを正しい順にならべて、英文を完成させなさい。",she must be a teacher,,she|must|be|a|teacher,【解説】完成した文：She must be a teacher.
+L10_applied,sort,"「あなたはこの部屋で食べてはいけません。」
+カードを正しい順にならべて、英文を完成させなさい。",you must not eat in this room,,you|must|not|eat|in|this|room,【解説】完成した文：You must not eat in this room.
+L10_applied,sort,"「あなたは明日何をする予定ですか。」
+カードを正しい順にならべて、英文を完成させなさい。",what are you going to do tomorrow,,what|are|you|going|to|do|tomorrow,【解説】完成した文：What are you going to do tomorrow?
+L10_applied,sort,"「あなたの兄は来月どこへ行く予定ですか。」
+カードを正しい順にならべて、英文を完成させなさい。",where is your brother going to go next month,,where|is|your|brother|going|to|go|next|month,【解説】完成した文：Where is your brother going to go next month?
+L10_applied,sort,"「あなたは昨日、なぜ学校を欠席したのですか。」
+カードを正しい順にならべて、英文を完成させなさい。",why were you absent from school yesterday,,why|were|you|absent|from|school|yesterday,【解説】完成した文：Why were you absent from school yesterday?
+L10_applied,sort,"「この絵を見てもいいですが、さわってはいけません。」
+カードを正しい順にならべて、英文を完成させなさい。",you may look at this picture but you must not touch it,,you|may|look|at|this|picture|but|you|must|not|touch|it,"【解説】完成した文：You may look at this picture, but you must not touch it."
+L11_applied,sort,"「机の上に猫が1匹います。」
+カードを正しい順にならべて、英文を完成させなさい。",there is a cat on the desk,,there|is|a|cat|on|the|desk,【解説】完成した文：There is a cat on the desk.
+L11_applied,sort,"「私の町には動物園があります。」
+カードを正しい順にならべて、英文を完成させなさい。",there is a zoo in my town,,there|is|a|zoo|in|my|town,【解説】完成した文：There is a zoo in my town.
+L11_applied,sort,"「公園にはたくさんの子どもたちがいます。」
+カードを正しい順にならべて、英文を完成させなさい。",there are a lot of children in the park,,there|are|a|lot|of|children|in|the|park,【解説】完成した文：There are a lot of children in the park.
+L11_applied,sort,"「このあたりに病院はありますか。」
+カードを正しい順にならべて、英文を完成させなさい。",is there a hospital around here,,is|there|a|hospital|around|here,【解説】完成した文：Is there a hospital around here?
+L11_applied,sort,"「私のかばんはいすの上にあります。」
+カードを正しい順にならべて、英文を完成させなさい。",my bag is on the chair,,my|bag|is|on|the|chair,【解説】完成した文：My bag is on the chair.
+L11_applied,sort,"「この町には銀行が1つもありません。」
+カードを正しい順にならべて、英文を完成させなさい。",there aren't any banks in this town,,there|aren't|any|banks|in|this|town,【解説】完成した文：There aren't any banks in this town.
+L11_applied,sort,"「冷蔵庫に牛乳が少しあります。」
+カードを正しい順にならべて、英文を完成させなさい。",there is a little milk in the fridge,,there|is|a|little|milk|in|the|fridge,【解説】完成した文：There is a little milk in the fridge.
+L11_applied,sort,"「机の上に鉛筆が何本かありますか。」
+カードを正しい順にならべて、英文を完成させなさい。",are there any pencils on the desk,,are|there|any|pencils|on|the|desk,【解説】完成した文：Are there any pencils on the desk?
+L11_applied,sort,"「昨日、ここにはたくさんの人がいました。」
+カードを正しい順にならべて、英文を完成させなさい。",there were a lot of people here yesterday,Yesterday there were a lot of people here,there|were|a|lot|of|people|here|yesterday,【解説】完成した文：There were a lot of people here yesterday.
+L11_applied,sort,"「教室には生徒が何人いますか。」
+カードを正しい順にならべて、英文を完成させなさい。",how many students are there in the classroom,,how|many|students|are|there|in|the|classroom,【解説】完成した文：How many students are there in the classroom?
+L11_applied,sort,"「今朝、庭に雪が少しありました。」
+カードを正しい順にならべて、英文を完成させなさい。",there was a little snow in the garden this morning,this morning there was a little snow in the garden,there|was|a|little|snow|in|the|garden|this|morning,【解説】完成した文：There was a little snow in the garden this morning.
+L11_applied,sort,"「びんの中に水がどのくらいありますか。」
+カードを正しい順にならべて、英文を完成させなさい。",how much water is there in the bottle,,how|much|water|is|there|in|the|bottle,【解説】完成した文：How much water is there in the bottle?
+L11_applied,sort,"「私の学校の隣に大きな図書館があります。」
+カードを正しい順にならべて、英文を完成させなさい。",there is a big library next to my school,,there|is|a|big|library|next|to|my|school,【解説】完成した文：There is a big library next to my school.
+L11_applied,sort,"「私はパンを2枚食べました。」
+カードを正しい順にならべて、英文を完成させなさい。",I ate two slices of bread,,I|ate|two|slices|of|bread,【解説】完成した文：I ate two slices of bread.
+L11_applied,sort,"「駅の前に店が何軒かあります。」
+カードを正しい順にならべて、英文を完成させなさい。",there are some shops in front of the station,,there|are|some|shops|in|front|of|the|station,【解説】完成した文：There are some shops in front of the station.
+L11_applied,sort,"「あなたの町には川がありますか。」
+カードを正しい順にならべて、英文を完成させなさい。",is there a river in your town,,is|there|a|river|in|your|town,【解説】完成した文：Is there a river in your town?
+L11_applied,sort,"「あなたの学校には生徒が何人いますか。」
+カードを正しい順にならべて、英文を完成させなさい。",how many students are there in your school,,how|many|students|are|there|in|your|school,【解説】完成した文：How many students are there in your school?
+L11_applied,sort,"「箱の中にりんごが3つあります。」
+カードを正しい順にならべて、英文を完成させなさい。",there are three apples in the box,,there|are|three|apples|in|the|box,【解説】完成した文：There are three apples in the box.
+L11_applied,sort,"「あなたの家族は何人ですか。」
+カードを正しい順にならべて、英文を完成させなさい。",how many people are there in your family,,how|many|people|are|there|in|your|family,【解説】完成した文：How many people are there in your family?
+L11_applied,sort,"「このあたりにコーヒーショップはありますか。」
+カードを正しい順にならべて、英文を完成させなさい。",are there any coffee shops around here,,are|there|any|coffee|shops|around|here,【解説】完成した文：Are there any coffee shops around here?
+L12_applied,sort,"「この川はあの川より長いです。」
+カードを正しい順にならべて、英文を完成させなさい。",this river is longer than that one,,this|river|is|longer|than|that|one,【解説】完成した文：This river is longer than that one.
+L12_applied,sort,"「私は母と同じくらいの背の高さです。」
+カードを正しい順にならべて、英文を完成させなさい。",I am as tall as my mother,,I|am|as|tall|as|my|mother,【解説】完成した文：I am as tall as my mother.
+L12_applied,sort,"「私の兄はあなたより背が高いです。」
+カードを正しい順にならべて、英文を完成させなさい。",my brother is taller than you,,my|brother|is|taller|than|you,【解説】完成した文：My brother is taller than you.
+L12_applied,sort,"「これは私の町でいちばん古い寺です。」
+カードを正しい順にならべて、英文を完成させなさい。",this is the oldest temple in my town,,this|is|the|oldest|temple|in|my|town,【解説】完成した文：This is the oldest temple in my town.
+L12_applied,sort,"「ケンはボブより年上です。」
+カードを正しい順にならべて、英文を完成させなさい。",Ken is older than Bob,,Ken|is|older|than|Bob,【解説】完成した文：Ken is older than Bob.
+L12_applied,sort,"「この本はあの本ほどおもしろくありません。」
+カードを正しい順にならべて、英文を完成させなさい。",this book is not as interesting as that one,,this|book|is|not|as|interesting|as|that|one,【解説】完成した文：This book is not as interesting as that one.
+L12_applied,sort,"「ケンはクラスでいちばん上手に歌います。」
+カードを正しい順にならべて、英文を完成させなさい。",Ken sings the best in his class,Ken sings best in his class,Ken|sings|the|best|in|his|class,【解説】完成した文：Ken sings the best in his class.
+L12_applied,sort,"「この質問は私にとってあの質問より難しかったです。」
+カードを正しい順にならべて、英文を完成させなさい。",this question was more difficult for me than that one,,this|question|was|more|difficult|for|me|than|that|one,【解説】完成した文：This question was more difficult for me than that one.
+L12_applied,sort,"「私の犬は私の猫より大きいです。」
+カードを正しい順にならべて、英文を完成させなさい。",my dog is bigger than my cat,,my|dog|is|bigger|than|my|cat,【解説】完成した文：My dog is bigger than my cat.
+L12_applied,sort,"「あなたは夏と冬ではどちらのほうが好きですか。」
+カードを正しい順にならべて、英文を完成させなさい。",which do you like better summer or winter,,which|do|you|like|better|summer|or|winter,"【解説】完成した文：Which do you like better, summer or winter?"
+L12_applied,sort,"「ケンは3人の中でいちばん背が高いです。」
+カードを正しい順にならべて、英文を完成させなさい。",Ken is the tallest of the three,,Ken|is|the|tallest|of|the|three,【解説】完成した文：Ken is the tallest of the three.
+L12_applied,sort,"「この車はあの車より高いです。」
+カードを正しい順にならべて、英文を完成させなさい。",this car is more expensive than that one,,this|car|is|more|expensive|than|that|one,【解説】完成した文：This car is more expensive than that one.
+L12_applied,sort,"「富士山は世界でいちばん高い山ではありません。」
+カードを正しい順にならべて、英文を完成させなさい。",Mt. Fuji is not the highest mountain in the world,,Mt. Fuji|is|not|the|highest|mountain|in|the|world,【解説】完成した文：Mt. Fuji is not the highest mountain in the world.
+L12_applied,sort,"「この質問は全部の中でいちばん難しいです。」
+カードを正しい順にならべて、英文を完成させなさい。",this question is the most difficult of all,,this|question|is|the|most|difficult|of|all,【解説】完成した文：This question is the most difficult of all.
+L12_applied,sort,"「サッカーは私にとっていちばんおもしろいスポーツです。」
+カードを正しい順にならべて、英文を完成させなさい。",soccer is the most interesting sport for me,,soccer|is|the|most|interesting|sport|for|me,【解説】完成した文：Soccer is the most interesting sport for me.
+L12_applied,sort,"「ユカは私と同じくらい背が高いです。」
+カードを正しい順にならべて、英文を完成させなさい。",Yuka is as tall as I am,,Yuka|is|as|tall|as|I|am,【解説】完成した文：Yuka is as tall as I am.
+L12_applied,sort,"「あなたのクラスでいちばん速く走るのは誰ですか。」
+カードを正しい順にならべて、英文を完成させなさい。",who runs the fastest in your class,,who|runs|the|fastest|in|your|class,【解説】完成した文：Who runs the fastest in your class?
+L12_applied,sort,"「この湖はあの湖より深いです。」
+カードを正しい順にならべて、英文を完成させなさい。",this lake is deeper than that one,,this|lake|is|deeper|than|that|one,【解説】完成した文：This lake is deeper than that one.
+L12_applied,sort,"「ケンは彼のクラスでいちばん熱心に英語を勉強します。」
+カードを正しい順にならべて、英文を完成させなさい。",Ken studies English the hardest in his class,,Ken|studies|English|the|hardest|in|his|class,【解説】完成した文：Ken studies English the hardest in his class.
+L12_applied,sort,"「インドにはいくつの言語がありますか。」
+カードを正しい順にならべて、英文を完成させなさい。",how many languages are there in India,,how|many|languages|are|there|in|India,【解説】完成した文：How many languages are there in India?

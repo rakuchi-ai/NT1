@@ -1,6 +1,6 @@
 # 中1英語 演習アプリ
 
-単元を選んで、文法・READ・単語・特訓を演習できるWebアプリです。
+単元を選んで、文法・READ・応用・単語・特訓を演習できるWebアプリです。
 アプリ本体（`index.html`）と問題データ（`questions.csv`）が分かれているので、**CSV に問題を足すだけで単元が増えます**。
 
 ## ファイル構成
@@ -11,7 +11,8 @@
 
 ## できること
 - **単元を複数選択**：L9 と L10 のように、好きな単元を何個でも選べます（前回の選択は保存されます）。
-- **単元演習**：選んだ単元の「文法」「READ」を出題。🎲 **ランダム**（出題数を指定可）か、▶ **順番どおり**（全問）を選べます。
+- **単元演習**：選んだ単元の「文法」「READ」「応用」を出題。🎲 **ランダム**（出題数を指定可）か、▶ **順番どおり**（全問）を選べます。
+- **整序問題（単語カード）**：カードを順にタップして英文を組み立てます。並べた列のカードをタップするとそこから後ろが戻り、「← 1つ戻る」「リセット」も使えます。「応用」に入っています。
 - **単語学習**：選んだ単元の単語（`〜_vocab`）だけを出題します。
 - **特訓**：単元に関係なく、不規則動詞の過去形・比較級/最上級の変化形などをくり返し練習できます。
 - **間違えた問題**：自動で保存。「すべて復習」「選んだ単元だけ」で復習できます。
@@ -27,9 +28,10 @@
 |---|---|
 | `L3_grammar` | 単元 L3 の「文法」 |
 | `L3_read` | 単元 L3 の「READ」 |
+| `L3_applied` | 単元 L3 の「応用」（整序問題など。各単元20問） |
 | `L3_vocab` | 単元 L3 の「単語学習」 |
 | `past_verbs`（`L数字_` で始まらない名前） | 「特訓」（単元に関係なし） |
-| `L12_forms`（種類が grammar/read/vocab 以外） | 「特訓」 |
+| `L12_forms`（種類が grammar/read/applied/vocab 以外） | 「特訓」 |
 
 特訓の表示名は `APP_CONFIG.drills` に書くと変えられます（書かなくても category 名のまま表示されます）。
 特訓を増やしたいときは、`category` に `irregular_verbs` のような名前を付けた行を足すだけです。
@@ -40,13 +42,24 @@
 | 列 | 必須 | 内容 |
 |---|---|---|
 | `category` | ○ | 上の表のとおり（例 `L9_grammar`） |
-| `type` | ○ | `fill`（入力式）または `choice`（選択式） |
+| `type` | ○ | `fill`（入力式）、`choice`（選択式）、`sort`（整序：カードを並べる） |
 | `question` | ○ | 問題文。改行したいときはセル内で改行（または `\n` と書く） |
-| `answer` | ○ | 正解。`choice` の場合は正しい選択肢の文そのもの |
-| `accepts` |  | `fill` で正解にする別解を `|` 区切りで（例 `is eating|is having`） |
-| `options` |  | `choice` の選択肢を `|` 区切りで（表示順は毎回シャッフル） |
+| `answer` | ○ | 正解。`choice` の場合は正しい選択肢の文そのもの。`sort` の場合は **カードを正しい順に半角スペースでつないだもの** |
+| `accepts` |  | `fill` / `sort` で正解にする別解を `|` 区切りで（例 `is eating|is having`） |
+| `options` |  | `choice` の選択肢、または `sort` のカードを `|` 区切りで（表示順は毎回シャッフル） |
 | `explanation` |  | 解説（回答後に表示） |
-| `unit` / `kind` |  | 通常は不要。category の形に合わない名前を使いたいときだけ、単元（例 `L5`）や種類（`grammar` / `read` / `vocab` / `drill`）を直接指定できます |
+| `unit` / `kind` |  | 通常は不要。category の形に合わない名前を使いたいときだけ、単元（例 `L5`）や種類（`grammar` / `read` / `applied` / `vocab` / `drill`）を直接指定できます |
+
+### 整序問題（type = sort）の書き方
+- `options` にカードを `|` 区切りで書き、`answer` にそのカードを正しい順に並べた文を書きます。カードの語は `answer` と過不足なく同じにしてください（合わない行は読み込み時に除外され、画面上部に警告が出ます）。
+- 句読点（`.` `,` `?` `!`）は書かなくて大丈夫です。文の最初の語は、固有名詞と I 以外は小文字で書くと、大文字から文頭が分かってしまいません。
+- `Mt. Fuji` のように2語で1枚にしたいカードは、そのまま `Mt. Fuji` と書きます。
+- 別の並べ方も正解にしたいときは、`accepts` に `|` 区切りで書きます（例：`Yesterday I went to the park`）。
+
+```csv
+category,type,question,answer,accepts,options,explanation
+L8_applied,sort,「私は昨日、公園へ行きました。」\nカードを正しい順にならべて、英文を完成させなさい。,I went to the park yesterday,Yesterday I went to the park,I|went|to|the|park|yesterday,完成した文：I went to the park yesterday.
+```
 
 例：
 ```csv
@@ -57,7 +70,8 @@ L3_vocab,fill,「本」を表す英単語を入力しなさい：,book,,,book：
 
 ### 自動で正解扱いになるもの（accepts に書かなくてよい）
 - 大文字・小文字の違い、文末の `.` `?` `!` `,`、余分なスペース
-- 短縮形と元の形（`isn't` = `is not`、`didn't` = `did not`、`I'm` = `I am`、`I'll` = `I will`、`mustn't` = `must not`、`there's` = `there is` など）
+- 短縮形と元の形（`isn't` = `is not`、`didn't` = `did not`、`I'm` = `I am`、`I'll` = `I will`、`mustn't` = `must not`、`there's` = `there is`、`haven't` = `have not`、`I've` = `I have` など）
+- `he's` などは「is」と「has」のどちらの意味でも照合します
 - スマホ入力の `’`（全角アポストロフィ）や全角英字
 
 ### 編集時の注意
