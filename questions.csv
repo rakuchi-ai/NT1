@@ -22,7 +22,7 @@ L1_grammar,fill,"「これは私の机です。」 (1語)
 L1_grammar,fill,"「あれは私の自転車です。」 (1語)
 (     ) is my bike.",That,,,【解説】離れたものを指すときは That を使います。
 L1_grammar,fill,"「こちらはチハルです。」 (2語)
-(     ) (     ) Chiharu.",This is,,,【解説】人を紹介するときも This is ~. を使います。
+(     ) (     ) Chiharu.",This is,Here is,,【解説】人を紹介するときも This is ~. を使います。
 L1_grammar,fill,"「これはメアリーのノートではありません。」 (1語)
 This (     ) Mary's notebook.",isn't,,,【解説】is not の短縮形は isn't です。
 L1_grammar,fill,"「あれはあなたの鉛筆ですか。」 (1語)
@@ -198,13 +198,13 @@ L2_vocab,fill,次の語と反対の意味の語を入力しなさい：[ long ],
 L2_vocab,fill,次の語と反対の意味の語を入力しなさい：[ young ],old,,,【解説】young（若い）⇔ old（年をとった）。
 L2_vocab,choice,次の英単語の意味として正しいものを選びなさい：[ woman ],女の人，女性,,女の人，女性|男の人，男性|女の子|お母さん,【解説】woman：女の人，女性。複数形は women です。
 L3_grammar,fill,"「私はテニスが好きです。」 (1語)
-I (     ) tennis.",like,,,【解説】一般動詞の文です。like：〜が好きである。
+I (     ) tennis.",like,love|enjoy,,【解説】一般動詞の文です。like：〜が好きである。
 L3_grammar,fill,"「私は放課後にテニスの練習をします。」 (1語)
 I practice tennis (     ) school.",after,,,【解説】after school：放課後に。
 L3_grammar,fill,"「あなたは上手にサッカーをします。」 (1語)
-You play soccer (     ).",well,,,【解説】well：上手に。
+You play soccer (     ).",well,very well|nicely,,【解説】well：上手に。
 L3_grammar,fill,"「私は学校で日本語を話しません。」 (2語)
-I (     ) (     ) Japanese at school.",don't speak,,,【解説】一般動詞の否定文は < do not [don't] + 動詞の原形 > です。
+I (     ) (     ) Japanese at school.",don't speak,don't use,,【解説】一般動詞の否定文は < do not [don't] + 動詞の原形 > です。
 L3_grammar,fill,"「あなたは毎日英語を勉強しますか。」 (1語)
 (     ) you study English every day?",Do,,,【解説】一般動詞の疑問文は Do で始めます。
 L3_grammar,fill,"「あなたは毎日英語を勉強しますか。」「はい、勉強します。」 (2語)
@@ -216,7 +216,7 @@ B: No, (     ) (     ).",I don't,,,"【解説】No, I don't. です。"
 L3_grammar,fill,"「あなたは手に何を持っていますか。」 (1語)
 What (     ) you have in your hand?",do,,,【解説】疑問詞 + do + 主語 + 動詞 ~? の語順です。
 L3_grammar,fill,"「私はペンが何本か必要です。」 (1語)
-I need (     ) pens.",some,,,【解説】肯定文では some（いくつかの）を使います。
+I need (     ) pens.",some,several|a few|many,,【解説】肯定文では some（いくつかの）を使います。
 L3_grammar,fill,"「私は1本もペンを持っていません。」 (1語)
 I don't have (     ) pens.",any,,,【解説】否定文・疑問文では any を使います。
 L3_grammar,fill,"「あなたは何本ペンが必要ですか。」 (2語)
@@ -303,7 +303,7 @@ L3_vocab,fill,「選手，競技者」を表す英単語〔表現〕を入力し
 L3_vocab,choice,次の英単語の意味として正しいものを選びなさい：[ over there ],あそこに，向こうに,,あそこに，向こうに|こちらに|〜の上に|そのあとで,【解説】over there：あそこに。
 L3_vocab,choice,次の英単語の意味として正しいものを選びなさい：[ their ],彼（女）らの，それらの,,彼（女）らの，それらの|私たちの|彼を|あなたの,【解説】their：彼（女）らの。
 L4_grammar,fill,"「ケンは本が好きです。」 (1語)
-Ken (     ) books.",likes,,,【解説】主語が三人称単数の現在形では動詞に s をつけます。
+Ken (     ) books.",likes,loves|enjoys,,【解説】主語が三人称単数の現在形では動詞に s をつけます。
 L4_grammar,fill,"「彼は放課後に図書館へ行きます。」 (1語)
 He (     ) to the library after school.",goes,,,【解説】go は -es をつけて goes になります。
 L4_grammar,fill,"「リサは毎日英語を勉強します。」 (1語)
@@ -311,7 +311,7 @@ Lisa (     ) English every day.",studies,,,【解説】<子音字 + y> は y を
 L4_grammar,fill,"「彼女は午前中に英語のテレビ番組を見ます。」 (1語)
 She (     ) an English TV program in the morning.",watches,,,【解説】-ch で終わる動詞には -es をつけます。
 L4_grammar,fill,"「スミスさんは2匹のネコを飼っています。」 (1語)
-Mr. Smith (     ) two cats.",has,,,【解説】have の三単現は has です。
+Mr. Smith (     ) two cats.",has,keeps|owns,,【解説】have の三単現は has です。
 L4_grammar,fill,"「私の兄は音楽を聞きません。」 (2語)
 My brother (     ) (     ) to music.",doesn't listen,,,【解説】三人称単数の否定文は < doesn't + 動詞の原形 > です。
 L4_grammar,fill,"「ケンはテレビゲームをしません。」 (3語)
@@ -325,7 +325,7 @@ L4_grammar,fill,"「ケンはテニスをしますか。」「いいえ、しま
 A: Does Ken play tennis?
 B: No, (     ) (     ).",he doesn't,,,"【解説】No, he doesn't. です。"
 L4_grammar,fill,"「私はいつも朝食に牛乳を飲みます。」 (1語)
-I (     ) drink milk for breakfast.",always,,,【解説】always：いつも。一般動詞の前に置きます。
+I (     ) drink milk for breakfast.",always,usually,,【解説】always：いつも。一般動詞の前に置きます。
 L4_grammar,fill,"「ジャネットは決して納豆を食べません。」 (1語)
 Janet (     ) eats natto.",never,,,【解説】never：決して〜ない。
 L4_grammar,fill,"「あなたはどこに住んでいますか。」 (1語)
@@ -445,7 +445,7 @@ L5_grammar,fill,"「あなたは兄弟が何人いますか。」 (2語)
 L5_grammar,fill,"「あなたのお母さんの身長はどれくらいですか。」 (2語)
 (     ) (     ) is your mother?",How tall,,,【解説】身長をたずねるときは How tall です。
 L5_grammar,fill,"「富士山はどれくらいの高さですか。」 (2語)
-(     ) (     ) is Mt. Fuji?",How high,,,【解説】山の高さは How high です。
+(     ) (     ) is Mt. Fuji?",How high,How tall,,【解説】山の高さは How high です。
 L5_grammar,fill,"「利根川はどれくらいの長さですか。」 (2語)
 (     ) (     ) is the Tone River?",How long,,,【解説】長さは How long です。
 L5_grammar,fill,"「この湖はどれくらいの深さですか。」 (2語)
@@ -463,7 +463,7 @@ L5_grammar,fill,"「あなたのカップはどちらですか、これですか
 L5_grammar,fill,"「あなたはアイスティーとホットティーのどちらが欲しいですか。」 (1語)
 (     ) do you want, iced tea or hot tea?",Which,,,"【解説】Which do you want, A or B? です。"
 L5_grammar,fill,"「あなたは何の教科が好きですか。」 (2語)
-(     ) (     ) do you like?",What subject,,,【解説】What + 名詞 ~? で「何の〜」とたずねます。
+(     ) (     ) do you like?",What subject,What class,,【解説】What + 名詞 ~? で「何の〜」とたずねます。
 L5_grammar,fill,「子供」の複数形を入力しなさい：[ child ] (1語),children,,,【解説】child の複数形は不規則で children です。
 L5_grammar,choice,「これは誰のラケットですか。」を表す正しい英文を選びなさい。,Whose racket is this?,,Whose racket is this?|Who racket is this?|Whose is racket this?|Which racket this is?,【解説】Whose + 名詞 + be動詞 + 主語? の語順です。
 L5_grammar,choice,A: Whose is this racket? B: ( ) 空所に入る答えを選びなさい。,It's mine.,,It's mine.|It's me.|It's my.|It's I.,【解説】「私のもの」は mine です。
@@ -532,25 +532,25 @@ L5_vocab,fill,「靴」を表す英単語〔表現〕を入力しなさい：,sh
 L5_vocab,choice,次の英語の意味として正しいものを選びなさい：[ maybe ],おそらく，たぶん,,おそらく，たぶん|もちろん|決して〜ない|いつも,【解説】maybe：おそらく，たぶん。
 L5_vocab,choice,次の英語の意味として正しいものを選びなさい：[ be different from ~ ],〜と違っている,,〜と違っている|〜に似ている|〜が得意だ|〜に参加する,【解説】be different from ~：〜と違っている。
 L6_grammar,fill,"「窓を開けなさい。」 (1語)
-(     ) the window.",Open,,,【解説】命令文は動詞の原形で始めます。
+(     ) the window.",Open,Please open,,【解説】命令文は動詞の原形で始めます。
 L6_grammar,fill,"「テーブルの上に皿を置いてください。」 (1語)
 (     ) put the plates on the table.",Please,,,【解説】Please を文頭につけるとていねいになります。
 L6_grammar,fill,"「公園へ行きましょう。」「はい、そうしましょう。」 (1語)
-(     ) go to the park. — Yes, let's.",Let's,,,【解説】Let's + 動詞の原形：〜しましょう。
+(     ) go to the park. — Yes, let's.",Let's,Shall we,,【解説】Let's + 動詞の原形：〜しましょう。
 L6_grammar,fill,"「もう一度テニスをしましょう。」「いいえ、やめておきましょう。」 (2語)
 Let's play tennis again. — No, (     ) (     ).",let's not,,,"【解説】Let's ~. を断るときは No, let's not. です。"
 L6_grammar,fill,"「その絵に触ってはいけません。」 (2語)
-(     ) (     ) the picture.",Don't touch,,,【解説】禁止の命令文は < Don't + 動詞の原形 > です。
+(     ) (     ) the picture.",Don't touch,Never touch,,【解説】禁止の命令文は < Don't + 動詞の原形 > です。
 L6_grammar,fill,"「美術館では走らないでください。」 (3語)
-Please (     ) (     ) in the museum.",don't run,,,【解説】Please don't ~. です。
+Please (     ) (     ) in the museum.",don't run,never run,,【解説】Please don't ~. です。
 L6_grammar,fill,"「よい男の子でいなさい、ロブ。」 (1語)
 (     ) a good boy, Rob.",Be,,,【解説】be動詞の命令文は原形 Be で始めます。
 L6_grammar,fill,"「みなさん、騒いではいけません。」 (2語)
 Everybody, (     ) (     ) noisy.",don't be,,,【解説】be動詞の禁止の命令文は Don't be ~. です。
 L6_grammar,fill,"「私はピアノを弾くことができます。」 (1語)
-I (     ) play the piano.",can,,,【解説】can + 動詞の原形：〜することができる。
+I (     ) play the piano.",can,am able to,,【解説】can + 動詞の原形：〜することができる。
 L6_grammar,fill,"「ボブは曲を作ることができます。」 (1語)
-Bob (     ) write songs.",can,,,【解説】主語が三人称単数でも can は変わりません。
+Bob (     ) write songs.",can,is able to,,【解説】主語が三人称単数でも can は変わりません。
 L6_grammar,fill,"「私は速く走ることができません。」 (1語)
 I (     ) run fast.",can't,,,【解説】can の否定形は can't または cannot。
 L6_grammar,fill,"「私たちは今日プールに行けません。」 (1語)
@@ -571,7 +571,7 @@ What (     ) you see from there?",can,,,【解説】What can you ~? の語順で
 L6_grammar,fill,"「あなたは何の楽器を演奏できますか。」 (1語)
 What musical (     ) can you play?",instruments,,,【解説】musical instrument：楽器。複数形で。
 L6_grammar,fill,"「お名前をうかがってもいいですか。」 (2語)
-(     ) (     ) have your name, please?",Can I,May I,,【解説】Can I ~? は「〜してもいいですか」。
+(     ) (     ) have your name, please?",Can I,May I|Could I|Might I,,【解説】Can I ~? は「〜してもいいですか」。
 L6_grammar,fill,"「ご注文はお決まりですか。」 (1語)
 Are you (     ) to order?",ready,,,【解説】be ready to ~：〜する準備ができている。
 L6_grammar,choice,「私は速く走ることができません。」を表す正しい英文を選びなさい。,I can't run fast.,,I can't run fast.|I don't can run fast.|I can't runs fast.|I not can run fast.,【解説】can't + 動詞の原形です。
@@ -828,7 +828,7 @@ L9_grammar,fill,"「私の兄弟たちはその時、テレビでサッカーの
 My brothers (     ) (     ) a soccer game on TV then.",were watching,,,【解説】主語が複数なので were + watching です。
 L9_grammar,fill,"「ナオトは体育館で何をしていましたか。」「彼はバスケットボールの練習をしていました。」 (2語)
 A: What was Naoto doing in the gym?
-B: He (     ) (     ) basketball.",was practicing,was playing,,【解説】What was Naoto doing ...? には He was ~ing で答えます。
+B: He (     ) (     ) basketball.",was practicing,was playing|was practising|was doing,,【解説】What was Naoto doing ...? には He was ~ing で答えます。
 L9_grammar,fill,"「その時、誰がギターを弾いていましたか。」「私の父です。」 (1語)
 A: Who was playing the guitar?
 B: My father (     ).",was,,,【解説】Who was ~ing ...? には、主語＋ was で答えます。< My father was. >
@@ -911,9 +911,9 @@ L9_vocab,fill,think の過去形を入力しなさい：,thought,,,【解説】t
 L9_vocab,choice,次の英単語の意味として正しいものを選びなさい：[ quite ],非常に，とても,,非常に，とても|ほとんど〜ない|ときどき|まったく〜ない,【解説】quite は「非常に，とても」。例：It's quite cool today.
 L9_vocab,choice,次の英単語の意味として正しいものを選びなさい：[ even ],〜でさえ,,〜でさえ|〜だけ|〜の後で|〜のかわりに,"【解説】even は「〜でさえ」。例：She always helped other people, even in the hospital."
 L10_grammar,fill,"「私は明日、友だちを訪ねるつもりです。」 (3語)
-I (     ) (     ) (     ) visit my friend tomorrow.",am going to,,,【解説】予定・計画は < be動詞 + going to + 動詞の原形 > で表します。主語が I なので am going to です。
+I (     ) (     ) (     ) visit my friend tomorrow.",am going to,am planning to,,【解説】予定・計画は < be動詞 + going to + 動詞の原形 > で表します。主語が I なので am going to です。
 L10_grammar,fill,"「今日の午後は雨が降るでしょう。」 (3語)
-It (     ) (     ) (     ) be rainy this afternoon.",is going to,,,【解説】天気の予想も be going to で表せます。主語が It なので is going to です。
+It (     ) (     ) (     ) be rainy this afternoon.",is going to,is likely to,,【解説】天気の予想も be going to で表せます。主語が It なので is going to です。
 L10_grammar,fill,"「あなたは今夜、家にいるつもりですか。」 (1語)
 (     ) you going to stay home tonight?",Are,,,【解説】be going to の疑問文は be動詞を主語の前に出します。
 L10_grammar,fill,"「私は明日、高尾山に登る予定ではありません。」 (1語)
@@ -931,7 +931,7 @@ L10_grammar,fill,"「あなたはどうやって学校に行きますか。」�
 L10_grammar,fill,"「あなたは毎日どのくらい（の時間）テレビを見ますか。」 (1語)
 How (     ) do you watch TV every day?",long,,,【解説】期間・時間の長さは How long で尋ねます。「約2時間です」＝ for about two hours。
 L10_grammar,fill,"「あなたはどのくらいの頻度で図書館へ行きますか。」 (1語)
-How (     ) do you go to the library?",often,,,【解説】頻度は How often で尋ねます。「週に2回です」＝ twice a week。
+How (     ) do you go to the library?",often,frequently,,【解説】頻度は How often で尋ねます。「週に2回です」＝ twice a week。
 L10_grammar,fill,"「なぜあなたはそんなに忙しいのですか。」「宿題がたくさんあるからです。」 (1語)
 Why are you so busy? ―― (     ) I have a lot of homework.",Because,,,【解説】Why（なぜ）には Because ...（なぜなら…）で答えます。
 L10_grammar,choice,How often do you go to the library? に対する正しい答えを選びなさい。,I go there twice a week.,,I go there twice a week.|I go there by bike.|I go there for two hours.|Because I like books.,【解説】How often は「頻度」をたずねます。twice a week（週に2回）が頻度の答えです。
@@ -948,21 +948,21 @@ L10_grammar,fill,"「あなたは明日、海へ泳ぎに行きますか。」 (
 L10_grammar,fill,"「あなたは明日何をしますか。」 (1語)
 What (     ) you do tomorrow?",will,,,【解説】疑問詞 + will + 主語 + 動詞の原形 の語順です。
 L10_grammar,fill,"「このコンピュータを使ってもいいですか。」 (1語)
-(     ) I use your computer?",Can,May,,【解説】許可を求めるときは Can I ...? / May I ...? を使います。May のほうがていねいです。
+(     ) I use your computer?",Can,May|Could,,【解説】許可を求めるときは Can I ...? / May I ...? を使います。May のほうがていねいです。
 L10_grammar,fill,"「この部屋で音楽を聞いてもいいですか。」 (1語)
-(     ) I listen to music in this room?",May,Can,,"【解説】許可を求める May I ...? です。答え方：Sure. / I'm sorry, but you can't."
+(     ) I listen to music in this room?",May,Can|Could,,"【解説】許可を求める May I ...? です。答え方：Sure. / I'm sorry, but you can't."
 L10_grammar,fill,"「手伝ってくれませんか。」 (1語)
-(     ) you help me?",Can,Will,,【解説】Can you ...? は「〜してくれませんか」と依頼する表現です。
+(     ) you help me?",Can,Will|Could|Would,,【解説】Can you ...? は「〜してくれませんか」と依頼する表現です。
 L10_grammar,fill,"「あなたはここで靴を脱がなければなりません。」 (1語)
-You (     ) take off your shoes here.",must,,,【解説】must + 動詞の原形 で「〜しなければならない」です。
+You (     ) take off your shoes here.",must,have to|need to,,【解説】must + 動詞の原形 で「〜しなければならない」です。
 L10_grammar,fill,"「私たちはこの部屋で大声で話してはいけません。」 (2語)
-We (     ) (     ) speak loudly in this room.",must not,mustn't,,【解説】must not [mustn't] は「〜してはいけない」（禁止）です。
+We (     ) (     ) speak loudly in this room.",must not,mustn't|can't|cannot|may not,,【解説】must not [mustn't] は「〜してはいけない」（禁止）です。
 L10_grammar,fill,"「彼らは疲れているに違いありません。」 (1語)
 They (     ) be tired.",must,,,【解説】must には「〜に違いない」の意味もあります。
 L10_grammar,fill,"「明日の朝は雪が降るかもしれません。」 (1語)
-It (     ) snow tomorrow morning.",may,,,【解説】may + 動詞の原形 で「〜かもしれない」です。
+It (     ) snow tomorrow morning.",may,might|could,,【解説】may + 動詞の原形 で「〜かもしれない」です。
 L10_grammar,fill,"「私の辞書を使ってもいいですよ。」 (1語)
-You (     ) use my dictionary.",may,can,,【解説】may には「〜してもよい」（許可）の意味もあります。
+You (     ) use my dictionary.",may,can|could,,【解説】may には「〜してもよい」（許可）の意味もあります。
 L10_grammar,choice,「彼女は有名な歌手に違いありません。」を表す正しい英文を選びなさい。,She must be a famous singer.,,She must be a famous singer.|She must is a famous singer.|She musts be a famous singer.|She must a famous singer.,【解説】must の後ろは動詞の原形。「〜である」は be を使います。
 L10_grammar,choice,「あなたはこの川で泳いではいけません。」を表す正しい英文を選びなさい。,You mustn't swim in this river.,,You mustn't swim in this river.|You don't must swim in this river.|You mustn't swimming in this river.|You not must swim in this river.,【解説】禁止は must not [mustn't] + 原形 です。
 L10_grammar,choice,「あなたは明日、早く起きなければなりません。」を表す正しい英文を選びなさい。,You must get up early tomorrow.,,You must get up early tomorrow.|You must gets up early tomorrow.|You must to get up early tomorrow.|You musts get up early tomorrow.,【解説】must の後ろには to をつけず、動詞の原形を置きます。
@@ -1074,13 +1074,13 @@ How (     ) sugar is there in the bag?",much,,,【解説】量をたずねると
 L11_grammar,fill,"「私はパンを2枚食べました。」 (1語)
 I ate two (     ) of bread.",slices,pieces,,【解説】パンは a slice [piece] of bread と数えます。2枚なので slices [pieces] です。
 L11_grammar,fill,"「私は紙が10枚必要です。」 (1語)
-I need ten (     ) of paper.",sheets,,,【解説】紙は a sheet of paper と数えます。
+I need ten (     ) of paper.",sheets,pieces,,【解説】紙は a sheet of paper と数えます。
 L11_grammar,fill,"「私は水を5本買いました。」 (1語)
 I bought five (     ) of water.",bottles,,,【解説】びん入りの水は a bottle of water と数えます。
 L11_grammar,fill,"「テーブルの上に紅茶が2杯あります。」 (1語)
-There are two (     ) of tea on the table.",cups,,,【解説】紅茶は a cup of tea と数えます。2杯なので cups。（水や牛乳は a glass of ~）
+There are two (     ) of tea on the table.",cups,glasses|mugs,,【解説】紅茶は a cup of tea と数えます。2杯なので cups。（水や牛乳は a glass of ~）
 L11_grammar,fill,"「私は毎朝、牛乳を1杯飲みます。」 (1語)
-I drink a (     ) of milk every morning.",glass,cup,,【解説】牛乳は a glass of milk と数えます。
+I drink a (     ) of milk every morning.",glass,cup|mug,,【解説】牛乳は a glass of milk と数えます。
 L11_grammar,choice,「あなたの学校には生徒が何人いますか。」を表す正しい英文を選びなさい。,How many students are there in your school?,,How many students are there in your school?|How much students are there in your school?|How many students is there in your school?|How much students is there in your school?,【解説】students は数えられる複数名詞なので How many ... are there ...? です。
 L11_grammar,choice,「鍋にはお米がどのくらいありますか。」を表す正しい英文を選びなさい。,How much rice is there in the pot?,,How much rice is there in the pot?|How many rice is there in the pot?|How much rice are there in the pot?|How many rice are there in the pot?,【解説】rice は数えられない名詞なので How much ... is there ...? です。
 L11_grammar,choice,How many cats are there in the room? に対する正しい答えを選びなさい。,There are seven.,,"There are seven.|There is only a little.|There is a cat.|Yes, there are.",【解説】How many には数で答えます。
@@ -1148,28 +1148,28 @@ L11_vocab,choice,次の英単語の意味として正しいものを選びなさ
 L12_grammar,fill,"「私は母と同じくらいの背の高さです。」 (1語)
 I am as (     ) as my mother.",tall,,,【解説】< A is as + 原級 + as B > で「AはBと同じくらい〜だ」です。as と as の間は原級（変化させない形）です。
 L12_grammar,fill,"「ユミは私の姉と同じくらい速く走ります。」 (1語)
-Yumi runs as (     ) as my sister.",fast,,,【解説】as ~ as の間には原級を入れます。fast（速く）は副詞です。
+Yumi runs as (     ) as my sister.",fast,quickly,,【解説】as ~ as の間には原級を入れます。fast（速く）は副詞です。
 L12_grammar,fill,"「ヨシキはロバートと同じくらいサッカーが上手です。」 (1語)
 Yoshiki plays soccer as (     ) as Robert.",well,,,【解説】「上手に」は副詞 well。as well as ~ で「〜と同じくらい上手に」です。
 L12_grammar,fill,"「この箱はあの箱ほど重くありません。」 (1語)
 This box is not as (     ) as that one.",heavy,,,【解説】< A is not as + 原級 + as B > で「AはBほど〜ではない」です。
 L12_grammar,fill,"「英語は私にとって数学ほど難しくありません。」 (1語)
-English is not as (     ) as math for me.",difficult,,,【解説】< not as + 原級 + as ~ > の形です。difficult は比較級にしません。
+English is not as (     ) as math for me.",difficult,hard,,【解説】< not as + 原級 + as ~ > の形です。difficult は比較級にしません。
 L12_grammar,choice,「この橋はあの橋ほど長くありません。」を表す正しい英文を選びなさい。,This bridge is not as long as that one.,,This bridge is not as long as that one.|This bridge is not as longer as that one.|This bridge not as long as that one.|This bridge is not as long than that one.,【解説】< not as + 原級 + as ~ > です。as の間は longer ではなく long、後ろは than ではなく as です。
 L12_grammar,fill,"「ケンはボブより年上です。」 (1語)
 Ken is (     ) than Bob.",older,,,【解説】「〜より…」は < 比較級 + than ~ > で表します。old の比較級は older です。
 L12_grammar,fill,"「この本はあの本より面白いです。」 (1語)
 This book is (     ) interesting than that one.",more,,,【解説】interesting のように長い語は more + 原級 で比較級を作ります。
 L12_grammar,fill,"「ジョンはビルより速く泳げます。」 (1語)
-John can swim (     ) than Bill.",faster,,,【解説】fast の比較級は faster です。
+John can swim (     ) than Bill.",faster,quicker,,【解説】fast の比較級は faster です。
 L12_grammar,fill,"「私の母は父より忙しかったです。」 (1語)
 My mother was (     ) than my father.",busier,,,【解説】busy は y を i に変えて -er をつけます。(busy ➔ busier)
 L12_grammar,fill,"「もっとゆっくり話してください。」 (2語)
-Please speak (     ) (     ).",more slowly,,,【解説】slowly は more + 原級 の形で比較級にします。
+Please speak (     ) (     ).",more slowly,slower,,【解説】slowly は more + 原級 の形で比較級にします。
 L12_grammar,fill,"「私の犬はあなたの犬より大きいです。」 (1語)
 My dog is (     ) than yours.",bigger,larger,,【解説】big は g を重ねて -er をつけます。(big ➔ bigger)
 L12_grammar,fill,"「この質問は私にとってあの質問より難しかったです。」 (2語)
-This question was (     ) (     ) for me than that one.",more difficult,,,【解説】difficult は more difficult が比較級です。
+This question was (     ) (     ) for me than that one.",more difficult,harder,,【解説】difficult は more difficult が比較級です。
 L12_grammar,choice,「ユカは姉より上手に英語を話します。」を表す正しい英文を選びなさい。,Yuka speaks English better than her sister.,,Yuka speaks English better than her sister.|Yuka speaks English more good than her sister.|Yuka speaks English gooder than her sister.|Yuka speaks English best than her sister.,【解説】well（上手に）の比較級は better です。
 L12_grammar,choice,「サッカーは日本で野球より人気がありますか。」を表す正しい英文を選びなさい。,Is soccer more popular than baseball in Japan?,,Is soccer more popular than baseball in Japan?|Is soccer popularer than baseball in Japan?|Is soccer more popularer than baseball in Japan?|Is soccer most popular than baseball in Japan?,【解説】popular は more popular が比較級です。-er と more を重ねて使うことはできません。
 L12_grammar,fill,"「ジョンは彼のクラスでいちばん背が高い男の子です。」 (1語)
@@ -1406,7 +1406,7 @@ L1_applied,sort,"「こちらはリサです。」
 カードを正しい順にならべて、英文を完成させなさい。
 なお、文頭に来る語も小文字で表記してある。",this is Lisa,,is|Lisa|this,【解説】完成した文：This is Lisa.
 L1_applied,fill,"「私は東京出身です。」 (2語)
-(     ) (     ) Tokyo.",I'm from,,,【解説】完成した文：I'm from Tokyo.
+(     ) (     ) Tokyo.",I'm from,I am from|I come from,,【解説】完成した文：I'm from Tokyo.
 L1_applied,sort,"「あなたはメアリーの友だちですか。」
 カードを正しい順にならべて、英文を完成させなさい。
 なお、文頭に来る語も小文字で表記してある。",are you Mary's friend,,are|you|Mary's|friend,【解説】完成した文：Are you Mary's friend?
@@ -1441,9 +1441,9 @@ L1_applied,sort,"「私は東京出身の生徒です。」
 L1_applied,fill,"「あれは私のバイオリンではありません。」 (3語)
 (     ) (     ) (     ) my violin.",That is not,,,【解説】完成した文：That is not my violin.
 L1_applied,fill,"「私の名前はメアリー・スミスです。」 (3語)
-(     ) (     ) (     ) Mary Smith.",My name is,,,【解説】完成した文：My name is Mary Smith.
+(     ) (     ) (     ) Mary Smith.",My name is,I'm|I am,,【解説】完成した文：My name is Mary Smith.
 L1_applied,fill,"「私は中国出身です。」 (2語)
-(     ) (     ) China.",I'm from,,,【解説】完成した文：I'm from China.
+(     ) (     ) China.",I'm from,I come from|I am from,,【解説】完成した文：I'm from China.
 L2_applied,sort,"「あなたの先生は若いですか，それとも年をとっていますか。」
 [ ＿＿＿ ]?
 カードを正しい順にならべて、英文を完成させなさい。
@@ -1497,7 +1497,7 @@ L2_applied,sort,"「マイクは賢い男の子です。」
 カードを正しい順にならべて、英文を完成させなさい。
 なお、文頭に来る語も小文字で表記してある。",Mike is a smart boy,,Mike|is|a|smart|boy,【解説】完成した文：Mike is a smart boy.
 L2_applied,fill,"「これは大きな箱です。」 (2語)
-This is (     ) (     ) box.",a big,,,【解説】〈形容詞の用法〉 完成した文：This is a big box.
+This is (     ) (     ) box.",a big,a large,,【解説】〈形容詞の用法〉 完成した文：This is a big box.
 L2_applied,fill,"「こちらはトムです。彼はアメリカ出身です。」 (1語)
 This is Tom. (     ) is from America.",He,,,【解説】〈He〔She〕is ～ .〉 完成した文：This is Tom. He is from America.
 L2_applied,fill,"「こちらはアキです。彼女は日本出身です。」 (1語)
@@ -1521,7 +1521,7 @@ L3_applied,sort,"「あなたは家にいくつの時計を持っていますか
 カードを正しい順にならべて、英文を完成させなさい。
 なお、文頭に来る語も小文字で表記してある。",how many clocks do you have,,many|have|how|do|clocks|you,【解説】完成した文：How many clocks do you have in your house?
 L3_applied,fill,"「私は刺身が好きではありません。」 (3語)
-(     ) (     ) (     ) sashimi.",I don't like,,,【解説】完成した文：I don't like sashimi.
+(     ) (     ) (     ) sashimi.",I don't like,I dislike,,【解説】完成した文：I don't like sashimi.
 L3_applied,sort,"「私は毎日、友だちとサッカーをします。」
 カードを正しい順にならべて、英文を完成させなさい。
 なお、文頭に来る語も小文字で表記してある。",I play soccer with my friends every day,every day I play soccer with my friends|I play soccer every day with my friends,I|play|soccer|with|my|friends|every|day,【解説】完成した文：I play soccer with my friends every day.
@@ -1547,7 +1547,7 @@ L3_applied,sort,"「あなたたちはよい友だちです。」
 カードを正しい順にならべて、英文を完成させなさい。
 なお、文頭に来る語も小文字で表記してある。",you are good friends,,you|are|good|friends,【解説】完成した文：You are good friends.
 L3_applied,fill,"「あなたは放課後，テニスを練習しますか。」 (3語)
-(     ) (     ) (     ) tennis after school?",Do you practice,,,【解説】完成した文：Do you practice tennis after school?
+(     ) (     ) (     ) tennis after school?",Do you practice,Do you play,,【解説】完成した文：Do you practice tennis after school?
 L3_applied,sort,"「あれらは私の姉のコートです。」
 カードを正しい順にならべて、英文を完成させなさい。
 なお、文頭に来る語も小文字で表記してある。",those are my sister's coats,,those|are|my|sister's|coats,【解説】完成した文：Those are my sister's coats.
@@ -1580,7 +1580,7 @@ L4_applied,sort,"「これらの動物はいつ水浴びをしますか。」
 カードを正しい順にならべて、英文を完成させなさい。
 なお、文頭に来る語も小文字で表記してある。",when do these animals bathe,,these|do|bathe|when|animals,【解説】完成した文：When do these animals bathe?
 L4_applied,fill,"「彼は時々テレビゲームをします。」 (2語)
-He (     ) (     ) video games.",sometimes plays,,,【解説】完成した文：He sometimes plays video games.
+He (     ) (     ) video games.",sometimes plays,occasionally plays,,【解説】完成した文：He sometimes plays video games.
 L4_applied,sort,"「彼女は毎朝6時に起きます。」
 カードを正しい順にならべて、英文を完成させなさい。
 なお、文頭に来る語も小文字で表記してある。",she gets up at six every morning,Every morning she gets up at six,she|gets|up|at|six|every|morning,【解説】完成した文：She gets up at six every morning.
@@ -1588,7 +1588,7 @@ L4_applied,sort,"「私の父は夕食後にテレビを見ます。」
 カードを正しい順にならべて、英文を完成させなさい。
 なお、文頭に来る語も小文字で表記してある。",my father watches TV after dinner,After dinner my father watches TV,my|father|watches|TV|after|dinner,【解説】完成した文：My father watches TV after dinner.
 L4_applied,fill,"「トモコはたいてい夕食後にテレビを見ます。」 (2語)
-Tomoko (     ) (     ) TV after dinner.",usually watches,,,【解説】完成した文：Tomoko usually watches TV after dinner.
+Tomoko (     ) (     ) TV after dinner.",usually watches,often watches|generally watches,,【解説】完成した文：Tomoko usually watches TV after dinner.
 L4_applied,sort,"「ケンは放課後に図書館へ行きません。」
 カードを正しい順にならべて、英文を完成させなさい。
 なお、文頭に来る語も小文字で表記してある。",Ken doesn't go to the library after school,after school Ken doesn't go to the library,Ken|doesn't|go|to|the|library|after|school,【解説】完成した文：Ken doesn't go to the library after school.
@@ -1596,7 +1596,7 @@ L4_applied,sort,"「あなたのお姉さんは英語を教えますか。」
 カードを正しい順にならべて、英文を完成させなさい。
 なお、文頭に来る語も小文字で表記してある。",does your sister teach English,,does|your|sister|teach|English,【解説】完成した文：Does your sister teach English?
 L4_applied,fill,"「この赤ちゃんはよく泣きます。」 (2語)
-This baby (     ) (     ).",often cries,,,【解説】完成した文：This baby often cries.
+This baby (     ) (     ).",often cries,frequently cries|cries often|cries a lot,,【解説】完成した文：This baby often cries.
 L4_applied,sort,"「彼女はたいてい7時に朝食を食べます。」
 カードを正しい順にならべて、英文を完成させなさい。
 なお、文頭に来る語も小文字で表記してある。",she usually eats breakfast at seven,Usually she eats breakfast at seven,she|usually|eats|breakfast|at|seven,【解説】完成した文：She usually eats breakfast at seven.
@@ -1618,7 +1618,7 @@ L4_applied,fill,"【全文入力】次の文を指示にしたがって書き換
 Bill has a new bike.
 （疑問文に）",Does Bill have a new bike?,,,【解説】完成した文：Does Bill have a new bike?
 L4_applied,fill,"「私の兄は日曜日に自分の車を洗います。」 (3語)
-(     ) (     ) (     ) his car on Sunday.",My brother washes,,,【解説】完成した文：My brother washes his car on Sunday.
+(     ) (     ) (     ) his car on Sunday.",My brother washes,My brother cleans,,【解説】完成した文：My brother washes his car on Sunday.
 L5_applied,sort,"「あなたの家には何台のコンピューターがありますか。」
 [ ＿＿＿ ]?
 カードを正しい順にならべて、英文を完成させなさい。
@@ -1790,7 +1790,7 @@ L7_applied,fill,"「私は今，英語を勉強しているところです。」
 L7_applied,fill,"「私の兄は今，私のコンピューターを使っています。」 (2語)
 My brother (     ) (     ) my computer now.",is using,,,【解説】完成した文：My brother is using my computer now.
 L7_applied,fill,"「ミカはトムと話しているところです。」 (2語)
-Mika (     ) (     ) with Tom.",is talking,,,【解説】完成した文：Mika is talking with Tom.
+Mika (     ) (     ) with Tom.",is talking,is speaking|is chatting,,【解説】完成した文：Mika is talking with Tom.
 L8_applied,sort,"「その女の子は日本のアニメについてたくさん知っていました。」
 [ ＿＿＿ ].
 カードを正しい順にならべて、英文を完成させなさい。
@@ -1848,11 +1848,11 @@ L8_applied,sort,"「私は3日前に新しい自転車を買いました。」
 カードを正しい順にならべて、英文を完成させなさい。
 なお、文頭に来る語も小文字で表記してある。",I bought a new bike three days ago,Three days ago I bought a new bike,I|bought|a|new|bike|three|days|ago,【解説】完成した文：I bought a new bike three days ago.
 L8_applied,fill,"「私のスマートフォンは昨日，機能しませんでした。」 (4語)
-My smartphone (     ) (     ) (     ) (     ).",did not work yesterday,,,【解説】完成した文：My smartphone did not work yesterday.
+My smartphone (     ) (     ) (     ) (     ).",did not work yesterday,did not function yesterday|didn't function yesterday,,【解説】完成した文：My smartphone did not work yesterday.
 L8_applied,fill,"「マリコは昨日，その歌を聞きました。」 (1語)
 Mariko (     ) to the song yesterday.",listened,,,【解説】〈規則動詞の過去の文〉 完成した文：Mariko listened to the song yesterday.
 L8_applied,fill,"「私はこの前の日曜日にテニスの練習をしました。」 (1語)
-I (     ) tennis last Sunday.",practiced,,,【解説】〈規則動詞の過去の文〉 完成した文：I practiced tennis last Sunday.
+I (     ) tennis last Sunday.",practiced,practised,,【解説】〈規則動詞の過去の文〉 完成した文：I practiced tennis last Sunday.
 L9_applied,sort,"「私たちは先週の日曜日、遊園地にいました。」
 カードを正しい順にならべて、英文を完成させなさい。
 なお、文頭に来る語も小文字で表記してある。",we were at the amusement park last Sunday,Last Sunday we were at the amusement park,we|were|at|the|amusement|park|last|Sunday,【解説】完成した文：We were at the amusement park last Sunday.
@@ -1944,7 +1944,7 @@ L10_applied,sort,"「明日は晴れるでしょう。」
 カードを正しい順にならべて、英文を完成させなさい。
 なお、文頭に来る語も小文字で表記してある。",it will be sunny tomorrow,Tomorrow it will be sunny,it|will|be|sunny|tomorrow,【解説】完成した文：It will be sunny tomorrow.
 L10_applied,fill,"「明日，あなたを博物館にお連れしましょう。」 (2語)
-I (     ) (     ) you to the museum tomorrow.",will take,,,【解説】完成した文：I will take you to the museum tomorrow.
+I (     ) (     ) you to the museum tomorrow.",will take,will bring|will guide,,【解説】完成した文：I will take you to the museum tomorrow.
 L10_applied,sort,"「私は明日、早く起きるつもりです。」
 カードを正しい順にならべて、英文を完成させなさい。
 なお、文頭に来る語も小文字で表記してある。",I will get up early tomorrow,Tomorrow I will get up early,I|will|get|up|early|tomorrow,【解説】完成した文：I will get up early tomorrow.
@@ -1974,7 +1974,7 @@ L11_applied,sort,"「公園にはたくさんの子どもたちがいます。�
 カードを正しい順にならべて、英文を完成させなさい。
 なお、文頭に来る語も小文字で表記してある。",there are a lot of children in the park,,there|are|a|lot|of|children|in|the|park,【解説】完成した文：There are a lot of children in the park.
 L11_applied,fill,"「山には雪がたくさんあります。」 (4語)
-There (     ) (     ) (     ) (     ) snow on the mountain.",is a lot of,,,【解説】完成した文：There is a lot of snow on the mountain.
+There (     ) (     ) (     ) (     ) snow on the mountain.",is a lot of,is lots of|is plenty of,,【解説】完成した文：There is a lot of snow on the mountain.
 L11_applied,sort,"「このあたりに病院はありますか。」
 カードを正しい順にならべて、英文を完成させなさい。
 なお、文頭に来る語も小文字で表記してある。",is there a hospital around here,,is|there|a|hospital|around|here,【解説】完成した文：Is there a hospital around here?
@@ -1982,7 +1982,7 @@ L11_applied,sort,"「この町には銀行が1つもありません。」
 カードを正しい順にならべて、英文を完成させなさい。
 なお、文頭に来る語も小文字で表記してある。",there aren't any banks in this town,,there|aren't|any|banks|in|this|town,【解説】完成した文：There aren't any banks in this town.
 L11_applied,fill,"「私は今朝，コーヒーを１杯飲みました。」 (3語)
-I drank (     ) (     ) (     ) coffee this morning.",a cup of,a glass of,,【解説】完成した文：I drank a cup of coffee this morning.
+I drank (     ) (     ) (     ) coffee this morning.",a cup of,a glass of|a mug of,,【解説】完成した文：I drank a cup of coffee this morning.
 L11_applied,sort,"「冷蔵庫に牛乳が少しあります。」
 カードを正しい順にならべて、英文を完成させなさい。
 なお、文頭に来る語も小文字で表記してある。",there is a little milk in the fridge,,there|is|a|little|milk|in|the|fridge,【解説】完成した文：There is a little milk in the fridge.
@@ -1990,7 +1990,7 @@ L11_applied,sort,"「昨日、ここにはたくさんの人がいました。�
 カードを正しい順にならべて、英文を完成させなさい。
 なお、文頭に来る語も小文字で表記してある。",there were a lot of people here yesterday,Yesterday there were a lot of people here,there|were|a|lot|of|people|here|yesterday,【解説】完成した文：There were a lot of people here yesterday.
 L11_applied,fill,"「ジョンはケーキを１切れ食べました。」 (3語)
-John ate (     ) (     ) (     ) cake.",a piece of,,,【解説】完成した文：John ate a piece of cake.
+John ate (     ) (     ) (     ) cake.",a piece of,a slice of,,【解説】完成した文：John ate a piece of cake.
 L11_applied,sort,"「教室には生徒が何人いますか。」
 カードを正しい順にならべて、英文を完成させなさい。
 なお、文頭に来る語も小文字で表記してある。",how many students are there in the classroom,,how|many|students|are|there|in|the|classroom,【解説】完成した文：How many students are there in the classroom?
@@ -2006,7 +2006,7 @@ L11_applied,sort,"「駅の前に店が何軒かあります。」
 カードを正しい順にならべて、英文を完成させなさい。
 なお、文頭に来る語も小文字で表記してある。",there are some shops in front of the station,,there|are|some|shops|in|front|of|the|station,【解説】完成した文：There are some shops in front of the station.
 L11_applied,fill,"「カップ１杯の紅茶をいただきたいのですが。」 (2語)
-I'd like a (     ) (     ) tea.",cup of,,,【解説】〈物質名詞の具体的な数量を表す表現〉 完成した文：I'd like a cup of tea.
+I'd like a (     ) (     ) tea.",cup of,mug of|glass of,,【解説】〈物質名詞の具体的な数量を表す表現〉 完成した文：I'd like a cup of tea.
 L11_applied,sort,"「あなたの町には川がありますか。」
 カードを正しい順にならべて、英文を完成させなさい。
 なお、文頭に来る語も小文字で表記してある。",is there a river in your town,,is|there|a|river|in|your|town,【解説】完成した文：Is there a river in your town?
@@ -2028,7 +2028,7 @@ L12_applied,sort,"「アフリカでいちばん人気がある動物は何で�
 カードを正しい順にならべて、英文を完成させなさい。
 なお、文頭に来る語も小文字で表記してある。",what is the most popular animal in Africa,,animal|is|the|Africa|most|what|in|popular,【解説】完成した文：What is the most popular animal in Africa?
 L12_applied,fill,"「ブラジルでは野球はサッカーほど人気はありません。」 (4語)
-In Brazil baseball is (     ) (     ) (     ) (     ) soccer.",not as popular as,,,【解説】完成した文：In Brazil baseball is not as popular as soccer.
+In Brazil baseball is (     ) (     ) (     ) (     ) soccer.",not as popular as,less popular than|not so popular as,,【解説】完成した文：In Brazil baseball is not as popular as soccer.
 L12_applied,sort,"「この山はあちらの山と同じくらいの高さです。」
 This [ ＿＿＿ ].
 カードを正しい順にならべて、英文を完成させなさい。
@@ -2038,7 +2038,7 @@ L12_applied,sort,"「カオリは彼女の友だちより速く泳げます。�
 カードを正しい順にならべて、英文を完成させなさい。
 なお、文頭に来る語も小文字で表記してある。",Kaori can swim faster than her friends,,faster|can|friends|her|Kaori|swim|than,【解説】完成した文：Kaori can swim faster than her friends.
 L12_applied,fill,"「あなたの妹はユカと同じくらい一生懸命に勉強します。」 (3語)
-Your sister studies (     ) (     ) (     ) Yuka.",as hard as,,,【解説】〈「A はB と同じくらい～する」の文〉 完成した文：Your sister studies as hard as Yuka.
+Your sister studies (     ) (     ) (     ) Yuka.",as hard as,as diligently as,,【解説】〈「A はB と同じくらい～する」の文〉 完成した文：Your sister studies as hard as Yuka.
 L12_applied,sort,"「ケンは彼のグループの中でいちばん一生懸命に勉強します。」
 [ ＿＿＿ ].
 カードを正しい順にならべて、英文を完成させなさい。
@@ -2048,7 +2048,7 @@ L12_applied,sort,"「トムとジェーンではどちらが早く家を出ま�
 カードを正しい順にならべて、英文を完成させなさい。
 なお、文頭に来る語も小文字で表記してある。",who left home earlier Tom or Jane,,Tom|left|earlier|who|home|or|Jane,"【解説】完成した文：Who left home earlier, Tom or Jane?"
 L12_applied,fill,"「兄は父と同じくらい速く本を読むことができます。」 (3語)
-My brother can read books (     ) (     ) (     ) my father.",as fast as,,,【解説】完成した文：My brother can read books as fast as my father.
+My brother can read books (     ) (     ) (     ) my father.",as fast as,as quickly as,,【解説】完成した文：My brother can read books as fast as my father.
 L12_applied,sort,"「この川はあの川より長いです。」
 カードを正しい順にならべて、英文を完成させなさい。
 なお、文頭に来る語も小文字で表記してある。",this river is longer than that one,,this|river|is|longer|than|that|one,【解説】完成した文：This river is longer than that one.
@@ -2064,7 +2064,7 @@ L12_applied,sort,"「この本はあの本ほどおもしろくありません�
 カードを正しい順にならべて、英文を完成させなさい。
 なお、文頭に来る語も小文字で表記してある。",this book is not as interesting as that one,,this|book|is|not|as|interesting|as|that|one,【解説】完成した文：This book is not as interesting as that one.
 L12_applied,fill,"「この本はすべての中でいちばん興味深いです。」 (3語)
-This book is the (     ) (     ) (     ) all.",most interesting of,,,【解説】完成した文：This book is the most interesting of all.
+This book is the (     ) (     ) (     ) all.",most interesting of,most fascinating of|most exciting of,,【解説】完成した文：This book is the most interesting of all.
 L12_applied,sort,"「ケンはクラスでいちばん上手に歌います。」
 カードを正しい順にならべて、英文を完成させなさい。
 なお、文頭に来る語も小文字で表記してある。",Ken sings the best in his class,Ken sings best in his class,Ken|sings|the|best|in|his|class,【解説】完成した文：Ken sings the best in his class.
@@ -2074,6 +2074,6 @@ L12_applied,sort,"「私の犬は私の猫より大きいです。」
 L12_applied,fill,"「この自転車はこの店の中でいちばんよいです。」 (3語)
 This bike is (     ) (     ) (     ) this shop.",the best in,,,【解説】完成した文：This bike is the best in this shop.
 L12_applied,fill,"「私の古い自転車は新しい自転車と同じくらい値段が高かったです。」 (3語)
-My old bicycle was (     ) (     ) (     ) my new one.",as expensive as,,,【解説】完成した文：My old bicycle was as expensive as my new one.
+My old bicycle was (     ) (     ) (     ) my new one.",as expensive as,as costly as,,【解説】完成した文：My old bicycle was as expensive as my new one.
 L12_applied,fill,"「ジョンの新しいパソコンは私のものより大きいです。」 (3語)
-John's new PC is (     ) (     ) (     ).",bigger than mine,,,【解説】完成した文：John's new PC is bigger than mine.
+John's new PC is (     ) (     ) (     ).",bigger than mine,larger than mine,,【解説】完成した文：John's new PC is bigger than mine.
