@@ -1,4 +1,644 @@
 ﻿category,type,question,answer,accepts,options,explanation
+L1_grammar,fill,"「私はユミです。」 (1語)
+I (  ) Yumi.",am,,,【解説】主語が I のとき、be動詞は am を使います。
+L1_grammar,fill,"「私の名前はミカです。」 (1語)
+My name (  ) Mika.",is,,,【解説】My name は三人称単数なので is を使います。
+L1_grammar,fill,"「あなたは日本出身です。」 (1語)
+You (  ) from Japan.",are,,,【解説】主語が You のとき、be動詞は are です。
+L1_grammar,fill,"「私はタケシではありません。」 (2語)
+I (  ) (  ) Takeshi.",am not,,,【解説】be動詞の否定文は be動詞の後ろに not を入れます。I am not ~. （I'm not ~.）
+L1_grammar,fill,"「あなたはタロウではありません。」 (2語)
+You (  ) (  ) Taro.",are not,,,【解説】You are not ~. は You aren't ~. とも言えます。
+L1_grammar,fill,"「あなたはカオリさんですか。」 (1語)
+(  ) you Kaori?",Are,,,【解説】be動詞の疑問文は be動詞を主語の前に出します。Are you ~?
+L1_grammar,fill,"「あなたはカオリさんですか。」「はい、そうです。」 (2語)
+A: Are you Kaori?
+B: Yes, (  ) (  ).",I am,,,"【解説】Are you ~? には I を使って答えます。Yes, I am. / No, I'm not."
+L1_grammar,fill,"「あなたはフランス出身ですか。」「いいえ、違います。」 (2語)
+A: Are you from France?
+B: No, (  ) (  ).",I'm not,,,"【解説】No の答えは No, I'm not. です。"
+L1_grammar,fill,"「これは私の机です。」 (1語)
+(  ) is my desk.",This,,,【解説】近くのものを指すときは This を使います。
+L1_grammar,fill,"「あれは私の自転車です。」 (1語)
+(  ) is my bike.",That,,,【解説】離れたものを指すときは That を使います。
+L1_grammar,fill,"「こちらはチハルです。」 (2語)
+(  ) (  ) Chiharu.",This is,,,【解説】人を紹介するときも This is ~. を使います。
+L1_grammar,fill,"「これはメアリーのノートではありません。」 (1語)
+This (  ) Mary's notebook.",isn't,,,【解説】is not の短縮形は isn't です。
+L1_grammar,fill,"「あれはあなたの鉛筆ですか。」 (1語)
+(  ) that your pencil?",Is,,,【解説】This / That is ~. の疑問文は Is this [that] ~? です。
+L1_grammar,fill,"「これはあなたのお姉さんのペンですか。」「はい、そうです。」 (1語)
+A: Is this your sister's pen?
+B: Yes, (  ) is.",it,,,"【解説】this / that を受ける答えでは It を使います。Yes, it is."
+L1_grammar,fill,"「あれはあなたのノートですか。」「いいえ、違います。」 (1語)
+A: Is that your notebook?
+B: No, it (  ).",isn't,,,"【解説】No, it isn't [is not]. です。"
+L1_grammar,fill,"「はじめまして、トム。」「こちらこそ、はじめまして。」 (1語)
+A: Nice to meet you, Tom.
+B: Nice to meet you, (  ).",too,,,"【解説】too は「〜もまた」。Nice to meet you, too."
+L1_grammar,fill,"「私をユミと呼んでください。」 (1語)
+Please call (  ) Yumi.",me,,,【解説】Please call me ~. で「私を〜と呼んでください」です。
+L1_grammar,choice,「私はアメリカ出身ではありません。」を表す正しい英文を選びなさい。,I am not from America.,,I am not from America.|I not am from America.|I am no from America.|I are not from America.,【解説】I am not ~. が正しい語順です。
+L1_grammar,choice,「あなたはフランス出身ですか。」を表す正しい英文を選びなさい。,Are you from France?,,Are you from France?|Is you from France?|Am you from France?|Do you from France?,【解説】主語が you なので Are you ~? です。
+L1_grammar,choice,「あれは私の姉です。」を表す正しい英文を選びなさい。,That is my sister.,,That is my sister.|That are my sister.|That am my sister.|Those is my sister.,【解説】That is ~. です。
+L1_grammar,choice,A: Are you Karen? に「いいえ」と答える正しい英文を選びなさい。,"No, I'm not.",,"No, I'm not.|No, I amn't.|No, you aren't.|No, it isn't.","【解説】Are you ~? には I を主語にして答えます。No, I'm not."
+L1_grammar,fill,"【全文入力】次の文を否定文に書き換え、全文を入力しなさい：
+I am Kumi.",I am not Kumi.,,,【解説】< I am not Kumi. > です。
+L1_grammar,fill,"【全文入力】次の文を否定文に書き換え、全文を入力しなさい：
+You are Mary Smith.",You are not Mary Smith.,,,【解説】< You are not [aren't] Mary Smith. > です。
+L1_grammar,fill,"【全文入力】次の文を疑問文に書き換え、全文を入力しなさい：
+You are Ikeda Mariko.",Are you Ikeda Mariko?,,,【解説】Are を主語の前に出します。
+L1_grammar,fill,"【全文入力】次の文を否定文に書き換え、全文を入力しなさい：
+That is your pencil.",That is not your pencil.,,,【解説】< That is not [isn't] your pencil. > です。
+L1_grammar,fill,"【全文入力】次の文を疑問文に書き換え、全文を入力しなさい：
+This is your sister's pen.",Is this your sister's pen?,,,【解説】Is を主語の前に出します。< Is this your sister's pen? >
+L1_grammar,fill,【全文入力】「私は中国出身です。」を英語にし、全文を入力しなさい：,I am from China.,,,【解説】< I am [I'm] from China. > です。
+L1_grammar,fill,【全文入力】「私の名前はシュンです。」を英語にし、全文を入力しなさい：,My name is Shun.,,,【解説】< My name is Shun. > です。
+L1_grammar,fill,【全文入力】「あなたはアキです。」を英語にし、全文を入力しなさい：,You are Aki.,,,【解説】< You are Aki. > です。
+L1_grammar,fill,【全文入力】「これは私の教科書です。」を英語にし、全文を入力しなさい：,This is my textbook.,,,【解説】< This is my textbook. > です。
+L1_grammar,fill,【全文入力】「あれはあなたの自転車ですか。」を英語にし、全文を入力しなさい：,Is that your bike?,Is that your bicycle?,,【解説】< Is that your bike? > です。
+L1_grammar,fill,【全文入力】「これはメアリーのノートではありません。」を英語にし、全文を入力しなさい：,This is not Mary's notebook.,,,【解説】< This isn't [is not] Mary's notebook. > です。
+L1_grammar,fill,【全文入力】「私は教師です。」を英語にし、全文を入力しなさい：,I am a teacher.,,,【解説】職業を言うときは a をつけます。< I am [I'm] a teacher. >
+L1_grammar,fill,【全文入力】Is that your bike? に「いいえ、違います。」と答える英文を入力しなさい：,"No, it isn't.",,,"【解説】< No, it isn't [is not]. > です。"
+L1_read,fill,"Kana: Hi. Nice to meet you, everyone. My name (  ) Kana. I'm thirteen years old. (1語)",is,,,【解説】My name is ~. です。
+L1_read,fill,"Bill: Are you from Japan?
+Kana: Yes, I (  ). I'm from Osaka. (1語)",am,,,"【解説】Are you ~? には Yes, I am. と答えます。"
+L1_read,fill,"So-yon: Hi, I'm So-yon. I'm from South Korea. This (  ) kimchi. (1語)",is,,,【解説】This is ~. です。
+L1_read,fill,【全文入力】「あなたは日本出身ですか。」を英語にし、全文を入力しなさい：,Are you from Japan?,,,【解説】ビルがカナにたずねた文です。< Are you from Japan? >
+L1_read,fill,"「私は韓国出身です。」 (1語)
+I'm (  ) South Korea.",from,,,【解説】be from ~ で「〜出身である」です。
+L1_read,fill,【全文入力】「私は12歳です。」を英語にし、数字も英語で書きなさい：,I am twelve years old.,,,【解説】< I'm [I am] twelve years old. > です。
+L1_read,fill,"「お好み焼きは私の大好きな日本の食べ物です。」 (1語)
+It's my (  ) Japanese food.",favorite,,,【解説】favorite は「お気に入りの，大好きな」です。
+L1_read,fill,So-yon: I like (  ) food. (「辛い食べ物」を表す1語),hot,,,【解説】hot には「熱い」のほかに「辛い」の意味があります。
+L1_read,choice,How old is Kana?,She is thirteen years old.,,She is thirteen years old.|She is twelve years old.|She is fourteen years old.|She is eleven years old.,【解説】I'm thirteen years old. とあります。
+L1_read,choice,Where is Kana from?,She is from Osaka.,,She is from Osaka.|She is from Tokyo.|She is from South Korea.|She is from Finland.,【解説】I'm from Osaka. とあります。
+L1_read,choice,Where is Leo from?,He is from Finland.,,He is from Finland.|He is from Japan.|He is from South Korea.|He is from Canada.,【解説】I'm from Finland. とあります。
+L1_read,choice,What is Leo's favorite food?,Salmon soup.,,Salmon soup.|Kimchi.|Okonomiyaki.|Sushi.,"【解説】This is my favorite food, salmon soup. とあります。"
+L1_read,choice,本文の内容に合う英文を選びなさい。,So-yon is thirteen years old.,,So-yon is thirteen years old.|Kana's favorite food is kimchi.|Leo is from Canada.|Bill is from South Korea.,【解説】So-yon は I'm thirteen years old. と言っています。
+L1_vocab,fill,「ロッカー」を表す英単語を入力しなさい：,locker,,,【解説】locker：ロッカー。student card と locker を先生から受け取る場面で使われました。
+L1_vocab,fill,「姉，妹」を表す英単語を入力しなさい：,sister,,,【解説】sister：姉，妹。英語では年上・年下を区別せず sister を使います。
+L1_vocab,fill,「生徒，学生」を表す英単語を入力しなさい：,student,,,【解説】student：生徒，学生。student card：学生証。
+L1_vocab,fill,「お気に入りの」を表す英単語を入力しなさい：,favorite,,,【解説】favorite：お気に入りの。my favorite food：私の大好きな食べ物。
+L1_vocab,fill,「みんな，誰でも」を表す英単語を入力しなさい：,everyone,,,"【解説】everyone：みんな，誰でも。Nice to meet you, everyone."
+L1_vocab,fill,「始める」を表す英単語を入力しなさい：,start,,,"【解説】start：始める。OK, let's start."
+L1_vocab,fill,「アメリカ」を表す英単語を入力しなさい：,America,,,【解説】America：アメリカ。国名・都市名は大文字で始めます。
+L1_vocab,fill,「オーストラリア」を表す英単語を入力しなさい：,Australia,,,【解説】Australia：オーストラリア。国名は大文字で始めます。
+L1_vocab,fill,「中国」を表す英単語を入力しなさい：,China,,,【解説】China：中国。国名は大文字で始めます。
+L1_vocab,fill,「フランス」を表す英単語を入力しなさい：,France,,,【解説】France：フランス。国名は大文字で始めます。
+L1_vocab,fill,「ニューヨーク」を表す英単語を入力しなさい：,New York,,,【解説】New York：ニューヨーク。地名は大文字で始めます。
+L1_vocab,fill,「シドニー」を表す英単語を入力しなさい：,Sydney,,,【解説】Sydney：シドニー。オーストラリアの都市です。
+L1_vocab,fill,「ペキン（北京）」を表す英単語を入力しなさい：,Beijing,,,【解説】Beijing：ペキン（北京）。中国の首都です。
+L1_vocab,fill,「パリ」を表す英単語を入力しなさい：,Paris,,,【解説】Paris：パリ。フランスの首都です。
+L1_vocab,fill,「おいしい」を表す英単語を入力しなさい：,delicious,,,【解説】delicious：おいしい。味に関する語です。
+L1_vocab,fill,「甘い」を表す英単語を入力しなさい：,sweet,,,【解説】sweet：甘い。味に関する語です。
+L1_vocab,fill,「かたい，しっかりした」を表す英単語を入力しなさい：,hard,,,【解説】hard：かたい，しっかりした。反対は soft（柔らかい）です。
+L1_vocab,fill,「柔らかい」を表す英単語を入力しなさい：,soft,,,【解説】soft：柔らかい。反対は hard（かたい）です。
+L1_vocab,fill,「食べ物，料理」を表す英単語を入力しなさい：,food,,,【解説】food：食べ物，料理。I like hot food.
+L1_vocab,fill,「ありがとう。」を表す2語の表現を入力しなさい：,Thank you,,,【解説】Thank you. で「ありがとう」です。
+L1_vocab,choice,次の英単語の意味として正しいものを選びなさい：[ from ],〜出身の，〜から,,〜出身の，〜から|〜と一緒に|〜の中に|〜のあとで,【解説】I'm from Japan.（私は日本出身です）
+L1_vocab,choice,次の英単語の意味として正しいものを選びなさい：[ sour ],すっぱい,,すっぱい|甘い|辛い|かたい,【解説】sour は「すっぱい」。味に関する語です。
+L2_grammar,fill,"「こちらはエイミーです。彼女は私のクラスメイトです。」 (1語)
+This is Amy. (  ) is my classmate.",She,,,【解説】女性を受けるときは She を使います。
+L2_grammar,fill,"「あちらはジョーンズ先生です。彼は私の先生です。」 (1語)
+That is Mr. Jones. (  ) is my teacher.",He,,,【解説】男性を受けるときは He を使います。
+L2_grammar,fill,"「彼女は私の英語の先生ではありません。」 (2語)
+She (  ) (  ) my English teacher.",is not,,,【解説】She is not [isn't / She's not] ~. です。
+L2_grammar,fill,"「彼はあなたの友だちですか。」 (1語)
+(  ) he your friend?",Is,,,【解説】主語が he なので Is he ~? です。
+L2_grammar,fill,"「彼はあなたの友だちですか。」「はい、そうです。」 (2語)
+A: Is he your friend?
+B: Yes, (  ) (  ).",he is,,,"【解説】Is he ~? には he を使って Yes, he is. と答えます。"
+L2_grammar,fill,"「彼女は香港出身ですか。」「いいえ、違います。」 (1語)
+A: Is she from Hong Kong?
+B: No, she (  ).",isn't,,,"【解説】No, she isn't [is not / she's not]. です。"
+L2_grammar,fill,"「これは何ですか。」 (1語)
+(  ) is this?",What,,,【解説】ものをたずねるときは What を使います。
+L2_grammar,fill,"「それはハツカダイコンです。」 (1語)
+It is (  ) radish.",a,,,【解説】子音で始まる語の前には a をつけます。
+L2_grammar,fill,"「それはナスです。」 (1語)
+It's (  ) eggplant.",an,,,【解説】母音（ア・イ・ウ・エ・オの音）で始まる語の前には an をつけます。
+L2_grammar,fill,"「彼は会社員です。」 (1語)
+He is (  ) office worker.",an,,,【解説】office は母音で始まるので an を使います。
+L2_grammar,fill,"「あの女の子は誰ですか。」 (1語)
+(  ) is that girl?",Who,,,【解説】人をたずねるときは Who を使います。
+L2_grammar,fill,"「あなたの家は新しいですか、それとも古いですか。」 (1語)
+Is your house new (  ) old?",or,,,【解説】A or B? で「AですかそれともBですか」と選択をたずねます。
+L2_grammar,fill,"「これは大きな学校です。」 (1語)
+This (  ) a big school.",is,,,【解説】This is a big school. です。
+L2_grammar,fill,"「この学校は大きいです。」 (1語)
+This (  ) is big.",school,,,【解説】This school is big. This は「この」の意味で後ろに名詞が続きます。
+L2_grammar,fill,"「トムは背が高い男の子です。」 (1語)
+Tom is (  ) tall boy.",a,,,【解説】tall は子音で始まるので a を使います。
+L2_grammar,fill,"「あれは新しい建物です。」 (1語)
+That is (  ) new building.",a,,,【解説】new は子音で始まるので a を使います。
+L2_grammar,choice,「彼は私の英語の先生ではありません。」を表す正しい英文を選びなさい。,He isn't my English teacher.,,He isn't my English teacher.|He aren't my English teacher.|He not is my English teacher.|He doesn't my English teacher.,【解説】He isn't ~. です。
+L2_grammar,choice,「彼女の兄はパイロットですか。」を表す正しい英文を選びなさい。,Is her brother a pilot?,,Is her brother a pilot?|Are her brother a pilot?|Is her brother pilot?|Does her brother a pilot?,【解説】Is her brother a pilot? です。職業には a をつけます。
+L2_grammar,choice,「あの女の人は誰ですか。」を表す正しい英文を選びなさい。,Who is that lady?,,Who is that lady?|What is that lady?|Who are that lady?|Whose is that lady?,【解説】人をたずねるので Who、that lady は単数なので is です。
+L2_grammar,choice,Is she from China or South Korea? に対する正しい答えを選びなさい。,She's from South Korea.,,"She's from South Korea.|Yes, she is.|No, she isn't.|She's a student.",【解説】A or B? の疑問文には Yes / No ではなく、どちらかを答えます。
+L2_grammar,choice,「ボブは内気な男の子です。」を表す正しい英文を選びなさい。,Bob is a shy boy.,,Bob is a shy boy.|Bob is shy a boy.|Bob a shy boy is.|Bob is an shy boy.,【解説】< a + 形容詞 + 名詞 > の語順です。shy は子音で始まるので a です。
+L2_grammar,fill,"【全文入力】次の文を否定文に書き換え、全文を入力しなさい：
+He is my English teacher.",He is not my English teacher.,,,【解説】< He isn't [is not / He's not] my English teacher. > です。
+L2_grammar,fill,"【全文入力】次の文を疑問文に書き換え、全文を入力しなさい：
+Her brother is a pilot.",Is her brother a pilot?,,,【解説】Is を主語の前に出します。
+L2_grammar,fill,"【全文入力】次の文を疑問文に書き換え、全文を入力しなさい：
+Amy is from Hong Kong.",Is Amy from Hong Kong?,,,【解説】Is Amy ~? です。
+L2_grammar,fill,"【全文入力】次の文を、This building を主語にしてほぼ同じ意味を表す文に書き換え、全文を入力しなさい：
+This is a new building.",This building is new.,,,【解説】< a + 形容詞 + 名詞 > は < 名詞 + be動詞 + 形容詞 > で言い換えられます。
+L2_grammar,fill,【全文入力】「彼はあなたの友だちですか。」を英語にし、全文を入力しなさい：,Is he your friend?,,,【解説】< Is he your friend? > です。
+L2_grammar,fill,【全文入力】「これは何ですか。」を英語にし、全文を入力しなさい：,What is this?,,,【解説】< What is [What's] this? > です。
+L2_grammar,fill,【全文入力】「それはナスです。」を英語にし、全文を入力しなさい：,It is an eggplant.,,,【解説】eggplant は母音で始まるので an を使います。
+L2_grammar,fill,【全文入力】「あの女の子は誰ですか。」を英語にし、全文を入力しなさい：,Who is that girl?,who's that girl?,,【解説】< Who is that girl? > です。
+L2_grammar,fill,【全文入力】「トムは背が高いです。」を英語にし、全文を入力しなさい：,Tom is tall.,,,【解説】< Tom is tall. > です。
+L2_grammar,fill,【全文入力】「あなたの家は新しいですか、それとも古いですか。」を英語にし、全文を入力しなさい：,Is your house new or old?,,,【解説】< Is your house new or old? > です。
+L2_grammar,fill,【全文入力】「この学校は大きいです。」を英語にし、全文を入力しなさい：,This school is big.,,,【解説】< This school is big. > です。
+L2_grammar,fill,【全文入力】「彼女はトムのお母さんです。」を英語にし、全文を入力しなさい：,She is Tom's mother.,,,【解説】「〜の」は 's で表します。< She is [She's] Tom's mother. >
+L2_grammar,fill,【全文入力】「トムは背が高い男の子です。」を英語にし、全文を入力しなさい：,Tom is a tall boy.,,,【解説】< a + 形容詞 + 名詞 > の形です。
+L2_read,fill,This is my father. He is (  ) office worker. (1語),an,,,【解説】office は母音で始まるので an を使います。
+L2_read,fill,"This woman is my mother, Keiko. She is (  ) nurse. (1語)",a,,,【解説】nurse は子音で始まるので a を使います。
+L2_read,fill,"「彼の名前はマサハルです。」 (1語)
+(  ) name is Masaharu.",His,,,【解説】「彼の」は his です。
+L2_read,fill,Janet: (  ) this? It's very beautiful! (1語),What's,,,【解説】ものをたずねるので What's [What is] this? です。
+L2_read,fill,【全文入力】「それはおもちゃですか、それとも道具ですか。」を英語にし、全文を入力しなさい：,Is it a toy or a tool?,,,【解説】A or B? の疑問文です。
+L2_read,fill,【全文入力】「ユカはそれが得意です。」を英語にし、全文を入力しなさい：（Yuka で始める）,Yuka is good at it.,,,【解説】be good at ~ で「〜が得意だ」です。
+L2_read,fill,"「これはお正月の私の家族です。」 (1語)
+This is my family (  ) New Year's Day.",on,,,【解説】日付・曜日・祝日などには on を使います。
+L2_read,fill,"Sosuke: Thank you, (  ). (名前を1語で)",Janet,,,【解説】ジャネットのほめ言葉への返事です。
+L2_read,choice,What is Sosuke's father's name?,It is Masaharu.,,It is Masaharu.|It is Sosuke.|It is Keiko.|It is Yuka.,【解説】His name is Masaharu. とあります。
+L2_read,choice,Is Keiko an office worker or a nurse?,She is a nurse.,,"She is a nurse.|She is an office worker.|Yes, she is.|No, she isn't.","【解説】This woman is my mother, Keiko. She is a nurse. とあります。"
+L2_read,choice,Is Yuka an elementary school student?,"Yes, she is.",,"Yes, she is.|No, she isn't.|Yes, he is.|No, he isn't.",【解説】She is an elementary school student now. とあります。Yuka は女の子なので she です。
+L2_read,choice,What is a kendama?,A Japanese toy.,,A Japanese toy.|A Japanese tool.|A New Year's food.|A kimono.,"【解説】It's a kendama, a Japanese toy. とあります。"
+L2_read,choice,A kimono is for New Year's Day and ...,a wedding.,,a wedding.|a school.|a birthday.|a toy.,"【解説】It's for New Year's Day, a wedding, and so on. とあります。"
+L2_vocab,fill,「寺，寺院」を表す英単語〔表現〕を入力しなさい：,temple,,,【解説】temple：寺，寺院。
+L2_vocab,fill,「理科」を表す英単語〔表現〕を入力しなさい：,science,,,【解説】science：理科。教科名です。数学は math。
+L2_vocab,fill,「空腹の」を表す英単語〔表現〕を入力しなさい：,hungry,,,【解説】hungry：空腹の。be hungry で「お腹がすいている」。
+L2_vocab,fill,「建物」を表す英単語〔表現〕を入力しなさい：,building,,,【解説】building：建物。a new building（新しい建物）。
+L2_vocab,fill,「昼食」を表す英単語〔表現〕を入力しなさい：,lunch,,,【解説】lunch：昼食。Lunch time!（昼食の時間だ！）
+L2_vocab,fill,「家族」を表す英単語〔表現〕を入力しなさい：,family,,,【解説】family：家族。This is my family.
+L2_vocab,fill,「祖父」を表す英単語〔表現〕を入力しなさい：,grandfather,,,【解説】grandfather：祖父。家族に関する語です。
+L2_vocab,fill,「祖母」を表す英単語〔表現〕を入力しなさい：,grandmother,,,【解説】grandmother：祖母。家族に関する語です。
+L2_vocab,fill,「おじ」を表す英単語〔表現〕を入力しなさい：,uncle,,,【解説】uncle：おじ。家族に関する語です。
+L2_vocab,fill,「おば」を表す英単語〔表現〕を入力しなさい：,aunt,,,【解説】aunt：おば。家族に関する語です。
+L2_vocab,fill,「いとこ」を表す英単語〔表現〕を入力しなさい：,cousin,,,【解説】cousin：いとこ。家族に関する語です。
+L2_vocab,fill,「おかしい，こっけいな」を表す英単語〔表現〕を入力しなさい：,funny,,,【解説】funny：おかしい，こっけいな。人の性格・特徴に関する語です。
+L2_vocab,fill,「恥ずかしがりの，内気な」を表す英単語〔表現〕を入力しなさい：,shy,,,【解説】shy：恥ずかしがりの，内気な。人の性格・特徴に関する語です。
+L2_vocab,fill,「好意的な，親切な」を表す英単語〔表現〕を入力しなさい：,friendly,,,【解説】friendly：好意的な，親切な。人の性格・特徴に関する語です。
+L2_vocab,fill,「親切な，優しい」を表す英単語〔表現〕を入力しなさい：,kind,,,【解説】kind：親切な，優しい。人の性格・特徴に関する語です。
+L2_vocab,fill,「利口な，賢い」を表す英単語〔表現〕を入力しなさい：,smart,,,【解説】smart：利口な，賢い。人の性格・特徴に関する語です。
+L2_vocab,fill,「看護師」を表す英単語〔表現〕を入力しなさい：,nurse,,,【解説】nurse：看護師。職業に関する語です。
+L2_vocab,fill,「獣医」を表す英単語〔表現〕を入力しなさい：,vet,,,【解説】vet：獣医。職業に関する語です。
+L2_vocab,fill,「消防士」を表す英単語〔表現〕を入力しなさい：,firefighter,,,【解説】firefighter：消防士。職業に関する語です。
+L2_vocab,fill,「パイロット，操縦士」を表す英単語〔表現〕を入力しなさい：,pilot,,,【解説】pilot：パイロット，操縦士。職業に関する語です。
+L2_vocab,fill,「会社員（2語）」を表す英単語〔表現〕を入力しなさい：,office worker,,,【解説】office worker：会社員（2語）。職業に関する語です。
+L2_vocab,fill,「おもちゃ」を表す英単語〔表現〕を入力しなさい：,toy,,,"【解説】toy：おもちゃ。It's a kendama, a Japanese toy."
+L2_vocab,fill,「道具，手段」を表す英単語〔表現〕を入力しなさい：,tool,,,【解説】tool：道具，手段。Is it a toy or a tool?
+L2_vocab,fill,「美しい，きれいな」を表す英単語〔表現〕を入力しなさい：,beautiful,,,【解説】beautiful：美しい，きれいな。It's very beautiful!
+L2_vocab,fill,次の語と反対の意味の語を入力しなさい：[ big ],small,,,【解説】big（大きい）⇔ small（小さい）。
+L2_vocab,fill,次の語と反対の意味の語を入力しなさい：[ long ],short,,,【解説】long（長い）⇔ short（短い）。
+L2_vocab,fill,次の語と反対の意味の語を入力しなさい：[ young ],old,,,【解説】young（若い）⇔ old（年をとった）。
+L2_vocab,choice,次の英単語の意味として正しいものを選びなさい：[ woman ],女の人，女性,,女の人，女性|男の人，男性|女の子|お母さん,【解説】woman：女の人，女性。複数形は women です。
+L3_grammar,fill,"「私はテニスが好きです。」 (1語)
+I (  ) tennis.",like,,,【解説】一般動詞の文です。like：〜が好きである。
+L3_grammar,fill,"「私は放課後にテニスの練習をします。」 (1語)
+I practice tennis (  ) school.",after,,,【解説】after school：放課後に。
+L3_grammar,fill,"「あなたは上手にサッカーをします。」 (1語)
+You play soccer (  ).",well,,,【解説】well：上手に。
+L3_grammar,fill,"「私は学校で日本語を話しません。」 (2語)
+I (  ) (  ) Japanese at school.",don't speak,,,【解説】一般動詞の否定文は < do not [don't] + 動詞の原形 > です。
+L3_grammar,fill,"「あなたは毎日英語を勉強しますか。」 (1語)
+(  ) you study English every day?",Do,,,【解説】一般動詞の疑問文は Do で始めます。
+L3_grammar,fill,"「あなたは毎日英語を勉強しますか。」「はい、勉強します。」 (2語)
+A: Do you study English every day?
+B: Yes, (  ) (  ).",I do,,,"【解説】Do you ~? には Yes, I do. / No, I don't. で答えます。"
+L3_grammar,fill,"「あなたはテニスをしますか。」「いいえ、しません。」 (2語)
+A: Do you play tennis?
+B: No, (  ) (  ).",I don't,,,"【解説】No, I don't. です。"
+L3_grammar,fill,"「あなたは手に何を持っていますか。」 (1語)
+What (  ) you have in your hand?",do,,,【解説】疑問詞 + do + 主語 + 動詞 ~? の語順です。
+L3_grammar,fill,"「私はペンが何本か必要です。」 (1語)
+I need (  ) pens.",some,,,【解説】肯定文では some（いくつかの）を使います。
+L3_grammar,fill,"「私は1本もペンを持っていません。」 (1語)
+I don't have (  ) pens.",any,,,【解説】否定文・疑問文では any を使います。
+L3_grammar,fill,"「あなたは何本ペンが必要ですか。」 (2語)
+(  ) (  ) pens do you need?",How many,,,【解説】How many + 複数名詞 ~? で数をたずねます。
+L3_grammar,fill,"「私は新しい本を持っています。これはその本です。」 (1語)
+I have a new book. This is (  ) book.",the,,,【解説】一度話に出たものには the を使います。
+L3_grammar,fill,"「カレンと私はクラスメイトです。私たちはよい友だちです。」 (1語)
+Karen and I are classmates. (  ) are good friends.",We,,,【解説】Karen and I を受ける代名詞は We です。
+L3_grammar,fill,"「あなたたちはよい野球選手です。」 (1語)
+You are good baseball (  ).",players,,,【解説】複数の主語なので players と複数形にします。
+L3_grammar,fill,"「ジョンとボブは野球をします。彼らはチームメイトです。」 (1語)
+John and Bob play baseball. (  ) are teammates.",They,,,【解説】複数の人を受けるので They です。
+L3_grammar,fill,"「これらは私の兄のTシャツです。」 (1語)
+(  ) are my brother's T-shirts.",These,,,【解説】this の複数形は these です。
+L3_grammar,fill,"「あれらのコートは古いです。」 (1語)
+(  ) coats are old.",Those,,,【解説】that の複数形は those です。
+L3_grammar,fill,"「あの少年はジョンです。あなたは彼を知っていますか。」 (1語)
+That boy is John. Do you know (  )?",him,,,【解説】「彼を」は him です。
+L3_grammar,fill,"「私たちは彼女たちと一緒に勉強します。」 (1語)
+We study with (  ).",them,,,【解説】「彼女らを〔に〕」は them です。
+L3_grammar,fill,「サンドイッチ」の複数形を入力しなさい：[ sandwich ] (1語),sandwiches,,,【解説】-ch で終わる語には -es をつけます。
+L3_grammar,fill,「ドレス」の複数形を入力しなさい：[ dress ] (1語),dresses,,,【解説】-s で終わる語には -es をつけます。
+L3_grammar,choice,「私は学校で日本語を話しません。」を表す正しい英文を選びなさい。,I don't speak Japanese at school.,,I don't speak Japanese at school.|I'm not speak Japanese at school.|I don't speaks Japanese at school.|I no speak Japanese at school.,【解説】don't の後ろは動詞の原形です。
+L3_grammar,choice,A: Do you like American food? に対する正しい答えを選びなさい。,"Yes, I do.",,"Yes, I do.|Yes, I am.|Yes, you do.|Yes, I like.",【解説】Do で聞かれたら do で答えます。
+L3_grammar,choice,( ) pens do you have in your hand? 空所に入る語句を選びなさい。,How many,,How many|How much|How old|How long,【解説】数をたずねるので How many です。
+L3_grammar,choice,These are my brother's T-shirts. ( ) are new. 空所に入る語を選びなさい。,They,,They|These|It|We,【解説】複数のものを受けるので They です。
+L3_grammar,choice,次の（　）に入れて意味が通らない語を選びなさい：I study ( ).,March,,March|math|science|English,【解説】March は「3月」なので study の目的語になりません。
+L3_grammar,fill,【全文入力】「私は放課後にテニスの練習をします。」を英語にし、全文を入力しなさい：,I practice tennis after school.,,,【解説】< I practice tennis after school. > です。
+L3_grammar,fill,【全文入力】「私は学校で日本語を話しません。」を英語にし、全文を入力しなさい：,I don't speak Japanese at school.,,,【解説】< I don't [do not] speak Japanese at school. > です。
+L3_grammar,fill,【全文入力】「あなたは毎日英語を勉強しますか。」を英語にし、全文を入力しなさい：,Do you study English every day?,,,【解説】< Do you study English every day? > です。
+L3_grammar,fill,【全文入力】「あなたは手に何を持っていますか。」を英語にし、全文を入力しなさい：,What do you have in your hand?,,,【解説】< What do you have in your hand? > です。
+L3_grammar,fill,【全文入力】「私はペンが何本か必要です。」を英語にし、全文を入力しなさい：,I need some pens.,,,【解説】< I need some pens. > です。
+L3_grammar,fill,【全文入力】「あなたは何本ペンが必要ですか。」を英語にし、全文を入力しなさい：,How many pens do you need?,,,【解説】< How many pens do you need? > です。
+L3_grammar,fill,【全文入力】「私は新しい本を持っています。これはその本です。」を英語にし、全文を入力しなさい：,I have a new book. This is the book.,,,【解説】最初は a、2回目は the を使います。
+L3_grammar,fill,【全文入力】「あれらのコートは古いです。」を英語にし、全文を入力しなさい：,Those coats are old.,,,【解説】< Those coats are old. > です。
+L3_grammar,fill,【全文入力】「あなたは彼を知っていますか。」を英語にし、全文を入力しなさい：,Do you know him?,,,【解説】< Do you know him? > です。
+L3_grammar,fill,【全文入力】「ジョンとボブは野球をします。彼らはチームメイトです。」を英語にし、全文を入力しなさい：,John and Bob play baseball. They are teammates.,,,【解説】2文目の主語は They です。
+L3_grammar,fill,【全文入力】「これらは私の兄のTシャツです。」を英語にし、全文を入力しなさい：,These are my brother's T-shirts.,,,【解説】< These are my brother's T-shirts. > です。
+L3_grammar,fill,【全文入力】Do you play tennis? に「はい、します。」と答える英文を入力しなさい：,"Yes, I do.",,,"【解説】< Yes, I do. > です。"
+L3_grammar,fill,【全文入力】「私は日本語を話します。」を英語にし、全文を入力しなさい：,I speak Japanese.,,,【解説】< I speak Japanese. > です。
+L3_grammar,fill,【全文入力】「私には兄〔弟〕がいます。」を英語にし、全文を入力しなさい：,I have a brother.,,,【解説】have は「〜を持っている」「〜がいる」の意味です。
+L3_read,fill,【全文入力】「あなたは日本出身ですか。」を英語にし、全文を入力しなさい：（ナナコの質問）,Are you from Japan?,,,【解説】< Are you from Japan? > です。
+L3_read,fill,I work as a chef (  ) this sushi restaurant. (at / to / for から1語),at,,,【解説】at this sushi restaurant：このすし店で。
+L3_read,fill,Thank you (  ) the interview. (at / to / for から1語),for,,,【解説】Thank you for ~. で「〜をありがとう」です。
+L3_read,fill,(  ) American sushi rolls do you serve every day? (2語),How many,,,【解説】数をたずねるので How many です。
+L3_read,fill,【全文入力】「あなたは両親と働きますか。」を英語にし、全文を入力しなさい：,Do you work with your parents?,,,【解説】< Do you work with your parents? > です。
+L3_read,fill,"Kento: We put cucumber, avocado and crab meat (  ) the sushi roll. (「〜の中に」1語)",inside,,,【解説】inside：〜の中に。
+L3_read,fill,"「彼の父は彼の英雄です。」 (1語)
+My father is my (  ).",hero,,,【解説】hero：英雄。
+L3_read,fill,Nanako: American sushi rolls are very healthy and (  )! (「おいしい」1語),delicious,,,【解説】delicious：おいしい。
+L3_read,choice,Is Kento from the US?,"Yes, he is.",,"Yes, he is.|No, he isn't.|Yes, I am.|No, I'm not.",【解説】I'm from the US. とあります。
+L3_read,choice,Are Kento's parents from the US?,"No, they aren't.",,"No, they aren't.|Yes, they are.|Yes, he is.|No, he isn't.",【解説】My parents are from Japan. とあります。
+L3_read,choice,Is Kento from a famous sushi restaurant in Japan?,"No, he isn't.",,"No, he isn't.|Yes, he is.|Yes, they are.|No, they aren't.",【解説】有名なすし店の出身なのは Kento ではなく、彼の父です。
+L3_read,choice,What do they put inside the sushi roll?,"Cucumber, avocado and crab meat.",,"Cucumber, avocado and crab meat.|Rice and seaweed.|Salmon and rice.|Egg and ham.","【解説】We put cucumber, avocado and crab meat inside the sushi roll. とあります。"
+L3_read,choice,American sushi rolls の別名はどれですか。,California rolls,,California rolls|Japanese rolls|Kento rolls|Sushi soup,"【解説】They are “California rolls”, right? とあります。"
+L3_vocab,fill,「親」を表す英単語〔表現〕を入力しなさい：,parent,,,【解説】parent：親。parents で「両親」。
+L3_vocab,fill,「働く」を表す英単語〔表現〕を入力しなさい：,work,,,【解説】work：働く。I work as a chef.
+L3_vocab,fill,「レストラン，食堂」を表す英単語〔表現〕を入力しなさい：,restaurant,,,【解説】restaurant：レストラン，食堂。
+L3_vocab,fill,「米，ごはん」を表す英単語〔表現〕を入力しなさい：,rice,,,【解説】rice：米，ごはん。
+L3_vocab,fill,「肉」を表す英単語〔表現〕を入力しなさい：,meat,,,【解説】meat：肉。crab meat：カニの身。
+L3_vocab,fill,「おもしろい，興味深い」を表す英単語〔表現〕を入力しなさい：,interesting,,,【解説】interesting：おもしろい，興味深い。That's interesting!
+L3_vocab,fill,「有名な」を表す英単語〔表現〕を入力しなさい：,famous,,,【解説】famous：有名な。a famous sushi restaurant
+L3_vocab,fill,「健康によい」を表す英単語〔表現〕を入力しなさい：,healthy,,,【解説】healthy：健康によい。
+L3_vocab,fill,「もう1つの，別の」を表す英単語〔表現〕を入力しなさい：,another,,,【解説】another：もう1つの，別の。They have another name.
+L3_vocab,fill,「夕方」を表す英単語〔表現〕を入力しなさい：,evening,,,【解説】evening：夕方。朝は morning、午後は afternoon。
+L3_vocab,fill,「午後」を表す英単語〔表現〕を入力しなさい：,afternoon,,,【解説】afternoon：午後。
+L3_vocab,fill,「今日（は）」を表す英単語〔表現〕を入力しなさい：,today,,,【解説】today：今日（は）。
+L3_vocab,fill,「話す，話をする」を表す英単語〔表現〕を入力しなさい：,talk,,,【解説】talk：話す，話をする。
+L3_vocab,fill,「～を必要とする」を表す英単語〔表現〕を入力しなさい：,need,,,【解説】need：～を必要とする。
+L3_vocab,fill,「クラブ」を表す英単語〔表現〕を入力しなさい：,club,,,【解説】club：クラブ。スポーツ・部活に関する語です。
+L3_vocab,fill,「野球」を表す英単語〔表現〕を入力しなさい：,baseball,,,【解説】baseball：野球。スポーツ・部活に関する語です。
+L3_vocab,fill,「サッカー」を表す英単語〔表現〕を入力しなさい：,soccer,,,【解説】soccer：サッカー。スポーツ・部活に関する語です。
+L3_vocab,fill,「バドミントン」を表す英単語〔表現〕を入力しなさい：,badminton,,,【解説】badminton：バドミントン。スポーツ・部活に関する語です。
+L3_vocab,fill,「バレーボール」を表す英単語〔表現〕を入力しなさい：,volleyball,,,【解説】volleyball：バレーボール。スポーツ・部活に関する語です。
+L3_vocab,fill,「陸上競技（4語）」を表す英単語〔表現〕を入力しなさい：,track and field,,,【解説】track and field：陸上競技（4語）。スポーツ・部活に関する語です。
+L3_vocab,fill,「卓球（2語）」を表す英単語〔表現〕を入力しなさい：,table tennis,,,【解説】table tennis：卓球（2語）。スポーツ・部活に関する語です。
+L3_vocab,fill,「音楽」を表す英単語〔表現〕を入力しなさい：,music,,,【解説】music：音楽。
+L3_vocab,fill,「美術，芸術」を表す英単語〔表現〕を入力しなさい：,art,,,【解説】art：美術，芸術。
+L3_vocab,fill,「数学」を表す英単語〔表現〕を入力しなさい：,math,,,【解説】math：数学。教科に関する語です。
+L3_vocab,fill,「社会（2語）」を表す英単語〔表現〕を入力しなさい：,social studies,,,【解説】social studies：社会（2語）。教科名です。
+L3_vocab,fill,「歌手，歌う人」を表す英単語〔表現〕を入力しなさい：,singer,,,【解説】singer：歌手，歌う人。
+L3_vocab,fill,「チームメイト」を表す英単語〔表現〕を入力しなさい：,teammate,,,【解説】teammate：チームメイト。
+L3_vocab,fill,「選手，競技者」を表す英単語〔表現〕を入力しなさい：,player,,,【解説】player：選手，競技者。
+L3_vocab,choice,次の英単語の意味として正しいものを選びなさい：[ over there ],あそこに，向こうに,,あそこに，向こうに|こちらに|〜の上に|そのあとで,【解説】over there：あそこに。
+L3_vocab,choice,次の英単語の意味として正しいものを選びなさい：[ their ],彼（女）らの，それらの,,彼（女）らの，それらの|私たちの|彼を|あなたの,【解説】their：彼（女）らの。
+L4_grammar,fill,"「ケンは本が好きです。」 (1語)
+Ken (  ) books.",likes,,,【解説】主語が三人称単数の現在形では動詞に s をつけます。
+L4_grammar,fill,"「彼は放課後に図書館へ行きます。」 (1語)
+He (  ) to the library after school.",goes,,,【解説】go は -es をつけて goes になります。
+L4_grammar,fill,"「リサは毎日英語を勉強します。」 (1語)
+Lisa (  ) English every day.",studies,,,【解説】<子音字 + y> は y を i に変えて -es。study → studies。
+L4_grammar,fill,"「彼女は午前中に英語のテレビ番組を見ます。」 (1語)
+She (  ) an English TV program in the morning.",watches,,,【解説】-ch で終わる動詞には -es をつけます。
+L4_grammar,fill,"「スミスさんは2匹のネコを飼っています。」 (1語)
+Mr. Smith (  ) two cats.",has,,,【解説】have の三単現は has です。
+L4_grammar,fill,"「私の兄は音楽を聞きません。」 (2語)
+My brother (  ) (  ) to music.",doesn't listen,,,【解説】三人称単数の否定文は < doesn't + 動詞の原形 > です。
+L4_grammar,fill,"「ケンはテレビゲームをしません。」 (3語)
+Ken (  ) (  ) video games.",doesn't play,,,【解説】doesn't のあとは原形（plays ではない）。
+L4_grammar,fill,"「あなたのお母さんは中華料理を作りますか。」 (1語)
+(  ) your mother cook Chinese food?",Does,,,【解説】三人称単数の疑問文は Does で始めます。
+L4_grammar,fill,"「あなたのお母さんは中華料理を作りますか。」「はい、作ります。」 (2語)
+A: Does your mother cook Chinese food?
+B: Yes, (  ) (  ).",she does,,,【解説】Does ~? には does で答えます。
+L4_grammar,fill,"「ケンはテニスをしますか。」「いいえ、しません。」 (2語)
+A: Does Ken play tennis?
+B: No, (  ) (  ).",he doesn't,,,"【解説】No, he doesn't. です。"
+L4_grammar,fill,"「私はいつも朝食に牛乳を飲みます。」 (1語)
+I (  ) drink milk for breakfast.",always,,,【解説】always：いつも。一般動詞の前に置きます。
+L4_grammar,fill,"「ジャネットは決して納豆を食べません。」 (1語)
+Janet (  ) eats natto.",never,,,【解説】never：決して〜ない。
+L4_grammar,fill,"「あなたはどこに住んでいますか。」 (1語)
+(  ) do you live?",Where,,,【解説】場所をたずねるときは Where です。
+L4_grammar,fill,"「私は横浜に住んでいます。」 (1語)
+I live (  ) Yokohama.",in,,,【解説】都市などの広い場所には in を使います。
+L4_grammar,fill,"「このバスはどこへ行きますか。」 (1語)
+Where (  ) this bus go?",does,,,【解説】this bus は三人称単数なので does です。
+L4_grammar,fill,"「職員室は2階です。」 (1語)
+It's (  ) the second floor.",on,,,【解説】階には on を使います。
+L4_grammar,fill,"「あなたの学校は何時に始まりますか。」 (2語)
+(  ) (  ) does your school start?",What time,,,【解説】時刻をたずねるときは What time です。
+L4_grammar,fill,"「それは8時に始まります。」 (1語)
+It starts (  ) eight.",at,,,【解説】時刻には at を使います。
+L4_grammar,fill,"「文化祭はいつですか。」 (1語)
+(  ) is your school festival?",When,,,【解説】時をたずねるときは When です。
+L4_grammar,fill,"「それは9月です。」 (1語)
+It's (  ) September.",in,,,【解説】月には in を使います。
+L4_grammar,fill,"「夏休みは8月31日に終わります。」 (1語)
+The summer vacation ends (  ) August 31.",on,,,【解説】日付には on を使います。
+L4_grammar,fill,「teach」の三人称単数現在形を入力しなさい：,teaches,,,【解説】-ch で終わる語は -es。
+L4_grammar,fill,「try」の三人称単数現在形を入力しなさい：,tries,,,【解説】<子音字 + y> は y を i に変えて -es。
+L4_grammar,fill,「wash」の三人称単数現在形を入力しなさい：,washes,,,【解説】-sh で終わる語は -es。
+L4_grammar,fill,「fly」の三人称単数現在形を入力しなさい：,flies,,,【解説】<子音字 + y> は y を i に変えて -es。
+L4_grammar,choice,「ケンは放課後に図書館へ行きます。」を表す正しい英文を選びなさい。,Ken goes to the library after school.,,Ken goes to the library after school.|Ken go to the library after school.|Ken gos to the library after school.|Ken does go the library after school.,【解説】go の三単現は goes です。
+L4_grammar,choice,「ジャネットは決して納豆を食べません。」を表す正しい英文を選びなさい。,Janet never eats natto.,,Janet never eats natto.|Janet eats never natto.|Janet never eat natto.|Janet doesn't never eat natto.,【解説】never は一般動詞の前に置き、動詞には s がつきます。
+L4_grammar,choice,( ) does the club start? — At three o'clock. 空所に入る語句を選びなさい。,What time,,What time|Where|Who|How many,【解説】at three o'clock と答えているので時刻をたずねる What time です。
+L4_grammar,choice,( ) does Maria come from? — She comes from Mexico. 空所に入る語を選びなさい。,Where,,Where|When|What time|Who,【解説】出身地（場所）をたずねるので Where です。
+L4_grammar,choice,( ) does your school start? — It starts in April. 空所に入る語を選びなさい。,When,,When|Where|What|Who,【解説】月（時）を答えているので When です。
+L4_grammar,fill,【全文入力】「彼女は午前中に英語のテレビ番組を見ます。」を英語にし、全文を入力しなさい：,She watches an English TV program in the morning.,,,【解説】watch は -es をつけて watches。
+L4_grammar,fill,【全文入力】「私の兄は音楽を聞きません。」を英語にし、全文を入力しなさい：,My brother doesn't listen to music.,,,【解説】< My brother doesn't [does not] listen to music. > です。
+L4_grammar,fill,【全文入力】「あなたのお母さんは中華料理を作りますか。」を英語にし、全文を入力しなさい：,Does your mother cook Chinese food?,,,【解説】< Does your mother cook Chinese food? > です。
+L4_grammar,fill,【全文入力】「私はいつも朝食に牛乳を飲みます。」を英語にし、全文を入力しなさい：,I always drink milk for breakfast.,,,【解説】< I always drink milk for breakfast. > です。
+L4_grammar,fill,【全文入力】「ジャネットは決して納豆を食べません。」を英語にし、全文を入力しなさい：,Janet never eats natto.,,,【解説】< Janet never eats natto. > です。
+L4_grammar,fill,【全文入力】「あなたの学校は何時に始まりますか。」を英語にし、全文を入力しなさい：,What time does your school start?,,,【解説】< What time does your school start? > です。
+L4_grammar,fill,【全文入力】「このバスはどこへ行きますか。」を英語にし、全文を入力しなさい：,Where does this bus go?,,,【解説】< Where does this bus go? > です。
+L4_grammar,fill,【全文入力】「夏休みはいつ終わりますか。」を英語にし、全文を入力しなさい：,When does the summer vacation end?,,,【解説】< When does the summer vacation end? > です。
+L4_grammar,fill,【全文入力】「それらはたいていどこにすんでいますか。」を英語にし、全文を入力しなさい：,Where do they usually live?,,,【解説】usually は一般動詞の前に置きます。
+L4_grammar,fill,"【全文入力】次の文を三人称単数の文に書き換えなさい：
+I know those young basketball players.（主語を Ken に）",Ken knows those young basketball players.,,,【解説】know → knows。
+L4_grammar,fill,"【全文入力】次の文を主語を Mr. Brown にして書き換えなさい：
+I teach math at school.",Mr. Brown teaches math at school.,,,【解説】teach → teaches。
+L4_grammar,fill,"【全文入力】次の文を主語を My black cat にして書き換えなさい：
+I eat apples.",My black cat eats apples.,,,【解説】eat → eats。
+L4_grammar,fill,【全文入力】「私の姉はアメリカに住んでいます。」を英語にし、全文を入力しなさい：,My sister lives in America.,,,【解説】live → lives。
+L4_grammar,fill,【全文入力】「彼女の学校は9月に始まります。」を英語にし、全文を入力しなさい：,Her school starts in September.,,,【解説】start → starts。月には in。
+L4_grammar,fill,【全文入力】「彼女はバスで学校へ行きます。」を英語にし、全文を入力しなさい：,She goes to school by bus.,,,【解説】交通手段には by を使い、冠詞はつけません。
+L4_read,fill,Ken: I like elephants. (  ) are they? (Where / When / What),Where,,,【解説】Here! と答えているので場所をたずねる Where です。
+L4_read,fill,Ken: (  ) do they bathe? Ann: They usually bathe in the morning. (Where / When / What),When,,,【解説】in the morning と時を答えているので When です。
+L4_read,fill,Ken: (  ) do they eat? Ann: They eat bamboo. (Where / When / What),What,,,【解説】bamboo と物を答えているので What です。
+L4_read,fill,【全文入力】「それらはたいていどこにすんでいますか。」を英語にし、全文を入力しなさい：,Where do they usually live?,,,【解説】< Where do they usually live? > です。
+L4_read,fill,"「この写真は別の動物を示しています。」 (1語)
+This picture shows (  ) animal.",another,,,【解説】another：もう1つの，別の。
+L4_read,fill,Leopards (  ) very fast. (「走る」1語・三単現ではなく複数形の主語),run,,,【解説】Leopards は複数なので run。
+L4_read,fill,"「それは長い尾も持っています。」 (1語)
+It also (  ) a long tail.",has,,,【解説】It は三人称単数なので has。
+L4_read,fill,"「彼らは木の上で多くの時間を過ごします。」 (1語)
+They (  ) a lot of time in trees.",spend,,,【解説】spend：（時間）を過ごす。
+L4_read,choice,Where do the pandas come from?,They come from China.,,They come from China.|They come from Japan.|They live in Area C.|They eat bamboo.,【解説】They come from China. とあります。
+L4_read,choice,What animal does Ann like?,She likes pandas.,,She likes pandas.|She likes elephants.|She likes leopards.|She likes baby animals.,【解説】I like pandas very much. とあります。
+L4_read,choice,When do the elephants usually bathe?,In the morning.,,In the morning.|In the evening.|At night.|Every week.,【解説】They usually bathe in the morning. とあります。
+L4_read,choice,Is the leopard's tail long or short?,It's long.,,"It's long.|It's short.|Yes, it is.|No, it isn't.",【解説】It also has a long tail. とあります。
+L4_read,choice,本文の内容に合う英文を選びなさい。,Leopards spend a lot of time in trees.,,Leopards spend a lot of time in trees.|Two of the elephants are babies.|The pandas never eat bamboo.|Leopards don't run fast.,【解説】They spend a lot of time in trees. とあります。ゾウの赤ちゃんは1頭です。
+L4_vocab,fill,「動物」を表す英単語〔表現〕を入力しなさい：,animal,,,【解説】animal：動物。
+L4_vocab,fill,「赤ちゃん」を表す英単語〔表現〕を入力しなさい：,baby,,,【解説】baby：赤ちゃん。
+L4_vocab,fill,「ゆっくりと」を表す英単語〔表現〕を入力しなさい：,slowly,,,【解説】slowly：ゆっくりと。
+L4_vocab,fill,「走る」を表す英単語〔表現〕を入力しなさい：,run,,,【解説】run：走る。Leopards run very fast.
+L4_vocab,fill,「～を過ごす」を表す英単語〔表現〕を入力しなさい：,spend,,,【解説】spend：～を過ごす。spend a lot of time
+L4_vocab,fill,「かわいい」を表す英単語〔表現〕を入力しなさい：,cute,,,【解説】cute：かわいい。
+L4_vocab,fill,「住む，住んでいる」を表す英単語〔表現〕を入力しなさい：,live,,,【解説】live：住む，住んでいる。
+L4_vocab,fill,「図書館，図書室」を表す英単語〔表現〕を入力しなさい：,library,,,【解説】library：図書館，図書室。
+L4_vocab,fill,「台所」を表す英単語〔表現〕を入力しなさい：,kitchen,,,【解説】kitchen：台所。
+L4_vocab,fill,「海」を表す英単語〔表現〕を入力しなさい：,sea,,,【解説】sea：海。
+L4_vocab,fill,「語，単語，言葉」を表す英単語〔表現〕を入力しなさい：,word,,,【解説】word：語，単語，言葉。
+L4_vocab,fill,「朝食」を表す英単語〔表現〕を入力しなさい：,breakfast,,,【解説】breakfast：朝食。
+L4_vocab,fill,「夕食」を表す英単語〔表現〕を入力しなさい：,dinner,,,【解説】dinner：夕食。
+L4_vocab,fill,「休み，休暇」を表す英単語〔表現〕を入力しなさい：,vacation,,,【解説】vacation：休み，休暇。summer vacation：夏休み。
+L4_vocab,fill,「一緒に」を表す英単語〔表現〕を入力しなさい：,together,,,【解説】together：一緒に。
+L4_vocab,fill,「いつも」を表す英単語〔表現〕を入力しなさい：,always,,,【解説】always：いつも。頻度を表す副詞です。
+L4_vocab,fill,「しばしば，よく」を表す英単語〔表現〕を入力しなさい：,often,,,【解説】often：しばしば，よく。頻度を表す副詞です。
+L4_vocab,fill,「たいてい」を表す英単語〔表現〕を入力しなさい：,usually,,,【解説】usually：たいてい。頻度を表す副詞です。
+L4_vocab,fill,「時々」を表す英単語〔表現〕を入力しなさい：,sometimes,,,【解説】sometimes：時々。頻度を表す副詞です。
+L4_vocab,fill,「決して…ない」を表す英単語〔表現〕を入力しなさい：,never,,,【解説】never：決して…ない。頻度を表す副詞です。
+L4_vocab,fill,「～を送る」を表す英単語〔表現〕を入力しなさい：,send,,,【解説】send：～を送る。
+L4_vocab,fill,「泣く」を表す英単語〔表現〕を入力しなさい：,cry,,,【解説】cry：泣く。三単現は cries。
+L4_vocab,fill,「飛ぶ」を表す英単語〔表現〕を入力しなさい：,fly,,,【解説】fly：飛ぶ。三単現は flies。
+L4_vocab,fill,「～を洗う」を表す英単語〔表現〕を入力しなさい：,wash,,,【解説】wash：～を洗う。三単現は washes。
+L4_vocab,fill,「起きる（2語）」を表す英単語〔表現〕を入力しなさい：,get up,,,【解説】get up：起きる（2語）。日常の行動に関する語句です。
+L4_vocab,fill,「帰宅する（2語）」を表す英単語〔表現〕を入力しなさい：,get home,,,【解説】get home：帰宅する（2語）。日常の行動に関する語句です。
+L4_vocab,fill,「就寝する（3語）」を表す英単語〔表現〕を入力しなさい：,go to bed,,,【解説】go to bed：就寝する（3語）。日常の行動に関する語句です。
+L4_vocab,fill,「風呂に入る（3語）」を表す英単語〔表現〕を入力しなさい：,take a bath,,,【解説】take a bath：風呂に入る（3語）。日常の行動に関する語句です。
+L4_vocab,fill,「犬」を表す英単語〔表現〕を入力しなさい：,dog,,,【解説】dog：犬。ペットに関する語です。
+L4_vocab,fill,「ウサギ」を表す英単語〔表現〕を入力しなさい：,rabbit,,,【解説】rabbit：ウサギ。ペットに関する語です。
+L4_vocab,fill,「ハムスター」を表す英単語〔表現〕を入力しなさい：,hamster,,,【解説】hamster：ハムスター。ペットに関する語です。
+L4_vocab,fill,「鳥」を表す英単語〔表現〕を入力しなさい：,bird,,,【解説】bird：鳥。ペットに関する語です。
+L4_vocab,choice,次の英語の意味として正しいものを選びなさい：[ a lot of ~ ],たくさんの〜,,たくさんの〜|少しの〜|〜の前に|〜のあとに,【解説】a lot of ~：たくさんの〜。
+L4_vocab,choice,次の英語の意味として正しいものを選びなさい：[ learn ],〜を覚える，〜を学ぶ,,〜を覚える，〜を学ぶ|〜を教える|〜を送る|〜を試す,【解説】learn：〜を学ぶ。teach（〜を教える）と区別しましょう。
+L5_grammar,fill,"「このペンケースは私のものです。」 (1語)
+This pencil case is (  ).",mine,,,【解説】「私のもの」は mine です。
+L5_grammar,fill,"「あの定規はあなたのものですか。」「はい、そうです。」 (1語)
+A: Is that ruler yours?
+B: Yes, (  ) is.",it,,,【解説】that ruler を受けるので it です。
+L5_grammar,fill,"「あのコートは私の姉のものではありません。」 (1語)
+That coat is not my (  ).",sister's,,,【解説】「〜のもの」は 's で表せます。my sister's = 私の姉のもの。
+L5_grammar,fill,"「これは誰の傘ですか。」 (1語)
+(  ) umbrella is this?",Whose,,,【解説】持ち主をたずねるときは Whose です。
+L5_grammar,fill,"「あれらの傘は誰のものですか。」「ケンのものです。」 (1語)
+Whose are those umbrellas? — They are (  ).",Ken's,,,【解説】They are Ken's. です。
+L5_grammar,fill,"「その本は彼女のものです。」 (1語)
+The book is (  ).",hers,,,【解説】「彼女のもの」は hers です。
+L5_grammar,fill,"「あの家は私たちのものです。」 (1語)
+That house is (  ).",ours,,,【解説】「私たちのもの」は ours です。
+L5_grammar,fill,"「あれらのボールは彼らのものです。」 (1語)
+Those balls are (  ).",theirs,,,【解説】「彼らのもの」は theirs です。
+L5_grammar,fill,"「あなたは兄弟が何人いますか。」 (2語)
+(  ) (  ) brothers do you have?",How many,,,【解説】数をたずねるので How many です。
+L5_grammar,fill,"「あなたのお母さんの身長はどれくらいですか。」 (2語)
+(  ) (  ) is your mother?",How tall,,,【解説】身長をたずねるときは How tall です。
+L5_grammar,fill,"「富士山はどれくらいの高さですか。」 (2語)
+(  ) (  ) is Mt. Fuji?",How high,,,【解説】山の高さは How high です。
+L5_grammar,fill,"「利根川はどれくらいの長さですか。」 (2語)
+(  ) (  ) is the Tone River?",How long,,,【解説】長さは How long です。
+L5_grammar,fill,"「この湖はどれくらいの深さですか。」 (2語)
+(  ) (  ) is this lake?",How deep,,,【解説】深さは How deep です。
+L5_grammar,fill,"「そのチケットはいくらですか。」 (2語)
+(  ) (  ) is the ticket?",How much,,,【解説】値段は How much です。
+L5_grammar,fill,"「あなたは何歳ですか。」 (2語)
+(  ) (  ) are you?",How old,,,【解説】年齢・古さは How old です。
+L5_grammar,fill,"「誰が上手に野球をしますか。」「ケンです。」 (2語)
+(  ) plays baseball well? — Ken (  ).",Who does,,,【解説】疑問詞が主語のときは Who + 動詞（三単現）の語順です。答えは Ken does.
+L5_grammar,fill,"「誰が野球チームのキャプテンですか。」「ケンです。」 (1語)
+Who is the captain of the baseball team? — Ken (  ).",is,,,【解説】Who is ~? には Ken is. と答えます。
+L5_grammar,fill,"「あなたのカップはどちらですか、これですかそれともあれですか。」 (1語)
+(  ) is your cup, this one or that one?",Which,,,【解説】選択肢の中から選ぶときは Which です。
+L5_grammar,fill,"「あなたはアイスティーとホットティーのどちらが欲しいですか。」 (1語)
+(  ) do you want, iced tea or hot tea?",Which,,,"【解説】Which do you want, A or B? です。"
+L5_grammar,fill,"「あなたは何の教科が好きですか。」 (2語)
+(  ) (  ) do you like?",What subject,,,【解説】What + 名詞 ~? で「何の〜」とたずねます。
+L5_grammar,fill,「子供」の複数形を入力しなさい：[ child ] (1語),children,,,【解説】child の複数形は不規則で children です。
+L5_grammar,choice,「これは誰のラケットですか。」を表す正しい英文を選びなさい。,Whose racket is this?,,Whose racket is this?|Who racket is this?|Whose is racket this?|Which racket this is?,【解説】Whose + 名詞 + be動詞 + 主語? の語順です。
+L5_grammar,choice,A: Whose is this racket? B: ( ) 空所に入る答えを選びなさい。,It's mine.,,It's mine.|It's me.|It's my.|It's I.,【解説】「私のもの」は mine です。
+L5_grammar,choice,"( ) is your cup, this one or that one? 空所に入る語を選びなさい。",Which,,Which|Who|Whose|What,【解説】this one or that one から選ぶので Which です。
+L5_grammar,choice,How ( ) is this dress? — It's 40 dollars. 空所に入る語を選びなさい。,much,,much|many|old|long,【解説】値段をたずねるので How much です。
+L5_grammar,choice,( ) plays the piano well? — Karen does. 空所に入る語を選びなさい。,Who,,Who|Whose|Which|Where,【解説】「だれが」とたずねるので Who です。
+L5_grammar,fill,【全文入力】「このペンケースは私のものです。」を英語にし、全文を入力しなさい：,This pencil case is mine.,,,【解説】< This pencil case is mine. > です。
+L5_grammar,fill,【全文入力】「あの定規はあなたのものですか。」を英語にし、全文を入力しなさい：,Is that ruler yours?,,,【解説】< Is that ruler yours? > です。
+L5_grammar,fill,【全文入力】「これは誰の傘ですか。」を英語にし、全文を入力しなさい：,Whose umbrella is this?,,,【解説】< Whose umbrella is this? > です。
+L5_grammar,fill,【全文入力】「あれらの傘は誰のものですか。」を英語にし、全文を入力しなさい：,Whose are those umbrellas?,,,【解説】< Whose are those umbrellas? > です。
+L5_grammar,fill,【全文入力】「あなたのお母さんの身長はどれくらいですか。」を英語にし、全文を入力しなさい：,How tall is your mother?,,,【解説】< How tall is your mother? > です。
+L5_grammar,fill,【全文入力】「ビッグ・ベンはどれくらい古いですか。」を英語にし、全文を入力しなさい：,How old is Big Ben?,,,【解説】古さ・年齢は How old です。
+L5_grammar,fill,【全文入力】「ロンドン橋はどれくらいの長さですか。」を英語にし、全文を入力しなさい：,How long is London Bridge?,,,【解説】< How long is London Bridge? > です。
+L5_grammar,fill,【全文入力】「誰が上手に野球をしますか。」を英語にし、全文を入力しなさい：,Who plays baseball well?,,,【解説】疑問詞が主語なので動詞は三単現 plays。
+L5_grammar,fill,【全文入力】「あなたのカップはどちらですか、このカップですかそれともあのカップですか。」を英語にし、全文を入力しなさい：,"Which is your cup, this one or that one?",,,"【解説】< Which is your cup, this one or that one? > です。"
+L5_grammar,fill,【全文入力】「あなたは何の教科が好きですか。」を英語にし、全文を入力しなさい：,What subject do you like?,,,【解説】< What subject do you like? > です。
+L5_grammar,fill,"【全文入力】Which do you want, iced tea or hot tea? に「ホットティーが欲しいです。」と答える英文を入力しなさい：",I want hot tea.,,,【解説】< I want hot tea. > です。
+L5_grammar,fill,【全文入力】「あのコートは私の姉のものではありません。」を英語にし、全文を入力しなさい：,That coat is not my sister's.,,,【解説】my sister's = 私の姉のもの。
+L5_read,fill,Look at this photo book. It's my (  ). (father を正しい形に直して1語),father's,,,【解説】「父のもの」は father's です。
+L5_read,fill,The life of a Hindu is very different from (  ). (ours / us / we から1語),ours,,,【解説】our life = ours（私たちのもの）。
+L5_read,fill,(  ) name is Mt. Batur. (It / It's / Its から1語),Its,,,【解説】「その名前」は its name。It's は It is の短縮形です。
+L5_read,fill,【全文入力】「それはどのくらいの高さですか。」を英語にし、全文を入力しなさい：,How high is it?,,,【解説】< How high is it? > です。
+L5_read,fill,"「人々はそこでケチャックダンス、またはバロンダンスのような宗教的なダンスを見ます。」 (1語)
+People watch religious dances (  ) a ketjak dance or a barong dance.",like,,,【解説】like：〜のような。
+L5_read,fill,【全文入力】「この写真は、ケチャックダンスとバロンダンスのどちらを示していますか。」を英語にし、全文を入力しなさい：,"Which dance does the photo show, the ketjak dance or the barong dance?",,,"【解説】Which + 名詞 + does ~ show, A or B? です。"
+L5_read,fill,Bali is a small (  ) in Indonesia. (「島」1語),island,,,【解説】island：島。
+L5_read,fill,"「彼らは興味深い習慣を持っています。」 (1語)
+They have interesting (  ).",customs,,,【解説】custom：習慣，風習。複数形で。
+L5_read,choice,Where is Bali island?,It's in Indonesia.,,It's in Indonesia.|It's in Japan.|It's in India.|It's in Mexico.,【解説】Bali is a small island in Indonesia. とあります。
+L5_read,choice,Whose photo book does Brian have?,He has his father's.,,He has his father's.|He has his mother's.|He has Takeshi's.|He has Kana's.,【解説】It's my father's. とあります。
+L5_read,choice,What is the name of the mountain in the photo?,Mt. Batur.,,Mt. Batur.|Mt. Fuji.|Mt. Bali.|Mt. Denali.,【解説】Its name is Mt. Batur. とあります。
+L5_read,choice,Which dance does the photo show?,The barong dance.,,The barong dance.|The ketjak dance.|The hula dance.|The fire dance.,【解説】It shows the barong dance. とあります。
+L5_read,choice,Bali-Hindus について本文の内容に合うものを選びなさい。,They don't eat food with their left hands.,,They don't eat food with their left hands.|They touch the heads of others.|They eat food with their left hands.|Their life is the same as ours.,【解説】They don't eat food with their left hands. とあります。
+L5_vocab,fill,「ラケット」を表す英単語〔表現〕を入力しなさい：,racket,,,【解説】racket：ラケット。
+L5_vocab,fill,「定規」を表す英単語〔表現〕を入力しなさい：,ruler,,,【解説】ruler：定規。
+L5_vocab,fill,「メートル」を表す英単語〔表現〕を入力しなさい：,meter,,,【解説】meter：メートル。
+L5_vocab,fill,「川」を表す英単語〔表現〕を入力しなさい：,river,,,【解説】river：川。
+L5_vocab,fill,「湖」を表す英単語〔表現〕を入力しなさい：,lake,,,【解説】lake：湖。
+L5_vocab,fill,「深い」を表す英単語〔表現〕を入力しなさい：,deep,,,【解説】deep：深い。How deep is this lake?
+L5_vocab,fill,「乗車券，チケット」を表す英単語〔表現〕を入力しなさい：,ticket,,,【解説】ticket：乗車券，チケット。
+L5_vocab,fill,「大きさ，サイズ」を表す英単語〔表現〕を入力しなさい：,size,,,【解説】size：大きさ，サイズ。
+L5_vocab,fill,「島」を表す英単語〔表現〕を入力しなさい：,island,,,【解説】island：島。
+L5_vocab,fill,「山」を表す英単語〔表現〕を入力しなさい：,mountain,,,【解説】mountain：山。
+L5_vocab,fill,「神」を表す英単語〔表現〕を入力しなさい：,god,,,【解説】god：神。
+L5_vocab,fill,「人々」を表す英単語〔表現〕を入力しなさい：,people,,,【解説】people：人々。複数扱いの名詞です。
+L5_vocab,fill,「習慣，風習」を表す英単語〔表現〕を入力しなさい：,custom,,,【解説】custom：習慣，風習。
+L5_vocab,fill,「話，物語」を表す英単語〔表現〕を入力しなさい：,story,,,【解説】story：話，物語。
+L5_vocab,fill,「～を訪問する」を表す英単語〔表現〕を入力しなさい：,visit,,,【解説】visit：～を訪問する。
+L5_vocab,fill,「生活」を表す英単語〔表現〕を入力しなさい：,life,,,【解説】life：生活。
+L5_vocab,fill,「ほとんどの」を表す英単語〔表現〕を入力しなさい：,most,,,【解説】most：ほとんどの。
+L5_vocab,fill,「左の」を表す英単語〔表現〕を入力しなさい：,left,,,【解説】left：左の。反対は right。
+L5_vocab,fill,「私のもの」を表す英単語〔表現〕を入力しなさい：,mine,,,【解説】mine：私のもの。所有代名詞です。
+L5_vocab,fill,「私たちのもの」を表す英単語〔表現〕を入力しなさい：,ours,,,【解説】ours：私たちのもの。所有代名詞です。
+L5_vocab,fill,「彼のもの」を表す英単語〔表現〕を入力しなさい：,his,,,【解説】his：彼のもの。所有代名詞です。
+L5_vocab,fill,「彼女のもの」を表す英単語〔表現〕を入力しなさい：,hers,,,【解説】hers：彼女のもの。所有代名詞です。
+L5_vocab,fill,「彼らのもの」を表す英単語〔表現〕を入力しなさい：,theirs,,,【解説】theirs：彼らのもの。所有代名詞です。
+L5_vocab,fill,「1ドル（2語）」を表す英単語〔表現〕を入力しなさい：,one dollar,,,【解説】one dollar：1ドル（2語）。金額に関する語句です。
+L5_vocab,fill,「つり銭，おつり」を表す英単語〔表現〕を入力しなさい：,change,,,【解説】change：つり銭，おつり。金額に関する語句です。
+L5_vocab,fill,「シャツ」を表す英単語〔表現〕を入力しなさい：,shirt,,,【解説】shirt：シャツ。衣服に関する語句です。
+L5_vocab,fill,「スカート」を表す英単語〔表現〕を入力しなさい：,skirt,,,【解説】skirt：スカート。衣服に関する語句です。
+L5_vocab,fill,「ジーンズ」を表す英単語〔表現〕を入力しなさい：,jeans,,,【解説】jeans：ジーンズ。複数形で使います。
+L5_vocab,fill,「（縁のある）帽子」を表す英単語〔表現〕を入力しなさい：,hat,,,【解説】hat：（縁のある）帽子。縁のない帽子は cap。
+L5_vocab,fill,「（縁のない）帽子」を表す英単語〔表現〕を入力しなさい：,cap,,,【解説】cap：（縁のない）帽子。縁のある帽子は hat。
+L5_vocab,fill,「靴下」を表す英単語〔表現〕を入力しなさい：,socks,,,【解説】socks：靴下。複数形で使います。
+L5_vocab,fill,「靴」を表す英単語〔表現〕を入力しなさい：,shoes,,,【解説】shoes：靴。ふつう複数形で使います。
+L5_vocab,choice,次の英語の意味として正しいものを選びなさい：[ maybe ],おそらく，たぶん,,おそらく，たぶん|もちろん|決して〜ない|いつも,【解説】maybe：おそらく，たぶん。
+L5_vocab,choice,次の英語の意味として正しいものを選びなさい：[ be different from ~ ],〜と違っている,,〜と違っている|〜に似ている|〜が得意だ|〜に参加する,【解説】be different from ~：〜と違っている。
+L6_grammar,fill,"「窓を開けなさい。」 (1語)
+(  ) the window.",Open,,,【解説】命令文は動詞の原形で始めます。
+L6_grammar,fill,"「テーブルの上に皿を置いてください。」 (1語)
+(  ) put the plates on the table.",Please,,,【解説】Please を文頭につけるとていねいになります。
+L6_grammar,fill,"「公園へ行きましょう。」「はい、そうしましょう。」 (1語)
+(  ) go to the park. — Yes, let's.",Let's,,,【解説】Let's + 動詞の原形：〜しましょう。
+L6_grammar,fill,"「もう一度テニスをしましょう。」「いいえ、やめておきましょう。」 (2語)
+Let's play tennis again. — No, (  ) (  ).",let's not,,,"【解説】Let's ~. を断るときは No, let's not. です。"
+L6_grammar,fill,"「その絵に触ってはいけません。」 (2語)
+(  ) (  ) the picture.",Don't touch,,,【解説】禁止の命令文は < Don't + 動詞の原形 > です。
+L6_grammar,fill,"「美術館では走らないでください。」 (3語)
+Please (  ) (  ) in the museum.",don't run,,,【解説】Please don't ~. です。
+L6_grammar,fill,"「よい男の子でいなさい、ロブ。」 (1語)
+(  ) a good boy, Rob.",Be,,,【解説】be動詞の命令文は原形 Be で始めます。
+L6_grammar,fill,"「みなさん、騒いではいけません。」 (2語)
+Everybody, (  ) (  ) noisy.",don't be,,,【解説】be動詞の禁止の命令文は Don't be ~. です。
+L6_grammar,fill,"「私はピアノを弾くことができます。」 (1語)
+I (  ) play the piano.",can,,,【解説】can + 動詞の原形：〜することができる。
+L6_grammar,fill,"「ボブは曲を作ることができます。」 (1語)
+Bob (  ) write songs.",can,,,【解説】主語が三人称単数でも can は変わりません。
+L6_grammar,fill,"「私は速く走ることができません。」 (1語)
+I (  ) run fast.",can't,,,【解説】can の否定形は can't または cannot。
+L6_grammar,fill,"「私たちは今日プールに行けません。」 (1語)
+We (  ) go to the pool today.",cannot,,,【解説】cannot は1語で書きます。
+L6_grammar,fill,"「あなたはスキーができますか。」 (1語)
+(  ) you ski?",Can,,,【解説】can の疑問文は Can を文頭に出します。
+L6_grammar,fill,"「あなたはスキーができますか。」「はい、できます。」 (2語)
+A: Can you ski?
+B: Yes, (  ) (  ).",I can,,,【解説】Can you ~? には I can. / I can't. と答えます。
+L6_grammar,fill,"「トムはスケートができますか。」「いいえ、できません。」 (2語)
+A: Can Tom skate?
+B: No, (  ) (  ).",he can't,,,"【解説】No, he can't. です。"
+L6_grammar,fill,"「エリとメアリーは私たちと一緒に来られますか。」「はい、できます。」 (2語)
+A: Can Eri and Mary come with us?
+B: Yes, (  ) (  ).",they can,,,【解説】Eri and Mary を受けるので they です。
+L6_grammar,fill,"「あなたはそこから何が見えますか。」 (1語)
+What (  ) you see from there?",can,,,【解説】What can you ~? の語順です。
+L6_grammar,fill,"「あなたは何の楽器を演奏できますか。」 (1語)
+What musical (  ) can you play?",instruments,,,【解説】musical instrument：楽器。複数形で。
+L6_grammar,fill,"「お名前をうかがってもいいですか。」 (2語)
+(  ) (  ) have your name, please?",Can I,May I,,【解説】Can I ~? は「〜してもいいですか」。
+L6_grammar,fill,"「ご注文はお決まりですか。」 (1語)
+Are you (  ) to order?",ready,,,【解説】be ready to ~：〜する準備ができている。
+L6_grammar,choice,「私は速く走ることができません。」を表す正しい英文を選びなさい。,I can't run fast.,,I can't run fast.|I don't can run fast.|I can't runs fast.|I not can run fast.,【解説】can't + 動詞の原形です。
+L6_grammar,choice,「ジュンはあまり上手に泳げません。」を表す正しい英文を選びなさい。,Jun can't swim very well.,,Jun can't swim very well.|Jun can't swims very well.|Jun doesn't can swim very well.|Jun isn't swim very well.,【解説】can't の後ろは原形です。
+L6_grammar,choice,「この部屋で走ってはいけません。」を表す正しい英文を選びなさい。,Don't run in this room.,,Don't run in this room.|Not run in this room.|No running in this room don't.|Don't to run in this room.,【解説】Don't + 動詞の原形です。
+L6_grammar,choice,「公園へ行きましょう。」を表す正しい英文を選びなさい。,Let's go to the park.,,Let's go to the park.|Let's going to the park.|Let's goes to the park.|Let go to the park.,【解説】Let's + 動詞の原形です。
+L6_grammar,choice,次の吹き出しに入れるのに適当でないものを選びなさい：（プールで）,Run fast!,,Run fast!|Don't run!|Be careful!|You can't run here!,【解説】プールサイドで走るよう促すのは不適当です。
+L6_grammar,fill,【全文入力】「テーブルの上に皿を置いてください。」を英語にし、全文を入力しなさい：,Please put the plates on the table.,"Put the plates on the table, please.",,【解説】< Please put the plates on the table. > です。
+L6_grammar,fill,【全文入力】「その絵に触ってはいけません。」を英語にし、全文を入力しなさい：,Don't touch the picture.,,,【解説】< Don't touch the picture. > です。
+L6_grammar,fill,【全文入力】「みなさん、騒いではいけません。」を英語にし、全文を入力しなさい：,"Everybody, don't be noisy.","Don't be noisy, everybody.",,【解説】< Don't be noisy. > です。
+L6_grammar,fill,【全文入力】「私はピアノを弾くことができます。」を英語にし、全文を入力しなさい：,I can play the piano.,,,【解説】楽器には the をつけます。
+L6_grammar,fill,【全文入力】「リサとトムはとても上手に歌うことができます。」を英語にし、全文を入力しなさい：,Lisa and Tom can sing very well.,,,【解説】< Lisa and Tom can sing very well. > です。
+L6_grammar,fill,【全文入力】「ジュンはあまり上手に泳ぐことができません。」を英語にし、全文を入力しなさい：,Jun can't swim very well.,,,【解説】< Jun can't [cannot] swim very well. > です。
+L6_grammar,fill,【全文入力】「私たちは今日プールに行くことができません。」を英語にし、全文を入力しなさい：,We cannot go to the pool today.,,,【解説】< We cannot [can't] go to the pool today. > です。
+L6_grammar,fill,【全文入力】「あなたはスキーができますか。」を英語にし、全文を入力しなさい：,Can you ski?,,,【解説】< Can you ski? > です。
+L6_grammar,fill,【全文入力】「トムはスケートができますか。」を英語にし、全文を入力しなさい：,Can Tom skate?,,,【解説】< Can Tom skate? > です。
+L6_grammar,fill,【全文入力】「あなたはそこから何が見えますか。」を英語にし、全文を入力しなさい：,What can you see from there?,,,【解説】< What can you see from there? > です。
+L6_grammar,fill,【全文入力】「あなたは何の楽器を演奏できますか。」を英語にし、全文を入力しなさい：,What musical instruments can you play?,,,【解説】< What musical instruments can you play? > です。
+L6_grammar,fill,【全文入力】「公園へ行きましょう。」を英語にし、全文を入力しなさい：,Let's go to the park.,,,【解説】< Let's go to the park. > です。
+L6_grammar,fill,【全文入力】「あなたは子供たちに日本語を教えることができますか。」を英語にし、全文を入力しなさい：,Can you teach Japanese to children?,,,【解説】teach A to B：BにAを教える。
+L6_grammar,fill,【全文入力】「よい男の子でいなさい、ロブ。」を英語にし、全文を入力しなさい：,"Be a good boy, Rob.","Rob, be a good boy.",,【解説】be動詞の命令文は Be で始めます。
+L6_read,fill,"Interviewer: (  ) I have your name, please? (1語)",Can,May,,【解説】Can I ~? ：〜してもいいですか。
+L6_read,fill,【全文入力】「あなたは何ができますか。」を英語にし、全文を入力しなさい：,What can you do?,,,【解説】< What can you do? > です。
+L6_read,fill,Can you teach Japanese (  ) children? (1語),to,,,【解説】teach A to B：BにAを教える。
+L6_read,fill,"「僕は英語をあまり上手に話せません。」 (1語)
+I (  ) speak English very well.",can't,,,【解説】can't + 動詞の原形です。
+L6_read,fill,Meet the director Mr. White at the entrance (  ) 9 a.m. (前置詞1語),at,,,【解説】時刻には at を使います。
+L6_read,fill,Talk to the elderly people and sit (  ) them. (前置詞1語),with,,,【解説】sit with ~：〜と一緒に座る。
+L6_read,fill,Work (  ) Monday to Friday. (前置詞1語),from,,,【解説】from A to B：AからBまで。
+L6_read,fill,"Meet Mr. White at 9 a.m., and (  ) late. (2語)",don't be,,,【解説】don't be late：遅れないで。
+L6_read,choice,Is Kyosuke an international student from Japan?,"Yes, he is.",,"Yes, he is.|No, he isn't.|Yes, he can.|No, he can't.",【解説】I'm an international student from Japan. とあります。
+L6_read,choice,Can Kyosuke sing English songs?,"Yes, he can.",,"Yes, he can.|No, he can't.|Yes, he is.|No, he isn't.","【解説】I know some English songs, and I can play the piano and sing songs. とあります。"
+L6_read,choice,What musical instruments can Kyosuke play?,The violin and the piano.,,The violin and the piano.|The guitar and the drums.|The trumpet and the violin.|The piano and the flute.,【解説】I can play the violin and the piano. とあります。
+L6_read,choice,How old is Kyosuke?,He is fourteen years old.,,He is fourteen years old.|He is thirteen years old.|He is twelve years old.|He is fifteen years old.,【解説】I'm fourteen years old. とあります。
+L6_read,choice,手紙の内容に合うものを選びなさい。,Kyosuke can play the piano for the elderly people.,,Kyosuke can play the piano for the elderly people.|Kyosuke goes to the nursing home on August 7.|Kyosuke works on Saturday and Sunday.|Kyosuke meets Mr. White at ten.,"【解説】They have a piano, so you can play music and sing songs for them. とあります。"
+L6_vocab,fill,「座る」を表す英単語〔表現〕を入力しなさい：,sit,,,【解説】sit：座る。
+L6_vocab,fill,「年配の」を表す英単語〔表現〕を入力しなさい：,elderly,,,【解説】elderly：年配の。
+L6_vocab,fill,「音楽の」を表す英単語〔表現〕を入力しなさい：,musical,,,【解説】musical：音楽の。musical instrument：楽器。
+L6_vocab,fill,「一員，構成員」を表す英単語〔表現〕を入力しなさい：,member,,,【解説】member：一員，構成員。
+L6_vocab,fill,「入り口」を表す英単語〔表現〕を入力しなさい：,entrance,,,【解説】entrance：入り口。
+L6_vocab,fill,「～を掃除する」を表す英単語〔表現〕を入力しなさい：,clean,,,【解説】clean：～を掃除する。
+L6_vocab,fill,「泳ぐ」を表す英単語〔表現〕を入力しなさい：,swim,,,【解説】swim：泳ぐ。
+L6_vocab,fill,「歌」を表す英単語〔表現〕を入力しなさい：,song,,,【解説】song：歌。
+L6_vocab,fill,「歌う」を表す英単語〔表現〕を入力しなさい：,sing,,,【解説】sing：歌う。
+L6_vocab,fill,「～を書く」を表す英単語〔表現〕を入力しなさい：,write,,,【解説】write：～を書く。
+L6_vocab,fill,「～を使う」を表す英単語〔表現〕を入力しなさい：,use,,,【解説】use：～を使う。
+L6_vocab,fill,「～を開く」を表す英単語〔表現〕を入力しなさい：,open,,,【解説】open：～を開く。
+L6_vocab,fill,「もう1度，再び」を表す英単語〔表現〕を入力しなさい：,again,,,【解説】again：もう1度，再び。
+L6_vocab,fill,「サラダ」を表す英単語〔表現〕を入力しなさい：,salad,,,【解説】salad：サラダ。
+L6_vocab,fill,「心配する」を表す英単語〔表現〕を入力しなさい：,worry,,,【解説】worry：心配する。Don't worry.（心配しないで）
+L6_vocab,fill,「注意深い，慎重な」を表す英単語〔表現〕を入力しなさい：,careful,,,【解説】careful：注意深い，慎重な。Be careful!（気をつけて）
+L6_vocab,fill,「デパート（2語）」を表す英単語〔表現〕を入力しなさい：,department store,,,【解説】department store：デパート（2語）。建物や店に関する語句です。
+L6_vocab,fill,「郵便局（2語）」を表す英単語〔表現〕を入力しなさい：,post office,,,【解説】post office：郵便局（2語）。建物や店に関する語句です。
+L6_vocab,fill,「病院」を表す英単語〔表現〕を入力しなさい：,hospital,,,【解説】hospital：病院。建物や店に関する語句です。
+L6_vocab,fill,「銀行」を表す英単語〔表現〕を入力しなさい：,bank,,,【解説】bank：銀行。建物や店に関する語句です。
+L6_vocab,fill,「博物館，美術館」を表す英単語〔表現〕を入力しなさい：,museum,,,【解説】museum：博物館，美術館。
+L6_vocab,fill,「曲がり角」を表す英単語〔表現〕を入力しなさい：,corner,,,【解説】corner：曲がり角。道案内に関する語句です。
+L6_vocab,fill,「1区画」を表す英単語〔表現〕を入力しなさい：,block,,,【解説】block：1区画。道案内に関する語句です。
+L6_vocab,fill,「まっすぐに」を表す英単語〔表現〕を入力しなさい：,straight,,,【解説】straight：まっすぐに。go straight：まっすぐ行く。
+L6_vocab,fill,「～に沿って」を表す英単語〔表現〕を入力しなさい：,along,,,【解説】along：～に沿って。along the street：通りに沿って。
+L6_vocab,fill,「パン」を表す英単語〔表現〕を入力しなさい：,bread,,,【解説】bread：パン。
+L6_vocab,fill,「チョコレート」を表す英単語〔表現〕を入力しなさい：,chocolate,,,【解説】chocolate：チョコレート。
+L6_vocab,fill,「注文する」を表す英単語〔表現〕を入力しなさい：,order,,,【解説】order：注文する。
+L6_vocab,fill,「～に遅刻する（3語）」を表す英単語〔表現〕を入力しなさい：,be late for,,,【解説】be late for：～に遅刻する（3語）。be late for school：学校に遅刻する。
+L6_vocab,choice,次の英語の意味として正しいものを選びなさい：[ pick up ],〜を拾う，拾い上げる,,〜を拾う，拾い上げる|〜を置く|〜を送る|〜を洗う,【解説】pick up litter：ごみを拾う。
+L6_vocab,choice,次の英語の意味として正しいものを選びなさい：[ international ],国際的な,,国際的な|国立の|中央の|公共の,【解説】international student：留学生。
+L6_vocab,choice,次の英語の意味として正しいものを選びなさい：[ No problem. ],問題ないです。,,問題ないです。|問題があります。|いいえ、違います。|ありがとう。,【解説】No problem.：問題ありません，いいですよ。
 past_verbs,fill,次の動詞の過去形を入力しなさい：[ begin ],began,,,【不規則動詞】begin ➔ began [bɪgǽn]
 past_verbs,fill,次の動詞の過去形を入力しなさい：[ bring ],brought,,,【不規則動詞】bring ➔ brought [brɔːt]
 past_verbs,fill,次の動詞の過去形を入力しなさい：[ buy ],bought,,,【不規則動詞】buy ➔ bought [bɔːt]
@@ -665,3 +1305,84 @@ L12_forms,fill,次の語の比較級を入力しなさい：[ many ],more,,,【�
 L12_forms,fill,次の語の最上級を入力しなさい：[ much ],most,the most,,【不規則変化】much ➔ more ➔ most
 L12_forms,fill,次の語の比較級を入力しなさい：[ little ],less,,,【不規則変化】little ➔ less ➔ least
 L12_forms,fill,次の語の最上級を入力しなさい：[ little ],least,the least,,【不規則変化】little ➔ less ➔ least
+L7_vocab,fill,「薬」を表す英単語〔表現〕を入力しなさい：,medicine,,,【解説】medicine：薬。Laughter is the best medicine.
+L7_vocab,fill,「伝言，メッセージ」を表す英単語〔表現〕を入力しなさい：,message,,,【解説】message：伝言，メッセージ。
+L7_vocab,fill,「居間」を表す英単語〔表現〕を入力しなさい：,living room,,,【解説】living room：居間。家の部屋に関する語です。
+L7_vocab,fill,「寝室」を表す英単語〔表現〕を入力しなさい：,bedroom,,,【解説】bedroom：寝室。家の部屋に関する語です。
+L7_vocab,fill,「浴室」を表す英単語〔表現〕を入力しなさい：,bathroom,,,【解説】bathroom：浴室。家の部屋に関する語です。
+L7_vocab,fill,「食堂」を表す英単語〔表現〕を入力しなさい：,dining room,,,【解説】dining room：食堂。家の部屋に関する語です。
+L7_vocab,fill,「眠る」を表す英単語〔表現〕を入力しなさい：,sleep,,,【解説】sleep：眠る。現在進行形：sleeping。
+L7_vocab,fill,「笑う」を表す英単語〔表現〕を入力しなさい：,laugh,,,【解説】laugh：笑う。現在進行形：laughing。
+L7_vocab,fill,「～を切る」を表す英単語〔表現〕を入力しなさい：,cut,,,【解説】cut：～を切る。現在進行形：cutting（t を重ねる）。
+L7_vocab,fill,「死ぬ」を表す英単語〔表現〕を入力しなさい：,die,,,【解説】die：死ぬ。現在進行形：dying。
+L7_vocab,fill,「待つ」を表す英単語〔表現〕を入力しなさい：,wait,,,【解説】wait：待つ。
+L7_vocab,fill,「～を買う」を表す英単語〔表現〕を入力しなさい：,buy,,,【解説】buy：～を買う。
+L7_vocab,fill,「天気，天候」を表す英単語〔表現〕を入力しなさい：,weather,,,【解説】weather：天気，天候。
+L7_vocab,fill,「宿題」を表す英単語〔表現〕を入力しなさい：,homework,,,【解説】homework：宿題。
+L7_vocab,fill,「外で〔に〕」を表す英単語〔表現〕を入力しなさい：,outside,,,【解説】outside：外で〔に〕。
+L7_vocab,fill,「大声で，騒々しく」を表す英単語〔表現〕を入力しなさい：,loudly,,,【解説】loudly：大声で，騒々しく。
+L7_vocab,fill,「規則，ルール」を表す英単語〔表現〕を入力しなさい：,rule,,,【解説】rule：規則，ルール。
+L7_vocab,fill,「思いつき，アイデア」を表す英単語〔表現〕を入力しなさい：,idea,,,【解説】idea：思いつき，アイデア。
+L7_vocab,fill,「間違った，誤った」を表す英単語〔表現〕を入力しなさい：,wrong,,,【解説】wrong：間違った，誤った。
+L7_vocab,fill,「レポート，報告書」を表す英単語〔表現〕を入力しなさい：,report,,,【解説】report：レポート，報告書。
+L7_vocab,fill,「ボランティア」を表す英単語〔表現〕を入力しなさい：,volunteer,,,【解説】volunteer：ボランティア。
+L7_vocab,fill,「サーカス」を表す英単語〔表現〕を入力しなさい：,circus,,,【解説】circus：サーカス。circus clown：サーカスのピエロ。
+L7_vocab,fill,「違い，相違点」を表す英単語〔表現〕を入力しなさい：,difference,,,【解説】difference：違い，相違点。反対に similar（似ている）。
+L7_vocab,fill,「楽しみ，楽しいこと」を表す英単語〔表現〕を入力しなさい：,fun,,,【解説】fun：楽しみ，楽しいこと。Hospital clowns bring fun.
+L7_vocab,fill,「病気の」を表す英単語〔表現〕を入力しなさい：,sick,,,【解説】sick：病気の。
+L7_vocab,fill,「離れて」を表す英単語〔表現〕を入力しなさい：,away,,,【解説】away：離れて。away from ~：〜から離れて。
+L7_vocab,fill,「さびしい」を表す英単語〔表現〕を入力しなさい：,lonely,,,【解説】lonely：さびしい。
+L7_vocab,fill,「世界」を表す英単語〔表現〕を入力しなさい：,world,,,【解説】world：世界。around the world：世界中で。
+L7_vocab,fill,「笑い」を表す英単語〔表現〕を入力しなさい：,laughter,,,【解説】laughter：笑い。
+L7_vocab,fill,「歯」を表す英単語〔表現〕を入力しなさい：,tooth,,,【解説】tooth：歯。複数形は teeth。
+L7_vocab,fill,「植物」を表す英単語〔表現〕を入力しなさい：,plant,,,【解説】plant：植物。
+L7_vocab,fill,tooth の複数形を入力しなさい：,teeth,,,【解説】tooth の複数形は不規則で teeth です。
+L7_vocab,choice,次の英語の意味として正しいものを選びなさい：[ brush ],〜をブラシで磨く,,〜をブラシで磨く|〜を洗う|〜を切る|〜に水をやる,【解説】brush my teeth：歯をみがく。
+L7_vocab,choice,次の英語の意味として正しいものを選びなさい：[ around ],〜の周りを，〜のあちこちを,,〜の周りを，〜のあちこちを|〜の中に|〜から離れて|〜のあとで,【解説】around the world：世界中で。
+L7_vocab,choice,次の英語の意味として正しいものを選びなさい：[ soon ],もうすぐ，まもなく,,もうすぐ，まもなく|さっき|いつも|決して〜ない,【解説】soon：もうすぐ。
+L8_vocab,fill,「到着する，着く」を表す英単語〔表現〕を入力しなさい：,arrive,,,【解説】arrive：到着する，着く。
+L8_vocab,fill,「早く」を表す英単語〔表現〕を入力しなさい：,early,,,【解説】early：早く。
+L8_vocab,fill,「文化」を表す英単語〔表現〕を入力しなさい：,culture,,,【解説】culture：文化。
+L8_vocab,fill,「国」を表す英単語〔表現〕を入力しなさい：,country,,,【解説】country：国。
+L8_vocab,fill,「たずねる」を表す英単語〔表現〕を入力しなさい：,ask,,,【解説】ask：たずねる。
+L8_vocab,fill,「答える」を表す英単語〔表現〕を入力しなさい：,answer,,,【解説】answer：答える。
+L8_vocab,fill,「試験」を表す英単語〔表現〕を入力しなさい：,exam,,,【解説】exam：試験。
+L8_vocab,fill,「昨日」を表す英単語〔表現〕を入力しなさい：,yesterday,,,【解説】yesterday：昨日。
+L8_vocab,fill,「明日」を表す英単語〔表現〕を入力しなさい：,tomorrow,,,【解説】tomorrow：明日。
+L8_vocab,fill,「～を運ぶ」を表す英単語〔表現〕を入力しなさい：,carry,,,【解説】carry：～を運ぶ。
+L8_vocab,fill,「～を計画する」を表す英単語〔表現〕を入力しなさい：,plan,,,【解説】plan：～を計画する。
+L8_vocab,fill,「1ヵ月，月」を表す英単語〔表現〕を入力しなさい：,month,,,【解説】month：1ヵ月，月。
+L8_vocab,fill,「スマートフォン」を表す英単語〔表現〕を入力しなさい：,smartphone,,,【解説】smartphone：スマートフォン。
+L8_vocab,fill,「旅行する」を表す英単語〔表現〕を入力しなさい：,travel,,,【解説】travel：旅行する。
+L8_vocab,fill,「最後に」を表す英単語〔表現〕を入力しなさい：,finally,,,【解説】finally：最後に。
+L8_vocab,fill,「ホテル，旅館」を表す英単語〔表現〕を入力しなさい：,hotel,,,【解説】hotel：ホテル，旅館。
+L8_vocab,fill,「空港」を表す英単語〔表現〕を入力しなさい：,airport,,,【解説】airport：空港。
+L8_vocab,fill,「俳優」を表す英単語〔表現〕を入力しなさい：,actor,,,【解説】actor：俳優。
+L8_vocab,fill,「飛行機」を表す英単語〔表現〕を入力しなさい：,plane,,,【解説】plane：飛行機。
+L8_vocab,fill,「コーヒー」を表す英単語〔表現〕を入力しなさい：,coffee,,,【解説】coffee：コーヒー。
+L8_vocab,fill,「コンサート，演奏会」を表す英単語〔表現〕を入力しなさい：,concert,,,【解説】concert：コンサート，演奏会。
+L8_vocab,fill,「遊園地（2語）」を表す英単語〔表現〕を入力しなさい：,amusement park,,,【解説】amusement park：遊園地（2語）。
+L8_vocab,fill,「旅行」を表す英単語〔表現〕を入力しなさい：,journey,,,【解説】journey：旅行。the journey by train：電車の旅。
+L8_vocab,fill,「公共の」を表す英単語〔表現〕を入力しなさい：,public,,,【解説】public：公共の。public bus：公共バス。
+L8_vocab,fill,「クマ」を表す英単語〔表現〕を入力しなさい：,bear,,,【解説】bear：クマ。
+L8_vocab,fill,「オオカミ」を表す英単語〔表現〕を入力しなさい：,wolf,,,【解説】wolf：オオカミ。複数形は wolves。
+L8_vocab,fill,「野生の」を表す英単語〔表現〕を入力しなさい：,wild,,,【解説】wild：野生の。
+L8_vocab,fill,「安全に」を表す英単語〔表現〕を入力しなさい：,safely,,,【解説】safely：安全に。
+L8_vocab,fill,「オーロラ」を表す英単語〔表現〕を入力しなさい：,aurora,,,【解説】aurora：オーロラ。
+L8_vocab,fill,「手紙」を表す英単語〔表現〕を入力しなさい：,letter,,,【解説】letter：手紙。
+L8_vocab,fill,「キャンプをする」を表す英単語〔表現〕を入力しなさい：,camp,,,【解説】camp：キャンプをする。
+L8_vocab,fill,「注意，注目」を表す英単語〔表現〕を入力しなさい：,attention,,,【解説】attention：注意，注目。pay attention to ~：〜に注意を払う。
+L8_vocab,fill,「現れる」を表す英単語〔表現〕を入力しなさい：,appear,,,【解説】appear：現れる。
+L8_vocab,fill,「悲しい」を表す英単語〔表現〕を入力しなさい：,sad,,,【解説】sad：悲しい。
+L8_vocab,fill,「～を楽しむ」を表す英単語〔表現〕を入力しなさい：,enjoy,,,【解説】enjoy：～を楽しむ。
+L8_vocab,fill,「行く」の過去形を入力しなさい：[ go ],went,,,【解説】go の過去形は不規則で went です。
+L8_vocab,fill,「見る」の過去形を入力しなさい：[ see ],saw,,,【解説】see の過去形は不規則で saw です。
+L8_vocab,fill,「食べる」の過去形を入力しなさい：[ eat ],ate,,,【解説】eat の過去形は不規則で ate です。
+L8_vocab,fill,「取る」の過去形を入力しなさい：[ take ],took,,,【解説】take の過去形は不規則で took です。
+L8_vocab,fill,「買う」の過去形を入力しなさい：[ buy ],bought,,,【解説】buy の過去形は不規則で bought です。
+L8_vocab,fill,「来る」の過去形を入力しなさい：[ come ],came,,,【解説】come の過去形は不規則で came です。
+L8_vocab,fill,「作る」の過去形を入力しなさい：[ make ],made,,,【解説】make の過去形は不規則で made です。
+L8_vocab,fill,「書く」の過去形を入力しなさい：[ write ],wrote,,,【解説】write の過去形は不規則で wrote です。
+L8_vocab,choice,次の英語の意味として正しいものを選びなさい：[ forget ],〜を忘れる,,〜を忘れる|〜を失う|〜を売る|〜を落とす,【解説】forget：〜を忘れる。過去形は forgot。
+L8_vocab,choice,次の英語の意味として正しいものを選びなさい：[ during ],〜の間中（ずっと）,,〜の間中（ずっと）|〜の前に|〜のあとで|〜の下に,【解説】during the trip：旅行の間中。
+L8_vocab,choice,次の英語の意味として正しいものを選びなさい：[ ~ ago ],〜前に,,〜前に|〜のあとで|〜の間|〜まで,【解説】three days ago：3日前に。
